@@ -5,6 +5,7 @@
    "id": "reveil-5-soutenu",
    "intention": "reveil",
    "minutes": 5,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 300,
    "voix": "phase",
@@ -199,6 +200,7 @@
    "id": "reveil-5-equilibre",
    "intention": "reveil",
    "minutes": 5,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 300,
    "voix": "phase",
@@ -369,6 +371,7 @@
    "id": "reveil-5-leger",
    "intention": "reveil",
    "minutes": 5,
+   "lot": 1,
    "niveau": "leger",
    "duree": 300,
    "voix": "phase",
@@ -461,6 +464,7 @@
    "id": "reveil-10-soutenu",
    "intention": "reveil",
    "minutes": 10,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 600,
    "voix": "phase",
@@ -727,6 +731,7 @@
    "id": "reveil-10-equilibre",
    "intention": "reveil",
    "minutes": 10,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 600,
    "voix": "phase",
@@ -963,6 +968,7 @@
    "id": "reveil-10-leger",
    "intention": "reveil",
    "minutes": 10,
+   "lot": 1,
    "niveau": "leger",
    "duree": 600,
    "voix": "phase",
@@ -1109,6 +1115,7 @@
    "id": "focus-5-soutenu",
    "intention": "focus",
    "minutes": 5,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 300,
    "voix": "phase",
@@ -1399,6 +1406,7 @@
    "id": "focus-5-equilibre",
    "intention": "focus",
    "minutes": 5,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 300,
    "voix": "phase",
@@ -1563,6 +1571,7 @@
    "id": "focus-5-leger",
    "intention": "focus",
    "minutes": 5,
+   "lot": 1,
    "niveau": "leger",
    "duree": 300,
    "voix": "phase",
@@ -1670,9 +1679,751 @@
    ]
   },
   {
+   "id": "focus-10-soutenu",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 1,
+   "niveau": "soutenu",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "focus-10-soutenu-v1.mp3",
+   "taille": 7200638,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.3,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.0,
+     "fin": 10.4,
+     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.0,
+     "fin": 13.8,
+     "texte": "Installe-toi confortablement,"
+    },
+    {
+     "bloc": 1,
+     "debut": 14.9,
+     "fin": 17.8,
+     "texte": "dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 19.7,
+     "fin": 22.4,
+     "texte": "Tu peux laisser ton regard se poser devant toi"
+    },
+    {
+     "bloc": 1,
+     "debut": 23.5,
+     "fin": 25.6,
+     "texte": "ou fermer les yeux si tu préfères."
+    },
+    {
+     "bloc": 2,
+     "debut": 33.6,
+     "fin": 36.1,
+     "texte": "Choisis maintenant un point d'attention."
+    },
+    {
+     "bloc": 2,
+     "debut": 37.4,
+     "fin": 40.8,
+     "texte": "Ça peut être la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 42.4,
+     "fin": 45.1,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 47.5,
+     "fin": 49.9,
+     "texte": "Choisis celui que tu sens le plus facilement"
+    },
+    {
+     "bloc": 2,
+     "debut": 51.1,
+     "fin": 54.9,
+     "texte": "et garde ce même repère pour le reste de la pratique."
+    },
+    {
+     "bloc": 2,
+     "debut": 56.4,
+     "fin": 58.2,
+     "texte": "Si tu choisis ta respiration,"
+    },
+    {
+     "bloc": 2,
+     "debut": 59.4,
+     "fin": 61.5,
+     "texte": "laisse-la aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 78.5,
+     "fin": 82.1,
+     "texte": "Porte doucement ton attention sur cette sensation."
+    },
+    {
+     "bloc": 3,
+     "debut": 83.9,
+     "fin": 86.7,
+     "texte": "Remarque ce que tu peux sentir à cet endroit,"
+    },
+    {
+     "bloc": 3,
+     "debut": 87.8,
+     "fin": 90.6,
+     "texte": "sans chercher à provoquer quoi que ce soit."
+    },
+    {
+     "bloc": 3,
+     "debut": 92.0,
+     "fin": 95.1,
+     "texte": "Reste avec ton repère pendant quelques instants."
+    },
+    {
+     "bloc": 4,
+     "debut": 125.1,
+     "fin": 127.8,
+     "texte": "Les sensations peuvent changer d'un moment à l'autre."
+    },
+    {
+     "bloc": 4,
+     "debut": 129.3,
+     "fin": 131.7,
+     "texte": "Tu peux remarquer une légère variation"
+    },
+    {
+     "bloc": 4,
+     "debut": 133.0,
+     "fin": 136.2,
+     "texte": "ou simplement retrouver la même sensation."
+    },
+    {
+     "bloc": 4,
+     "debut": 137.5,
+     "fin": 139.8,
+     "texte": "Laisse ton attention rester là"
+    },
+    {
+     "bloc": 4,
+     "debut": 140.9,
+     "fin": 143.9,
+     "texte": "le temps de quelques respirations naturelles."
+    },
+    {
+     "bloc": 5,
+     "debut": 180.9,
+     "fin": 183.9,
+     "texte": "Peut-être que ton attention est déjà partie ailleurs."
+    },
+    {
+     "bloc": 5,
+     "debut": 185.0,
+     "fin": 187.2,
+     "texte": "Une pensée, un bruit,"
+    },
+    {
+     "bloc": 5,
+     "debut": 188.3,
+     "fin": 190.4,
+     "texte": "quelque chose que tu avais prévu de faire."
+    },
+    {
+     "bloc": 5,
+     "debut": 191.8,
+     "fin": 193.2,
+     "texte": "C'est tout à fait normal."
+    },
+    {
+     "bloc": 5,
+     "debut": 194.3,
+     "fin": 195.9,
+     "texte": "Lorsque tu t'en rends compte,"
+    },
+    {
+     "bloc": 5,
+     "debut": 196.2,
+     "fin": 201.3,
+     "texte": "ramène doucement ton attention vers la sensation que tu avais choisie."
+    },
+    {
+     "bloc": 6,
+     "debut": 213.5,
+     "fin": 215.9,
+     "texte": "Chaque fois que tu remarques une distraction"
+    },
+    {
+     "bloc": 6,
+     "debut": 216.2,
+     "fin": 218.5,
+     "texte": "et que tu reviens à ton repère,"
+    },
+    {
+     "bloc": 6,
+     "debut": 219.6,
+     "fin": 223.2,
+     "texte": "tu pratiques exactement ce qu'on cherche à faire ici."
+    },
+    {
+     "bloc": 6,
+     "debut": 225.0,
+     "fin": 226.9,
+     "texte": "Reprends avec cette sensation,"
+    },
+    {
+     "bloc": 6,
+     "debut": 228.1,
+     "fin": 230.0,
+     "texte": "telle qu'elle se présente maintenant."
+    },
+    {
+     "bloc": 6,
+     "debut": 232.2,
+     "fin": 234.3,
+     "texte": "Si une pensée reste présente,"
+    },
+    {
+     "bloc": 6,
+     "debut": 235.4,
+     "fin": 239.7,
+     "texte": "tu peux revenir à ton repère sans attendre qu'elle disparaisse."
+    },
+    {
+     "bloc": 7,
+     "debut": 278.5,
+     "fin": 282.1,
+     "texte": "Tu peux aussi continuer d'entendre les sons autour de toi."
+    },
+    {
+     "bloc": 7,
+     "debut": 283.8,
+     "fin": 286.6,
+     "texte": "Laisse-les faire partie de ce qui t'entoure"
+    },
+    {
+     "bloc": 7,
+     "debut": 287.6,
+     "fin": 289.1,
+     "texte": "et retrouve doucement la sensation"
+    },
+    {
+     "bloc": 7,
+     "debut": 289.4,
+     "fin": 293.1,
+     "texte": "à laquelle tu avais choisi de porter attention."
+    },
+    {
+     "bloc": 8,
+     "debut": 332.6,
+     "fin": 335.2,
+     "texte": "Où se trouve ton attention en ce moment ?"
+    },
+    {
+     "bloc": 8,
+     "debut": 337.8,
+     "fin": 340.9,
+     "texte": "Si elle est ailleurs, ramène-la tranquillement."
+    },
+    {
+     "bloc": 8,
+     "debut": 342.7,
+     "fin": 344.6,
+     "texte": "Si elle est déjà sur ton repère,"
+    },
+    {
+     "bloc": 8,
+     "debut": 345.7,
+     "fin": 348.2,
+     "texte": "continue à sentir ce qui est présent."
+    },
+    {
+     "bloc": 8,
+     "debut": 349.4,
+     "fin": 352.4,
+     "texte": "Je te laisse un moment pour pratiquer à ton rythme."
+    },
+    {
+     "bloc": 9,
+     "debut": 392.2,
+     "fin": 396.2,
+     "texte": "Si tu remarques que tu fais beaucoup d'efforts pour rester concentré,"
+    },
+    {
+     "bloc": 9,
+     "debut": 397.3,
+     "fin": 399.7,
+     "texte": "tu peux relâcher un peu cet effort."
+    },
+    {
+     "bloc": 9,
+     "debut": 401.2,
+     "fin": 403.9,
+     "texte": "Reviens simplement à la sensation."
+    },
+    {
+     "bloc": 10,
+     "debut": 444.9,
+     "fin": 446.4,
+     "texte": "Continue de cette façon."
+    },
+    {
+     "bloc": 10,
+     "debut": 447.9,
+     "fin": 449.8,
+     "texte": "Tant que tu remarques la sensation,"
+    },
+    {
+     "bloc": 10,
+     "debut": 450.9,
+     "fin": 452.1,
+     "texte": "reste avec elle."
+    },
+    {
+     "bloc": 10,
+     "debut": 453.1,
+     "fin": 455.3,
+     "texte": "Et si ton attention s'éloigne,"
+    },
+    {
+     "bloc": 10,
+     "debut": 456.4,
+     "fin": 458.3,
+     "texte": "prends le temps de revenir."
+    },
+    {
+     "bloc": 11,
+     "debut": 499.9,
+     "fin": 501.2,
+     "texte": "Pour ces derniers instants,"
+    },
+    {
+     "bloc": 11,
+     "debut": 502.3,
+     "fin": 505.2,
+     "texte": "je te laisse poursuivre la pratique par toi-même."
+    },
+    {
+     "bloc": 12,
+     "debut": 550.8,
+     "fin": 555.5,
+     "texte": "Maintenant, retrouve doucement les sons autour de toi"
+    },
+    {
+     "bloc": 12,
+     "debut": 556.6,
+     "fin": 558.5,
+     "texte": "et la présence de la pièce."
+    },
+    {
+     "bloc": 12,
+     "debut": 560.0,
+     "fin": 561.6,
+     "texte": "Si tu avais fermé les yeux,"
+    },
+    {
+     "bloc": 12,
+     "debut": 562.6,
+     "fin": 563.9,
+     "texte": "tu peux les ouvrir."
+    },
+    {
+     "bloc": 12,
+     "debut": 566.8,
+     "fin": 568.7,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 12,
+     "debut": 570.2,
+     "fin": 573.9,
+     "texte": "Quel serait le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 13,
+     "debut": 580.4,
+     "fin": 581.5,
+     "texte": "Quand tu te sens prêt,"
+    },
+    {
+     "bloc": 13,
+     "debut": 582.8,
+     "fin": 584.4,
+     "texte": "commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-10-equilibre",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 1,
+   "niveau": "equilibre",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "focus-10-equilibre-v1.mp3",
+   "taille": 7200638,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.4,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.6,
+     "fin": 11.2,
+     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.9,
+     "fin": 14.6,
+     "texte": "Installe-toi confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 16.2,
+     "fin": 18.9,
+     "texte": "Tu peux laisser ton regard se poser devant toi"
+    },
+    {
+     "bloc": 1,
+     "debut": 20.2,
+     "fin": 22.2,
+     "texte": "ou fermer les yeux si tu préfères."
+    },
+    {
+     "bloc": 2,
+     "debut": 33.2,
+     "fin": 35.0,
+     "texte": "Choisis un point d'attention,"
+    },
+    {
+     "bloc": 2,
+     "debut": 36.5,
+     "fin": 39.6,
+     "texte": "la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 41.2,
+     "fin": 44.2,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 46.3,
+     "fin": 50.0,
+     "texte": "Garde ce même repère pour le reste de la pratique."
+    },
+    {
+     "bloc": 2,
+     "debut": 52.1,
+     "fin": 53.9,
+     "texte": "Si tu choisis ta respiration,"
+    },
+    {
+     "bloc": 2,
+     "debut": 55.1,
+     "fin": 57.6,
+     "texte": "laisse-la aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 99.0,
+     "fin": 102.6,
+     "texte": "Porte doucement ton attention sur cette sensation."
+    },
+    {
+     "bloc": 3,
+     "debut": 104.4,
+     "fin": 107.6,
+     "texte": "Remarque ce qui est présent à cet endroit."
+    },
+    {
+     "bloc": 4,
+     "debut": 159.5,
+     "fin": 163.0,
+     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
+    },
+    {
+     "bloc": 4,
+     "debut": 164.1,
+     "fin": 167.1,
+     "texte": "ramène-la doucement vers ton repère."
+    },
+    {
+     "bloc": 4,
+     "debut": 168.9,
+     "fin": 171.5,
+     "texte": "C'est tout à fait normal de se distraire."
+    },
+    {
+     "bloc": 5,
+     "debut": 226.8,
+     "fin": 228.6,
+     "texte": "Reprends avec cette sensation,"
+    },
+    {
+     "bloc": 5,
+     "debut": 229.9,
+     "fin": 232.1,
+     "texte": "telle qu'elle se présente maintenant."
+    },
+    {
+     "bloc": 5,
+     "debut": 234.2,
+     "fin": 236.3,
+     "texte": "Si une pensée reste présente,"
+    },
+    {
+     "bloc": 5,
+     "debut": 236.7,
+     "fin": 241.2,
+     "texte": "tu peux revenir à ton repère sans attendre qu'elle disparaisse."
+    },
+    {
+     "bloc": 6,
+     "debut": 305.1,
+     "fin": 307.7,
+     "texte": "Où se trouve ton attention en ce moment ?"
+    },
+    {
+     "bloc": 6,
+     "debut": 309.4,
+     "fin": 310.7,
+     "texte": "Si elle est ailleurs,"
+    },
+    {
+     "bloc": 6,
+     "debut": 311.8,
+     "fin": 313.6,
+     "texte": "ramène-la tranquillement."
+    },
+    {
+     "bloc": 7,
+     "debut": 375.7,
+     "fin": 379.7,
+     "texte": "Tu peux relâcher un peu l'effort que tu fais pour te concentrer"
+    },
+    {
+     "bloc": 7,
+     "debut": 381.0,
+     "fin": 384.2,
+     "texte": "et simplement revenir à la sensation."
+    },
+    {
+     "bloc": 8,
+     "debut": 440.8,
+     "fin": 443.6,
+     "texte": "Continue à pratiquer à ton rythme."
+    },
+    {
+     "bloc": 9,
+     "debut": 506.3,
+     "fin": 507.7,
+     "texte": "Pour ces derniers instants,"
+    },
+    {
+     "bloc": 9,
+     "debut": 508.7,
+     "fin": 511.8,
+     "texte": "je te laisse poursuivre la pratique par toi-même."
+    },
+    {
+     "bloc": 10,
+     "debut": 557.0,
+     "fin": 561.0,
+     "texte": "Maintenant, retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 10,
+     "debut": 562.5,
+     "fin": 565.7,
+     "texte": "Si tu avais fermé les yeux, tu peux les ouvrir."
+    },
+    {
+     "bloc": 10,
+     "debut": 567.5,
+     "fin": 569.7,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 10,
+     "debut": 571.0,
+     "fin": 574.8,
+     "texte": "Quel serait le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 11,
+     "debut": 581.1,
+     "fin": 582.3,
+     "texte": "Quand tu te sens prêt,"
+    },
+    {
+     "bloc": 11,
+     "debut": 583.4,
+     "fin": 585.1,
+     "texte": "commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-10-leger",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 1,
+   "niveau": "leger",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "focus-10-leger-v1.mp3",
+   "taille": 7200638,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.6,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.0,
+     "fin": 8.1,
+     "texte": "Installe-toi confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 9.7,
+     "fin": 13.0,
+     "texte": "Tu peux garder les yeux ouverts ou les fermer."
+    },
+    {
+     "bloc": 2,
+     "debut": 28.3,
+     "fin": 30.2,
+     "texte": "Choisis un point d'attention,"
+    },
+    {
+     "bloc": 2,
+     "debut": 32.0,
+     "fin": 34.9,
+     "texte": "la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 36.9,
+     "fin": 40.0,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 41.8,
+     "fin": 44.9,
+     "texte": "Porte ton attention sur ce même repère."
+    },
+    {
+     "bloc": 2,
+     "debut": 46.5,
+     "fin": 49.7,
+     "texte": "Laisse ta respiration aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 157.2,
+     "fin": 161.2,
+     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
+    },
+    {
+     "bloc": 3,
+     "debut": 162.3,
+     "fin": 165.6,
+     "texte": "ramène-la doucement vers ton repère,"
+    },
+    {
+     "bloc": 3,
+     "debut": 166.9,
+     "fin": 168.4,
+     "texte": "sans te le reprocher."
+    },
+    {
+     "bloc": 4,
+     "debut": 295.6,
+     "fin": 298.5,
+     "texte": "Continue à pratiquer à ton rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 410.5,
+     "fin": 413.1,
+     "texte": "Où se trouve ton attention en ce moment ?"
+    },
+    {
+     "bloc": 5,
+     "debut": 415.4,
+     "fin": 416.8,
+     "texte": "Si elle s'est éloignée,"
+    },
+    {
+     "bloc": 5,
+     "debut": 417.9,
+     "fin": 421.6,
+     "texte": "retrouve simplement la sensation que tu avais choisie."
+    },
+    {
+     "bloc": 6,
+     "debut": 559.7,
+     "fin": 561.9,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 6,
+     "debut": 563.8,
+     "fin": 566.6,
+     "texte": "Rouvre les yeux si tu les avais fermés."
+    },
+    {
+     "bloc": 6,
+     "debut": 570.8,
+     "fin": 574.0,
+     "texte": "Choisis le premier geste de l'activité qui t'attend."
+    },
+    {
+     "bloc": 7,
+     "debut": 581.7,
+     "fin": 582.9,
+     "texte": "Quand tu te sens prêt,"
+    },
+    {
+     "bloc": 7,
+     "debut": 584.0,
+     "fin": 584.9,
+     "texte": "commence."
+    }
+   ]
+  },
+  {
    "id": "avant-3-soutenu",
    "intention": "avant",
    "minutes": 3,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 180,
    "voix": "phase",
@@ -1879,6 +2630,7 @@
    "id": "avant-3-equilibre",
    "intention": "avant",
    "minutes": 3,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 180,
    "voix": "phase",
@@ -2013,6 +2765,7 @@
    "id": "avant-3-leger",
    "intention": "avant",
    "minutes": 3,
+   "lot": 1,
    "niveau": "leger",
    "duree": 180,
    "voix": "phase",
@@ -2117,6 +2870,7 @@
    "id": "avant-5-soutenu",
    "intention": "avant",
    "minutes": 5,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 300,
    "voix": "phase",
@@ -2389,6 +3143,7 @@
    "id": "avant-5-equilibre",
    "intention": "avant",
    "minutes": 5,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 300,
    "voix": "phase",
@@ -2565,6 +3320,7 @@
    "id": "avant-5-leger",
    "intention": "avant",
    "minutes": 5,
+   "lot": 1,
    "niveau": "leger",
    "duree": 300,
    "voix": "phase",
@@ -2699,6 +3455,7 @@
    "id": "redescendre-5",
    "intention": "redescendre",
    "minutes": 5,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 300,
    "voix": "phase",
@@ -3055,6 +3812,7 @@
    "id": "redescendre-5-equilibre",
    "intention": "redescendre",
    "minutes": 5,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 300,
    "voix": "phase",
@@ -3291,6 +4049,7 @@
    "id": "redescendre-5-leger",
    "intention": "redescendre",
    "minutes": 5,
+   "lot": 1,
    "niveau": "leger",
    "duree": 300,
    "voix": "phase",
@@ -3437,6 +4196,7 @@
    "id": "tete-10-soutenu",
    "intention": "tete",
    "minutes": 10,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 600,
    "voix": "phase",
@@ -3925,6 +4685,7 @@
    "id": "tete-10-equilibre",
    "intention": "tete",
    "minutes": 10,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 600,
    "voix": "phase",
@@ -4209,6 +4970,7 @@
    "id": "tete-10-leger",
    "intention": "tete",
    "minutes": 10,
+   "lot": 1,
    "niveau": "leger",
    "duree": 600,
    "voix": "phase",
@@ -4349,6 +5111,7 @@
    "id": "tete-15-soutenu",
    "intention": "tete",
    "minutes": 15,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 900,
    "voix": "phase",
@@ -4945,6 +5708,7 @@
    "id": "tete-15-equilibre",
    "intention": "tete",
    "minutes": 15,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 900,
    "voix": "phase",
@@ -5271,6 +6035,7 @@
    "id": "tete-15-leger",
    "intention": "tete",
    "minutes": 15,
+   "lot": 1,
    "niveau": "leger",
    "duree": 900,
    "voix": "phase",
@@ -5435,6 +6200,7 @@
    "id": "dormir-15-soutenu",
    "intention": "dormir",
    "minutes": 15,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 900,
    "voix": "phase",
@@ -5935,6 +6701,7 @@
    "id": "dormir-15-equilibre",
    "intention": "dormir",
    "minutes": 15,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 900,
    "voix": "phase",
@@ -6225,6 +6992,7 @@
    "id": "dormir-15-leger",
    "intention": "dormir",
    "minutes": 15,
+   "lot": 1,
    "niveau": "leger",
    "duree": 900,
    "voix": "phase",
@@ -6425,6 +7193,7 @@
    "id": "dormir-20-soutenu",
    "intention": "dormir",
    "minutes": 20,
+   "lot": 1,
    "niveau": "soutenu",
    "duree": 1200,
    "voix": "phase",
@@ -6985,6 +7754,7 @@
    "id": "dormir-20-equilibre",
    "intention": "dormir",
    "minutes": 20,
+   "lot": 1,
    "niveau": "equilibre",
    "duree": 1200,
    "voix": "phase",
@@ -7335,6 +8105,7 @@
    "id": "dormir-20-leger",
    "intention": "dormir",
    "minutes": 20,
+   "lot": 1,
    "niveau": "leger",
    "duree": 1200,
    "voix": "phase",
@@ -7568,261 +8339,71 @@
    ]
   },
   {
-   "id": "silence-5-ocean",
-   "intention": "silence",
-   "minutes": 5,
-   "ambiance": "ocean",
-   "duree": 300,
-   "voix": null,
-   "fichier": "silence-5-ocean-v1.mp3",
-   "taille": 4800838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-10-ocean",
-   "intention": "silence",
-   "minutes": 10,
-   "ambiance": "ocean",
-   "duree": 600,
-   "voix": null,
-   "fichier": "silence-10-ocean-v1.mp3",
-   "taille": 9600838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-15-ocean",
-   "intention": "silence",
-   "minutes": 15,
-   "ambiance": "ocean",
-   "duree": 900,
-   "voix": null,
-   "fichier": "silence-15-ocean-v1.mp3",
-   "taille": 14400838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-ocean",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "ocean",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-ocean-v1.mp3",
-   "taille": 19200838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-5-pluie",
-   "intention": "silence",
-   "minutes": 5,
-   "ambiance": "pluie",
-   "duree": 300,
-   "voix": null,
-   "fichier": "silence-5-pluie-v1.mp3",
-   "taille": 4800830,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-10-pluie",
-   "intention": "silence",
-   "minutes": 10,
-   "ambiance": "pluie",
-   "duree": 600,
-   "voix": null,
-   "fichier": "silence-10-pluie-v1.mp3",
-   "taille": 9600830,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-15-pluie",
-   "intention": "silence",
-   "minutes": 15,
-   "ambiance": "pluie",
-   "duree": 900,
-   "voix": null,
-   "fichier": "silence-15-pluie-v1.mp3",
-   "taille": 14400830,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-pluie",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "pluie",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-pluie-v1.mp3",
-   "taille": 19200830,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
    "id": "silence-5-foret",
    "intention": "silence",
    "minutes": 5,
+   "lot": 1,
    "ambiance": "foret",
    "duree": 300,
    "voix": null,
-   "fichier": "silence-5-foret-v1.mp3",
-   "taille": 4800838,
-   "versionFichier": "v1",
+   "fichier": "silence-5-foret-v2.mp3",
+   "taille": 9601622,
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": []
   },
   {
-   "id": "silence-10-foret",
-   "intention": "silence",
-   "minutes": 10,
-   "ambiance": "foret",
-   "duree": 600,
-   "voix": null,
-   "fichier": "silence-10-foret-v1.mp3",
-   "taille": 9600838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-15-foret",
-   "intention": "silence",
-   "minutes": 15,
-   "ambiance": "foret",
-   "duree": 900,
-   "voix": null,
-   "fichier": "silence-15-foret-v1.mp3",
-   "taille": 14400838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-foret",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "foret",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-foret-v1.mp3",
-   "taille": 19200838,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-5-vent",
+   "id": "silence-5-brise",
    "intention": "silence",
    "minutes": 5,
-   "ambiance": "vent",
+   "lot": 1,
+   "ambiance": "brise",
    "duree": 300,
    "voix": null,
-   "fichier": "silence-5-vent-v1.mp3",
-   "taille": 4800829,
+   "fichier": "silence-5-brise-v1.mp3",
+   "taille": 12001989,
    "versionFichier": "v1",
    "respiration": "libre",
    "phrases": []
   },
   {
-   "id": "silence-10-vent",
-   "intention": "silence",
-   "minutes": 10,
-   "ambiance": "vent",
-   "duree": 600,
-   "voix": null,
-   "fichier": "silence-10-vent-v1.mp3",
-   "taille": 9600829,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-15-vent",
-   "intention": "silence",
-   "minutes": 15,
-   "ambiance": "vent",
-   "duree": 900,
-   "voix": null,
-   "fichier": "silence-15-vent-v1.mp3",
-   "taille": 14400829,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-vent",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "vent",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-vent-v1.mp3",
-   "taille": 19200829,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-5-riviere",
+   "id": "silence-5-eau",
    "intention": "silence",
    "minutes": 5,
-   "ambiance": "riviere",
+   "lot": 1,
+   "ambiance": "eau",
    "duree": 300,
    "voix": null,
-   "fichier": "silence-5-riviere-v1.mp3",
-   "taille": 4800842,
+   "fichier": "silence-5-eau-v1.mp3",
+   "taille": 12001992,
    "versionFichier": "v1",
    "respiration": "libre",
    "phrases": []
   },
   {
-   "id": "silence-10-riviere",
+   "id": "silence-5-nuit",
    "intention": "silence",
-   "minutes": 10,
-   "ambiance": "riviere",
-   "duree": 600,
+   "minutes": 5,
+   "lot": 1,
+   "ambiance": "nuit",
+   "duree": 300,
    "voix": null,
-   "fichier": "silence-10-riviere-v1.mp3",
-   "taille": 9600842,
+   "fichier": "silence-5-nuit-v1.mp3",
+   "taille": 9601606,
    "versionFichier": "v1",
    "respiration": "libre",
    "phrases": []
   },
   {
-   "id": "silence-15-riviere",
+   "id": "silence-5-lune",
    "intention": "silence",
-   "minutes": 15,
-   "ambiance": "riviere",
-   "duree": 900,
+   "minutes": 5,
+   "lot": 1,
+   "ambiance": "lune",
+   "duree": 300,
    "voix": null,
-   "fichier": "silence-15-riviere-v1.mp3",
-   "taille": 14400842,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-riviere",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "riviere",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-riviere-v1.mp3",
-   "taille": 19200842,
+   "fichier": "silence-5-lune-v1.mp3",
+   "taille": 9601606,
    "versionFichier": "v1",
    "respiration": "libre",
    "phrases": []
@@ -7831,51 +8412,13 @@
    "id": "silence-5-feu",
    "intention": "silence",
    "minutes": 5,
+   "lot": 1,
    "ambiance": "feu",
    "duree": 300,
    "voix": null,
-   "fichier": "silence-5-feu-v1.mp3",
-   "taille": 4800828,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-10-feu",
-   "intention": "silence",
-   "minutes": 10,
-   "ambiance": "feu",
-   "duree": 600,
-   "voix": null,
-   "fichier": "silence-10-feu-v1.mp3",
-   "taille": 9600828,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-15-feu",
-   "intention": "silence",
-   "minutes": 15,
-   "ambiance": "feu",
-   "duree": 900,
-   "voix": null,
-   "fichier": "silence-15-feu-v1.mp3",
-   "taille": 14400828,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": []
-  },
-  {
-   "id": "silence-20-feu",
-   "intention": "silence",
-   "minutes": 20,
-   "ambiance": "feu",
-   "duree": 1200,
-   "voix": null,
-   "fichier": "silence-20-feu-v1.mp3",
-   "taille": 19200828,
-   "versionFichier": "v1",
+   "fichier": "silence-5-feu-v2.mp3",
+   "taille": 12001991,
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": []
   }
