@@ -1,0 +1,56 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#F3F0FA"><meta name="robots" content="noindex"><title>Essai du son</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><link rel="icon" href="icone-192.png">
+<style>
+*{box-sizing:border-box}body{background:#F3F0FA;color:#38274A;font:500 16px/1.45 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 24px) 20px calc(env(safe-area-inset-bottom) + 40px);max-width:520px;margin:auto}
+h1{font:600 34px/1.1 Georgia,serif;margin:0 0 8px}p{margin:0 0 12px}.sec{color:#685C77;font-size:14.5px}
+ol{list-style:none;margin:8px 0 24px;padding:0}li{border-bottom:1px solid rgba(56,39,74,.18);padding:18px 0}li b{display:block;font-size:17px;margin-bottom:4px}
+button{min-height:48px;padding:0 18px;border:1px solid #674296;border-radius:12px;background:none;color:#674296;font:600 15px/1.2 -apple-system,system-ui,sans-serif;margin-top:8px}button.plein{background:#674296;color:#fff;width:100%}button:disabled{opacity:.45}
+.res{margin:10px 0 0;font-weight:700;font-size:15px}.ok{color:#2F6B4F}.non{color:#943846}
+#barre{position:sticky;top:0;background:#F3F0FA;padding:14px 0;border-bottom:1px solid rgba(56,39,74,.18);z-index:2}#temps{font:600 30px/1.2 -apple-system,system-ui,sans-serif;font-variant-numeric:tabular-nums}[hidden]{display:none!important}
+</style></head><body>
+<h1>Essai du son</h1><p class="sec">Cette page vérifie que le son tient sur ton iPhone. Elle est séparée de TRACKMODE et ne lit aucune de tes données.</p>
+<p id="conseil" class="non" hidden>Installe d’abord cette page. Touche Partager, puis « Sur l’écran d’accueil », et ouvre-la depuis son icône.</p>
+<div id="barre" role="status"><div id="etat">Préparation…</div><div id="temps" hidden></div><button id="reprendre" hidden>Reprendre</button> <button id="stop" hidden>Arrêter</button></div>
+<ol id="liste"></ol><button class="plein" id="copier">Copier mes résultats</button><p class="sec" id="copie" role="status" style="margin-top:10px"></p>
+<script>
+(()=>{'use strict';
+const S={med:{f:'redescendre-5-v6.mp3',t:4800836,d:300,n:'Redescendre, 5 minutes'},amb:{f:'ambiance-20-essai.mp3',t:14400869,d:1200,n:'Ambiance, 20 minutes'}};
+const T=[['1','med','Écran verrouillé, 5 minutes','Touche Lancer, verrouille l’écran et dépose ton téléphone. Reviens quand le son est fini.'],
+['2','med','Mode économie d’énergie','Active le mode économie d’énergie, puis refais la même chose.'],
+['3','med','Mode avion','Ferme complètement cette page, active le mode avion, rouvre-la depuis son icône et touche Lancer. Une minute suffit.'],
+['4','med','Interruption','Touche Lancer, puis fais-toi appeler ou lance une autre musique. Reviens ici et touche Reprendre.'],
+['5','amb','Écran verrouillé, 20 minutes','Garde celui-ci pour la fin. Même chose que le premier, avec l’ambiance seule.']];
+const $=i=>document.getElementById(i),mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+let R={};try{R=JSON.parse(localStorage.getItem('tm-essai')||'{}')||{}}catch(e){}
+const garde=()=>{try{localStorage.setItem('tm-essai',JSON.stringify(R))}catch(e){}};
+const a=new Audio();a.preload='auto';a.setAttribute('playsinline','');
+let en=null,absent=null;const url={},rate={};
+const inst=!!(navigator.standalone||matchMedia('(display-mode: standalone)').matches);$('conseil').hidden=inst;
+function liste(){$('liste').innerHTML=T.map(([k,s,t,x])=>`<li><b>${k}. ${t}</b><span class="sec">${x}</span><br><button data-k="${k}" ${url[s]&&!en?'':'disabled'}>${url[s]?'Lancer':rate[s]?'Son absent':'Téléchargement…'}</button>${(R[k]||[]).map(r=>`<p class="res ${r.ok?'ok':'non'}">${r.x}</p>`).join('')}</li>`).join('')}
+function note(ok,x){if(!en)return;R[en.k]=[...(R[en.k]||[]),{ok,x}].slice(-6);garde();liste()}
+async function son(k){const s=S[k],u=new URL(s.f,location.href).href;let c=null,b=null;try{c=await caches.open('tm-sons-v1')}catch(e){}
+ try{const r=await c?.match(u);if(r){b=await r.blob();if(b.size!==s.t)b=null}}catch(e){}
+ if(!b){const r=await fetch(u);if(!r.ok)throw Error(r.status);b=new Blob([await r.arrayBuffer()],{type:'audio/mpeg'});if(b.size!==s.t)throw Error('taille');try{await c?.put(u,new Response(b,{headers:{'content-type':'audio/mpeg'}}))}catch(e){}}
+ url[k]=URL.createObjectURL(b)}
+const repos=()=>{$('etat').textContent=url.med&&url.amb?'Les deux sons sont dans ton téléphone.':'Il manque un son. Vérifie ta connexion, puis ferme et rouvre la page.'};
+async function prepare(){for(const k of ['med','amb']){if(!en)$('etat').textContent='Téléchargement : '+S[k].n;liste();try{await son(k)}catch(e){rate[k]=true}liste()}if(!en)repos()}
+function vue(){const on=!!en;$('temps').hidden=!on;$('stop').hidden=!on;$('reprendre').hidden=!(on&&a.paused&&!a.ended&&en.parti);if(on)$('temps').textContent=mmss((Number.isFinite(a.duration)?a.duration:S[en.s].d)-a.currentTime)}
+function fin(){en=null;absent=null;a.pause();try{if(navigator.mediaSession)navigator.mediaSession.metadata=null}catch(e){}repos();vue();liste()}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||en)return;const t=T.find(x=>x[0]===b.dataset.k);
+ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(x){}
+ a.src=url[t[1]];const p=a.play();en={k:t[0],s:t[1],parti:false,coupe:null,moi:false};$('etat').textContent=S[t[1]].n;
+ try{navigator.mediaSession.metadata=new MediaMetadata({title:S[t[1]].n,artist:'PHASE'});navigator.mediaSession.setActionHandler('play',()=>a.play());navigator.mediaSession.setActionHandler('pause',()=>a.pause())}catch(x){}
+ p.catch(()=>{if(en&&!en.moi){note(false,'Le son n’a pas démarré.');fin()}});if(!navigator.onLine)note(true,'Démarré sans réseau.');liste();vue()});
+a.addEventListener('playing',()=>{if(en){if(en.coupe!=null){note(true,`Repris à ${mmss(en.coupe)}.`);en.coupe=null}en.parti=true}vue()});
+a.addEventListener('pause',()=>{if(en&&!a.ended&&!en.moi){en.coupe=a.currentTime;note(en.k==='4',`Son coupé à ${mmss(a.currentTime)}.`)}vue()});
+/* au retour : le temps d'absence est comparé au temps réellement joué */
+function retour(){if(!absent||!en)return;const w=(Date.now()-absent.w)/1000,d=a.currentTime-absent.t,att=Math.min(w,(Number.isFinite(a.duration)?a.duration:S[en.s].d)-absent.t);absent=null;if(w<5)return;
+ const ok=Math.abs(att-d)<3;note(ok,ok?`Absent ${mmss(w)}, le son a continué sans coupure.`:`Absent ${mmss(w)}, le son n’a joué que ${mmss(d)}.`)}
+function termine(){if(!en)return;note(true,'Écouté jusqu’au bout.');fin()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(en&&!a.paused)absent={w:Date.now(),t:a.currentTime}}else{retour();if(en&&a.ended)termine();vue()}});
+a.addEventListener('ended',()=>{if(!document.hidden){retour();termine()}});a.addEventListener('timeupdate',vue);
+$('reprendre').onclick=()=>a.play().catch(()=>{});$('stop').onclick=()=>{if(!en)return;en.moi=true;note(true,`Arrêté par toi à ${mmss(a.currentTime)}.`);fin()};
+$('copier').onclick=async()=>{const x='Essai du son, '+new Date().toLocaleString('fr-CA')+'\nInstallé sur l’écran d’accueil : '+(inst?'oui':'non')+'\n'+navigator.userAgent+'\n'+T.map(([k,,t])=>`${k}. ${t}\n`+((R[k]||[]).map(r=>'   '+(r.ok?'OK  ':'NON ')+r.x).join('\n')||'   pas fait')).join('\n');
+ try{await navigator.clipboard.writeText(x);$('copie').textContent='Copié. Colle-le dans notre conversation.'}catch(e){$('copie').textContent='Copie impossible. Envoie-moi une capture d’écran.'}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
+liste();prepare()})();
+</script></body></html>

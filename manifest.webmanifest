@@ -1,0 +1,22 @@
+{
+ "name": "Essai du son",
+ "short_name": "Essai du son",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F3F0FA",
+ "theme_color": "#F3F0FA",
+ "lang": "fr-CA",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "meditations": [
+  {
+   "id": "redescendre-5",
+   "intention": "redescendre",
+   "minutes": 5,
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "redescendre-5-v6.mp3",
+   "taille": 4800836,
+   "versionFichier": "v6",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.5,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.0,
+     "fin": 9.8,
+     "texte": "Je te propose de prendre ces prochaines minutes pour ralentir un peu."
+    },
+    {
+     "bloc": 1,
+     "debut": 11.0,
+     "fin": 13.5,
+     "texte": "Peu importe ce que tu faisais avant d'arriver ici,"
+    },
+    {
+     "bloc": 1,
+     "debut": 14.5,
+     "fin": 15.7,
+     "texte": "accorde-toi ce moment."
+    },
+    {
+     "bloc": 1,
+     "debut": 17.5,
+     "fin": 19.3,
+     "texte": "Installe-toi confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.4,
+     "fin": 22.2,
+     "texte": "Laisse tes mains se déposer,"
+    },
+    {
+     "bloc": 1,
+     "debut": 23.3,
+     "fin": 27.1,
+     "texte": "et trouve une position dans laquelle ton corps peut se reposer."
+    },
+    {
+     "bloc": 1,
+     "debut": 28.8,
+     "fin": 31.9,
+     "texte": "Si tu te sens à l'aise, ferme doucement les yeux."
+    },
+    {
+     "bloc": 1,
+     "debut": 33.1,
+     "fin": 36.6,
+     "texte": "Sinon, laisse ton regard se poser devant toi."
+    },
+    {
+     "bloc": 1,
+     "debut": 39.7,
+     "fin": 42.3,
+     "texte": "Sens le poids de ton corps sur ce qui te soutient."
+    },
+    {
+     "bloc": 1,
+     "debut": 43.8,
+     "fin": 46.3,
+     "texte": "Tu n'as rien de particulier à faire pour l'instant."
+    },
+    {
+     "bloc": 1,
+     "debut": 47.2,
+     "fin": 49.1,
+     "texte": "Juste être ici."
+    },
+    {
+     "bloc": 2,
+     "debut": 57.6,
+     "fin": 60.9,
+     "texte": "Commence à porter ton attention sur ta respiration."
+    },
+    {
+     "bloc": 2,
+     "debut": 62.5,
+     "fin": 64.5,
+     "texte": "Observe l'air qui entre…"
+    },
+    {
+     "bloc": 2,
+     "debut": 66.2,
+     "fin": 68.0,
+     "texte": "puis l'air qui ressort."
+    },
+    {
+     "bloc": 2,
+     "debut": 69.6,
+     "fin": 71.9,
+     "texte": "Sans chercher à modifier ton rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 81.9,
+     "fin": 87.3,
+     "texte": "Maintenant, je t'invite à prendre une inspiration douce et confortable…"
+    },
+    {
+     "bloc": 3,
+     "debut": 89.7,
+     "fin": 92.6,
+     "texte": "Puis à laisser l'air ressortir lentement."
+    },
+    {
+     "bloc": 4,
+     "debut": 100.8,
+     "fin": 101.8,
+     "texte": "Encore une fois."
+    },
+    {
+     "bloc": 4,
+     "debut": 102.9,
+     "fin": 104.8,
+     "texte": "Inspire, tranquillement…"
+    },
+    {
+     "bloc": 4,
+     "debut": 107.5,
+     "fin": 111.7,
+     "texte": "Et expire… en laissant tes épaules redescendre."
+    },
+    {
+     "bloc": 5,
+     "debut": 120.0,
+     "fin": 122.0,
+     "texte": "Continue à ton propre rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 122.9,
+     "fin": 124.5,
+     "texte": "Si c'est agréable pour toi,"
+    },
+    {
+     "bloc": 5,
+     "debut": 125.3,
+     "fin": 130.2,
+     "texte": "laisse chaque expiration durer un peu plus longtemps que l'inspiration."
+    },
+    {
+     "bloc": 5,
+     "debut": 131.6,
+     "fin": 132.7,
+     "texte": "Sans forcer."
+    },
+    {
+     "bloc": 5,
+     "debut": 133.9,
+     "fin": 135.6,
+     "texte": "Sans retenir ton souffle."
+    },
+    {
+     "bloc": 5,
+     "debut": 137.4,
+     "fin": 140.5,
+     "texte": "Je te laisse quelques instants pour retrouver ce rythme."
+    },
+    {
+     "bloc": 6,
+     "debut": 153.9,
+     "fin": 155.4,
+     "texte": "À chaque expiration,"
+    },
+    {
+     "bloc": 6,
+     "debut": 156.3,
+     "fin": 160.8,
+     "texte": "laisse ton corps se relâcher un peu plus, si c'est possible."
+    },
+    {
+     "bloc": 6,
+     "debut": 162.4,
+     "fin": 163.4,
+     "texte": "Les épaules…"
+    },
+    {
+     "bloc": 6,
+     "debut": 165.1,
+     "fin": 166.3,
+     "texte": "La mâchoire…"
+    },
+    {
+     "bloc": 6,
+     "debut": 168.1,
+     "fin": 168.7,
+     "texte": "Les mains…"
+    },
+    {
+     "bloc": 6,
+     "debut": 170.5,
+     "fin": 172.4,
+     "texte": "Il n'y a rien à provoquer."
+    },
+    {
+     "bloc": 7,
+     "debut": 180.7,
+     "fin": 182.9,
+     "texte": "Peut-être que certaines pensées reviennent."
+    },
+    {
+     "bloc": 7,
+     "debut": 183.8,
+     "fin": 187.6,
+     "texte": "Des choses à faire, des conversations, des préoccupations."
+    },
+    {
+     "bloc": 7,
+     "debut": 188.9,
+     "fin": 190.6,
+     "texte": "C'est tout à fait normal."
+    },
+    {
+     "bloc": 7,
+     "debut": 192.1,
+     "fin": 193.5,
+     "texte": "Lorsque tu t'en rends compte,"
+    },
+    {
+     "bloc": 7,
+     "debut": 194.5,
+     "fin": 198.1,
+     "texte": "ramène doucement ton attention vers ta respiration."
+    },
+    {
+     "bloc": 7,
+     "debut": 199.8,
+     "fin": 201.2,
+     "texte": "L'air qui entre…"
+    },
+    {
+     "bloc": 7,
+     "debut": 203.0,
+     "fin": 204.7,
+     "texte": "Et l'air qui ressort."
+    },
+    {
+     "bloc": 8,
+     "debut": 214.5,
+     "fin": 219.3,
+     "texte": "Maintenant, relâche toute intention de contrôler ta respiration."
+    },
+    {
+     "bloc": 8,
+     "debut": 220.7,
+     "fin": 224.1,
+     "texte": "Laisse ton corps retrouver son rythme naturel."
+    },
+    {
+     "bloc": 8,
+     "debut": 225.9,
+     "fin": 228.6,
+     "texte": "Prends un instant pour observer comment tu te sens."
+    },
+    {
+     "bloc": 8,
+     "debut": 230.2,
+     "fin": 233.4,
+     "texte": "Il n'est pas nécessaire que quelque chose ait changé."
+    },
+    {
+     "bloc": 8,
+     "debut": 236.5,
+     "fin": 240.1,
+     "texte": "Commence doucement à retrouver les sensations de ton corps."
+    },
+    {
+     "bloc": 8,
+     "debut": 241.3,
+     "fin": 243.6,
+     "texte": "Les points de contact avec ce qui te soutient."
+    },
+    {
+     "bloc": 8,
+     "debut": 244.9,
+     "fin": 246.4,
+     "texte": "Les sons autour de toi."
+    },
+    {
+     "bloc": 8,
+     "debut": 247.9,
+     "fin": 249.7,
+     "texte": "La présence de la pièce."
+    },
+    {
+     "bloc": 9,
+     "debut": 257.6,
+     "fin": 258.9,
+     "texte": "Lorsque tu te sens prêt,"
+    },
+    {
+     "bloc": 9,
+     "debut": 259.8,
+     "fin": 261.4,
+     "texte": "bouge légèrement les doigts"
+    },
+    {
+     "bloc": 9,
+     "debut": 262.2,
+     "fin": 263.8,
+     "texte": "et, si tes yeux étaient fermés,"
+    },
+    {
+     "bloc": 9,
+     "debut": 264.4,
+     "fin": 266.6,
+     "texte": "laisse-les s'ouvrir doucement."
+    },
+    {
+     "bloc": 9,
+     "debut": 268.5,
+     "fin": 270.1,
+     "texte": "Avant de reprendre ta journée,"
+    },
+    {
+     "bloc": 9,
+     "debut": 270.9,
+     "fin": 274.0,
+     "texte": "prends une dernière respiration confortable."
+    },
+    {
+     "bloc": 9,
+     "debut": 276.4,
+     "fin": 278.4,
+     "texte": "Merci d'avoir pris ce moment pour toi."
+    },
+    {
+     "bloc": 9,
+     "debut": 279.2,
+     "fin": 282.7,
+     "texte": "Et rappelle-toi que tu peux retrouver cet espace de calme,"
+    },
+    {
+     "bloc": 9,
+     "debut": 283.4,
+     "fin": 285.0,
+     "texte": "une respiration à la fois."
+    }
+   ]
+  }
+ ]
+}
