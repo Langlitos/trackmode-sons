@@ -2,15 +2,2709 @@
  "version": 1,
  "meditations": [
   {
+   "id": "reveil-5-soutenu",
+   "intention": "reveil",
+   "minutes": 5,
+   "niveau": "soutenu",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "reveil-5-soutenu-v3.mp3",
+   "taille": 3600654,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.8,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 7.0,
+     "fin": 11.1,
+     "texte": "Tu peux rester allongé ou t'installer en position assise."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.6,
+     "fin": 16.0,
+     "texte": "Prends un instant pour sentir les endroits"
+    },
+    {
+     "bloc": 1,
+     "debut": 16.1,
+     "fin": 17.7,
+     "texte": "où ton corps repose sur ce qui te soutient."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.8,
+     "fin": 22.7,
+     "texte": "Remarque le poids de ton corps,"
+    },
+    {
+     "bloc": 1,
+     "debut": 23.7,
+     "fin": 26.1,
+     "texte": "sans chercher à changer ta position."
+    },
+    {
+     "bloc": 2,
+     "debut": 48.2,
+     "fin": 51.5,
+     "texte": "Porte ton attention sur les sensations présentes,"
+    },
+    {
+     "bloc": 2,
+     "debut": 53.1,
+     "fin": 54.7,
+     "texte": "le contact du tissu,"
+    },
+    {
+     "bloc": 2,
+     "debut": 56.4,
+     "fin": 58.6,
+     "texte": "la température de l'air sur ta peau"
+    },
+    {
+     "bloc": 2,
+     "debut": 60.2,
+     "fin": 61.9,
+     "texte": "ou la position de tes mains."
+    },
+    {
+     "bloc": 3,
+     "debut": 90.3,
+     "fin": 94.8,
+     "texte": "Observe aussi le mouvement naturel de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 96.6,
+     "fin": 99.4,
+     "texte": "Il n'est pas nécessaire de modifier ton rythme."
+    },
+    {
+     "bloc": 4,
+     "debut": 122.4,
+     "fin": 124.6,
+     "texte": "Comment se sent ton corps ce matin ?"
+    },
+    {
+     "bloc": 4,
+     "debut": 126.0,
+     "fin": 127.6,
+     "texte": "Encore un peu lourd,"
+    },
+    {
+     "bloc": 4,
+     "debut": 128.4,
+     "fin": 129.3,
+     "texte": "engourdi"
+    },
+    {
+     "bloc": 4,
+     "debut": 130.4,
+     "fin": 131.9,
+     "texte": "ou déjà bien réveillé."
+    },
+    {
+     "bloc": 4,
+     "debut": 133.6,
+     "fin": 135.8,
+     "texte": "Tout ça peut simplement être là."
+    },
+    {
+     "bloc": 5,
+     "debut": 164.0,
+     "fin": 165.2,
+     "texte": "Quand tu en as envie,"
+    },
+    {
+     "bloc": 5,
+     "debut": 166.3,
+     "fin": 168.0,
+     "texte": "bouge doucement les doigts,"
+    },
+    {
+     "bloc": 5,
+     "debut": 168.8,
+     "fin": 169.9,
+     "texte": "puis les orteils."
+    },
+    {
+     "bloc": 6,
+     "debut": 192.4,
+     "fin": 195.2,
+     "texte": "Tu peux mobiliser les poignets et les chevilles"
+    },
+    {
+     "bloc": 6,
+     "debut": 196.5,
+     "fin": 198.4,
+     "texte": "ou étirer légèrement les bras."
+    },
+    {
+     "bloc": 6,
+     "debut": 200.7,
+     "fin": 202.9,
+     "texte": "Prends le temps de sentir ces mouvements."
+    },
+    {
+     "bloc": 7,
+     "debut": 235.3,
+     "fin": 238.6,
+     "texte": "Écoute maintenant les sons autour de toi."
+    },
+    {
+     "bloc": 7,
+     "debut": 240.3,
+     "fin": 241.8,
+     "texte": "Si tes yeux sont fermés,"
+    },
+    {
+     "bloc": 7,
+     "debut": 243.0,
+     "fin": 244.3,
+     "texte": "ouvre-les doucement."
+    },
+    {
+     "bloc": 7,
+     "debut": 246.8,
+     "fin": 250.4,
+     "texte": "Laisse ton regard se poser sur ce qui t'entoure."
+    },
+    {
+     "bloc": 8,
+     "debut": 274.6,
+     "fin": 277.7,
+     "texte": "Prends encore un instant avant de changer de position."
+    },
+    {
+     "bloc": 8,
+     "debut": 279.1,
+     "fin": 282.0,
+     "texte": "Tu pourras poursuivre ta journée à ton rythme."
+    },
+    {
+     "bloc": 8,
+     "debut": 283.2,
+     "fin": 285.1,
+     "texte": "Je te souhaite une belle journée."
+    }
+   ]
+  },
+  {
+   "id": "reveil-5-equilibre",
+   "intention": "reveil",
+   "minutes": 5,
+   "niveau": "equilibre",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "reveil-5-equilibre-v3.mp3",
+   "taille": 3600654,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.8,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 7.0,
+     "fin": 10.1,
+     "texte": "Prenons quelques minutes pour nous réveiller tranquillement."
+    },
+    {
+     "bloc": 1,
+     "debut": 11.7,
+     "fin": 15.2,
+     "texte": "Tu peux rester allongé ou t'installer en position assise."
+    },
+    {
+     "bloc": 1,
+     "debut": 18.4,
+     "fin": 19.9,
+     "texte": "Sens le poids de ton corps"
+    },
+    {
+     "bloc": 1,
+     "debut": 20.5,
+     "fin": 24.0,
+     "texte": "et les endroits où il repose, sur ce qui te soutient."
+    },
+    {
+     "bloc": 1,
+     "debut": 26.2,
+     "fin": 28.8,
+     "texte": "Prends le temps de sentir ces contacts."
+    },
+    {
+     "bloc": 2,
+     "debut": 61.2,
+     "fin": 64.8,
+     "texte": "Remarque maintenant quelques sensations dans ton corps,"
+    },
+    {
+     "bloc": 2,
+     "debut": 66.3,
+     "fin": 68.0,
+     "texte": "la température sur ta peau,"
+    },
+    {
+     "bloc": 2,
+     "debut": 69.6,
+     "fin": 74.3,
+     "texte": "le contact du tissu ou le mouvement de ta respiration."
+    },
+    {
+     "bloc": 2,
+     "debut": 78.0,
+     "fin": 82.0,
+     "texte": "Laisse ta respiration suivre son rythme naturel"
+    },
+    {
+     "bloc": 2,
+     "debut": 83.3,
+     "fin": 87.6,
+     "texte": "et observe simplement ce que tu ressens ce matin."
+    },
+    {
+     "bloc": 3,
+     "debut": 140.1,
+     "fin": 143.2,
+     "texte": "Tu peux commencer à bouger doucement les doigts,"
+    },
+    {
+     "bloc": 3,
+     "debut": 144.0,
+     "fin": 145.1,
+     "texte": "puis les orteils."
+    },
+    {
+     "bloc": 3,
+     "debut": 148.4,
+     "fin": 151.5,
+     "texte": "Si tu en as envie, étire un peu tes bras"
+    },
+    {
+     "bloc": 3,
+     "debut": 152.2,
+     "fin": 155.3,
+     "texte": "ou mobilise doucement tes chevilles et tes poignets."
+    },
+    {
+     "bloc": 3,
+     "debut": 157.1,
+     "fin": 160.5,
+     "texte": "Continue quelques instants à ton rythme."
+    },
+    {
+     "bloc": 4,
+     "debut": 206.9,
+     "fin": 210.0,
+     "texte": "Porte maintenant ton attention sur ce qui t'entoure,"
+    },
+    {
+     "bloc": 4,
+     "debut": 211.4,
+     "fin": 212.1,
+     "texte": "les sons,"
+    },
+    {
+     "bloc": 4,
+     "debut": 213.4,
+     "fin": 214.5,
+     "texte": "la lumière,"
+    },
+    {
+     "bloc": 4,
+     "debut": 215.6,
+     "fin": 217.5,
+     "texte": "la présence de la pièce."
+    },
+    {
+     "bloc": 4,
+     "debut": 220.1,
+     "fin": 224.0,
+     "texte": "Si tes yeux sont fermés, laisse-les s'ouvrir doucement"
+    },
+    {
+     "bloc": 4,
+     "debut": 225.1,
+     "fin": 227.6,
+     "texte": "et prends le temps de regarder autour de toi."
+    },
+    {
+     "bloc": 5,
+     "debut": 269.0,
+     "fin": 272.7,
+     "texte": "Avant de poursuivre ta journée, reste encore un instant ici."
+    },
+    {
+     "bloc": 5,
+     "debut": 274.4,
+     "fin": 277.2,
+     "texte": "Tu pourras changer de position lorsque tu en auras envie,"
+    },
+    {
+     "bloc": 5,
+     "debut": 278.1,
+     "fin": 279.2,
+     "texte": "sans te presser."
+    },
+    {
+     "bloc": 5,
+     "debut": 283.1,
+     "fin": 285.1,
+     "texte": "Je te souhaite une belle journée."
+    }
+   ]
+  },
+  {
+   "id": "reveil-5-leger",
+   "intention": "reveil",
+   "minutes": 5,
+   "niveau": "leger",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "reveil-5-leger-v3.mp3",
+   "taille": 3600654,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.8,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.5,
+     "fin": 9.8,
+     "texte": "Que tu sois encore allongé ou déjà assis,"
+    },
+    {
+     "bloc": 1,
+     "debut": 11.1,
+     "fin": 14.8,
+     "texte": "prends un moment pour sentir les points de contact de ton corps."
+    },
+    {
+     "bloc": 2,
+     "debut": 61.8,
+     "fin": 64.0,
+     "texte": "Remarque les sensations sur ta peau,"
+    },
+    {
+     "bloc": 2,
+     "debut": 65.1,
+     "fin": 65.8,
+     "texte": "dans tes mains"
+    },
+    {
+     "bloc": 2,
+     "debut": 66.8,
+     "fin": 69.8,
+     "texte": "et le mouvement naturel de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 131.7,
+     "fin": 137.2,
+     "texte": "À ton rythme, commence à bouger doucement les doigts et les orteils."
+    },
+    {
+     "bloc": 3,
+     "debut": 138.4,
+     "fin": 140.1,
+     "texte": "Tu peux aussi t'étirer un peu."
+    },
+    {
+     "bloc": 4,
+     "debut": 202.7,
+     "fin": 205.0,
+     "texte": "Remarque les sons autour de toi."
+    },
+    {
+     "bloc": 4,
+     "debut": 206.6,
+     "fin": 209.8,
+     "texte": "Si tes yeux sont fermés, ouvre-les doucement"
+    },
+    {
+     "bloc": 4,
+     "debut": 210.6,
+     "fin": 212.3,
+     "texte": "et découvre la pièce."
+    },
+    {
+     "bloc": 5,
+     "debut": 278.2,
+     "fin": 282.3,
+     "texte": "Prends ton temps avant de te lever ou de poursuivre ta journée."
+    },
+    {
+     "bloc": 5,
+     "debut": 284.3,
+     "fin": 285.1,
+     "texte": "Bon réveil."
+    }
+   ]
+  },
+  {
+   "id": "reveil-10-soutenu",
+   "intention": "reveil",
+   "minutes": 10,
+   "niveau": "soutenu",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "reveil-10-soutenu-v1.mp3",
+   "taille": 7200654,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.7,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.6,
+     "fin": 10.0,
+     "texte": "On va prendre quelques minutes pour se réveiller tranquillement"
+    },
+    {
+     "bloc": 1,
+     "debut": 10.6,
+     "fin": 12.0,
+     "texte": "avant de commencer la journée."
+    },
+    {
+     "bloc": 1,
+     "debut": 13.4,
+     "fin": 17.3,
+     "texte": "Tu peux rester allongé ou t'installer en position assise,"
+    },
+    {
+     "bloc": 1,
+     "debut": 18.2,
+     "fin": 20.8,
+     "texte": "selon ce qui est confortable pour toi ce matin."
+    },
+    {
+     "bloc": 2,
+     "debut": 43.7,
+     "fin": 45.9,
+     "texte": "Commence simplement par remarquer les endroits"
+    },
+    {
+     "bloc": 2,
+     "debut": 46.1,
+     "fin": 50.1,
+     "texte": "où ton corps est en contact avec ce qui te soutient."
+    },
+    {
+     "bloc": 2,
+     "debut": 52.4,
+     "fin": 55.0,
+     "texte": "Prends le temps de sentir ces points d'appui."
+    },
+    {
+     "bloc": 3,
+     "debut": 103.1,
+     "fin": 108.8,
+     "texte": "Porte maintenant ton attention sur les sensations présentes dans ton corps."
+    },
+    {
+     "bloc": 3,
+     "debut": 110.5,
+     "fin": 112.6,
+     "texte": "La température de l'air sur ta peau,"
+    },
+    {
+     "bloc": 3,
+     "debut": 114.4,
+     "fin": 116.3,
+     "texte": "le contact du tissu,"
+    },
+    {
+     "bloc": 3,
+     "debut": 118.2,
+     "fin": 121.3,
+     "texte": "la position de tes mains ou de tes jambes."
+    },
+    {
+     "bloc": 3,
+     "debut": 124.1,
+     "fin": 128.5,
+     "texte": "Certaines sensations sont peut-être plus faciles à remarquer que d'autres."
+    },
+    {
+     "bloc": 4,
+     "debut": 152.3,
+     "fin": 156.1,
+     "texte": "Tu peux aussi sentir le mouvement naturel de ta respiration,"
+    },
+    {
+     "bloc": 4,
+     "debut": 157.4,
+     "fin": 159.0,
+     "texte": "sans chercher à le modifier."
+    },
+    {
+     "bloc": 5,
+     "debut": 211.3,
+     "fin": 213.3,
+     "texte": "Comment se sent ton corps ce matin ?"
+    },
+    {
+     "bloc": 5,
+     "debut": 214.9,
+     "fin": 217.7,
+     "texte": "Peut-être encore un peu lourd, engourdi"
+    },
+    {
+     "bloc": 5,
+     "debut": 218.8,
+     "fin": 220.7,
+     "texte": "ou déjà bien réveillé."
+    },
+    {
+     "bloc": 5,
+     "debut": 222.3,
+     "fin": 225.1,
+     "texte": "Tu n'as pas besoin de changer quoi que ce soit."
+    },
+    {
+     "bloc": 6,
+     "debut": 248.4,
+     "fin": 252.2,
+     "texte": "Si ton esprit est déjà occupé par ce qui t'attend aujourd'hui,"
+    },
+    {
+     "bloc": 6,
+     "debut": 253.5,
+     "fin": 258.1,
+     "texte": "reviens simplement à une sensation que tu peux percevoir maintenant."
+    },
+    {
+     "bloc": 7,
+     "debut": 311.1,
+     "fin": 314.9,
+     "texte": "Quand tu en as envie, commence à bouger doucement les doigts,"
+    },
+    {
+     "bloc": 7,
+     "debut": 317.4,
+     "fin": 318.6,
+     "texte": "puis les orteils."
+    },
+    {
+     "bloc": 7,
+     "debut": 321.0,
+     "fin": 324.2,
+     "texte": "Tu peux faire quelques petits mouvements avec tes poignets,"
+    },
+    {
+     "bloc": 7,
+     "debut": 325.0,
+     "fin": 325.9,
+     "texte": "tes chevilles"
+    },
+    {
+     "bloc": 7,
+     "debut": 327.0,
+     "fin": 329.7,
+     "texte": "ou même étirer légèrement tes bras."
+    },
+    {
+     "bloc": 8,
+     "debut": 356.4,
+     "fin": 358.1,
+     "texte": "Choisis ce qui te fait du bien,"
+    },
+    {
+     "bloc": 8,
+     "debut": 358.8,
+     "fin": 360.7,
+     "texte": "sans chercher à aller plus loin."
+    },
+    {
+     "bloc": 9,
+     "debut": 391.5,
+     "fin": 395.0,
+     "texte": "Prends un moment pour sentir ton corps en mouvement."
+    },
+    {
+     "bloc": 10,
+     "debut": 443.1,
+     "fin": 447.2,
+     "texte": "Laisse maintenant ton attention s'élargir à ce qui t'entoure."
+    },
+    {
+     "bloc": 10,
+     "debut": 449.2,
+     "fin": 451.2,
+     "texte": "Remarque les sons de la pièce,"
+    },
+    {
+     "bloc": 10,
+     "debut": 452.8,
+     "fin": 455.6,
+     "texte": "puis ceux qui viennent peut-être d'un peu plus loin."
+    },
+    {
+     "bloc": 11,
+     "debut": 499.4,
+     "fin": 503.8,
+     "texte": "Si tes yeux sont encore fermés, tu peux les ouvrir doucement."
+    },
+    {
+     "bloc": 11,
+     "debut": 505.5,
+     "fin": 508.2,
+     "texte": "Laisse ton regard découvrir la lumière,"
+    },
+    {
+     "bloc": 11,
+     "debut": 508.9,
+     "fin": 512.1,
+     "texte": "les formes et les couleurs autour de toi."
+    },
+    {
+     "bloc": 12,
+     "debut": 560.8,
+     "fin": 562.8,
+     "texte": "Notre moment ensemble tire à sa fin."
+    },
+    {
+     "bloc": 12,
+     "debut": 564.6,
+     "fin": 568.5,
+     "texte": "Prends encore quelques instants dans la position où tu te trouves."
+    },
+    {
+     "bloc": 12,
+     "debut": 570.0,
+     "fin": 571.6,
+     "texte": "Lorsque tu te sentiras prêt,"
+    },
+    {
+     "bloc": 12,
+     "debut": 572.1,
+     "fin": 574.4,
+     "texte": "tu pourras t'asseoir, te lever"
+    },
+    {
+     "bloc": 12,
+     "debut": 575.3,
+     "fin": 577.6,
+     "texte": "ou poursuivre ce que tu avais prévu."
+    },
+    {
+     "bloc": 12,
+     "debut": 579.4,
+     "fin": 581.6,
+     "texte": "Il n'y a pas besoin de te presser."
+    },
+    {
+     "bloc": 12,
+     "debut": 583.1,
+     "fin": 584.8,
+     "texte": "Je te souhaite une belle journée."
+    }
+   ]
+  },
+  {
+   "id": "reveil-10-equilibre",
+   "intention": "reveil",
+   "minutes": 10,
+   "niveau": "equilibre",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "reveil-10-equilibre-v1.mp3",
+   "taille": 7200654,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.8,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.5,
+     "fin": 8.2,
+     "texte": "Avant de te lancer dans ta journée,"
+    },
+    {
+     "bloc": 1,
+     "debut": 8.9,
+     "fin": 13.5,
+     "texte": "prends quelques minutes pour revenir doucement aux sensations de ton corps."
+    },
+    {
+     "bloc": 1,
+     "debut": 15.0,
+     "fin": 19.0,
+     "texte": "Tu peux rester allongé ou t'installer en position assise."
+    },
+    {
+     "bloc": 1,
+     "debut": 22.6,
+     "fin": 25.0,
+     "texte": "Remarque les endroits où ton corps est en contact"
+    },
+    {
+     "bloc": 1,
+     "debut": 25.2,
+     "fin": 27.1,
+     "texte": "avec ce qui te soutient."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.2,
+     "fin": 35.1,
+     "texte": "Tu peux laisser ton attention se déplacer d'un point d'appui à un autre."
+    },
+    {
+     "bloc": 2,
+     "debut": 81.3,
+     "fin": 85.2,
+     "texte": "Porte maintenant ton attention sur les sensations présentes,"
+    },
+    {
+     "bloc": 2,
+     "debut": 87.1,
+     "fin": 89.3,
+     "texte": "la température de l'air sur ta peau,"
+    },
+    {
+     "bloc": 2,
+     "debut": 91.0,
+     "fin": 93.0,
+     "texte": "le contact du tissu"
+    },
+    {
+     "bloc": 2,
+     "debut": 94.4,
+     "fin": 96.2,
+     "texte": "ou la position de tes mains."
+    },
+    {
+     "bloc": 3,
+     "debut": 165.0,
+     "fin": 168.8,
+     "texte": "Il n'est pas nécessaire de ressentir quelque chose en particulier."
+    },
+    {
+     "bloc": 3,
+     "debut": 171.9,
+     "fin": 175.3,
+     "texte": "Tu peux aussi remarquer le mouvement de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 176.8,
+     "fin": 180.0,
+     "texte": "Laisse-la suivre son rythme naturel."
+    },
+    {
+     "bloc": 4,
+     "debut": 218.7,
+     "fin": 221.4,
+     "texte": "Si tu penses déjà à ce que tu as prévu aujourd'hui,"
+    },
+    {
+     "bloc": 4,
+     "debut": 222.1,
+     "fin": 225.3,
+     "texte": "reviens doucement aux sensations de ton corps"
+    },
+    {
+     "bloc": 4,
+     "debut": 225.8,
+     "fin": 227.1,
+     "texte": "quand tu en as envie."
+    },
+    {
+     "bloc": 5,
+     "debut": 287.4,
+     "fin": 290.0,
+     "texte": "Commence maintenant par bouger un peu les doigts,"
+    },
+    {
+     "bloc": 5,
+     "debut": 292.0,
+     "fin": 293.5,
+     "texte": "puis les orteils."
+    },
+    {
+     "bloc": 5,
+     "debut": 296.7,
+     "fin": 301.9,
+     "texte": "Tu peux explorer quelques mouvements doux avec les poignets ou les chevilles."
+    },
+    {
+     "bloc": 5,
+     "debut": 303.6,
+     "fin": 307.6,
+     "texte": "Prends le temps de sentir ce qui se passe pendant ces mouvements."
+    },
+    {
+     "bloc": 6,
+     "debut": 371.8,
+     "fin": 375.6,
+     "texte": "Si tu en ressens le besoin, étire légèrement tes bras"
+    },
+    {
+     "bloc": 6,
+     "debut": 376.4,
+     "fin": 378.1,
+     "texte": "ou ajuste ta position."
+    },
+    {
+     "bloc": 6,
+     "debut": 381.1,
+     "fin": 384.5,
+     "texte": "Observe les sensations qui accompagnent ce changement,"
+    },
+    {
+     "bloc": 6,
+     "debut": 385.4,
+     "fin": 387.5,
+     "texte": "sans chercher à aller plus loin."
+    },
+    {
+     "bloc": 7,
+     "debut": 456.7,
+     "fin": 460.8,
+     "texte": "Laisse maintenant ton attention s'ouvrir à ce qui t'entoure."
+    },
+    {
+     "bloc": 7,
+     "debut": 462.7,
+     "fin": 464.8,
+     "texte": "Remarque les sons de la pièce,"
+    },
+    {
+     "bloc": 7,
+     "debut": 466.1,
+     "fin": 468.5,
+     "texte": "puis ceux qui viennent d'un peu plus loin."
+    },
+    {
+     "bloc": 7,
+     "debut": 471.6,
+     "fin": 475.4,
+     "texte": "Si tes yeux sont fermés, tu peux les ouvrir doucement."
+    },
+    {
+     "bloc": 7,
+     "debut": 477.3,
+     "fin": 482.3,
+     "texte": "Prends le temps de découvrir la lumière et les formes autour de toi."
+    },
+    {
+     "bloc": 8,
+     "debut": 559.8,
+     "fin": 562.7,
+     "texte": "Il ne reste que quelques instants à ce moment."
+    },
+    {
+     "bloc": 8,
+     "debut": 564.5,
+     "fin": 566.3,
+     "texte": "Remarque comment tu te sens,"
+    },
+    {
+     "bloc": 8,
+     "debut": 567.4,
+     "fin": 570.0,
+     "texte": "sans avoir à évaluer ton réveil."
+    },
+    {
+     "bloc": 8,
+     "debut": 573.4,
+     "fin": 575.9,
+     "texte": "Tu pourras t'asseoir, te lever"
+    },
+    {
+     "bloc": 8,
+     "debut": 576.7,
+     "fin": 579.1,
+     "texte": "ou poursuivre ce que tu avais prévu"
+    },
+    {
+     "bloc": 8,
+     "debut": 579.7,
+     "fin": 581.0,
+     "texte": "quand tu en auras envie."
+    },
+    {
+     "bloc": 8,
+     "debut": 582.9,
+     "fin": 585.1,
+     "texte": "Je te souhaite une belle journée."
+    }
+   ]
+  },
+  {
+   "id": "reveil-10-leger",
+   "intention": "reveil",
+   "minutes": 10,
+   "niveau": "leger",
+   "duree": 600,
+   "voix": "phase",
+   "fichier": "reveil-10-leger-v1.mp3",
+   "taille": 7200654,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.7,
+     "texte": "Bon matin."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.8,
+     "fin": 10.9,
+     "texte": "Tu peux rester allongé ou t'installer en position assise."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.1,
+     "fin": 17.4,
+     "texte": "Prends le temps de sentir les endroits où ton corps repose sur ce qui te soutient."
+    },
+    {
+     "bloc": 2,
+     "debut": 107.7,
+     "fin": 110.7,
+     "texte": "Remarque les sensations présentes dans ton corps,"
+    },
+    {
+     "bloc": 2,
+     "debut": 111.9,
+     "fin": 113.6,
+     "texte": "la température de l'air,"
+    },
+    {
+     "bloc": 2,
+     "debut": 115.0,
+     "fin": 117.0,
+     "texte": "le contact du tissu"
+    },
+    {
+     "bloc": 2,
+     "debut": 118.7,
+     "fin": 121.9,
+     "texte": "et le mouvement naturel de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 236.3,
+     "fin": 241.0,
+     "texte": "Laisse ton attention se déplacer librement entre ces sensations."
+    },
+    {
+     "bloc": 3,
+     "debut": 242.8,
+     "fin": 244.4,
+     "texte": "Tu peux prendre tout ton temps."
+    },
+    {
+     "bloc": 4,
+     "debut": 328.2,
+     "fin": 329.4,
+     "texte": "Quand tu en as envie,"
+    },
+    {
+     "bloc": 4,
+     "debut": 330.4,
+     "fin": 333.2,
+     "texte": "bouge doucement les doigts et les orteils."
+    },
+    {
+     "bloc": 4,
+     "debut": 334.7,
+     "fin": 337.1,
+     "texte": "Tu peux aussi mobiliser les poignets,"
+    },
+    {
+     "bloc": 4,
+     "debut": 338.2,
+     "fin": 339.3,
+     "texte": "les chevilles"
+    },
+    {
+     "bloc": 4,
+     "debut": 340.5,
+     "fin": 342.1,
+     "texte": "ou t'étirer légèrement."
+    },
+    {
+     "bloc": 5,
+     "debut": 465.9,
+     "fin": 467.8,
+     "texte": "Écoute les sons autour de toi."
+    },
+    {
+     "bloc": 5,
+     "debut": 468.3,
+     "fin": 470.2,
+     "texte": "Si tes yeux sont encore fermés,"
+    },
+    {
+     "bloc": 5,
+     "debut": 471.2,
+     "fin": 472.5,
+     "texte": "ouvre-les doucement."
+    },
+    {
+     "bloc": 5,
+     "debut": 473.6,
+     "fin": 476.1,
+     "texte": "Laisse ton regard découvrir la pièce."
+    },
+    {
+     "bloc": 6,
+     "debut": 574.7,
+     "fin": 576.6,
+     "texte": "Tu peux rester ici quelques instants,"
+    },
+    {
+     "bloc": 6,
+     "debut": 577.6,
+     "fin": 579.3,
+     "texte": "puis, quand tu te sentiras prêt,"
+    },
+    {
+     "bloc": 6,
+     "debut": 580.3,
+     "fin": 582.8,
+     "texte": "poursuivre ta journée à ton rythme."
+    },
+    {
+     "bloc": 6,
+     "debut": 584.1,
+     "fin": 585.1,
+     "texte": "Bon réveil."
+    }
+   ]
+  },
+  {
+   "id": "focus-5-soutenu",
+   "intention": "focus",
+   "minutes": 5,
+   "niveau": "soutenu",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "focus-5-soutenu-v3.mp3",
+   "taille": 3600638,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.6,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.0,
+     "fin": 10.8,
+     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.3,
+     "fin": 14.8,
+     "texte": "Installe-toi confortablement,"
+    },
+    {
+     "bloc": 1,
+     "debut": 15.8,
+     "fin": 19.1,
+     "texte": "dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.6,
+     "fin": 23.3,
+     "texte": "Tu peux laisser ton regard se poser devant toi"
+    },
+    {
+     "bloc": 1,
+     "debut": 24.5,
+     "fin": 26.6,
+     "texte": "ou fermer les yeux si tu préfères."
+    },
+    {
+     "bloc": 2,
+     "debut": 33.0,
+     "fin": 36.0,
+     "texte": "Choisis maintenant un point d'attention."
+    },
+    {
+     "bloc": 2,
+     "debut": 37.3,
+     "fin": 40.8,
+     "texte": "Ça peut être la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 42.4,
+     "fin": 45.2,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 47.9,
+     "fin": 51.0,
+     "texte": "Choisis celui que tu sens le plus facilement"
+    },
+    {
+     "bloc": 2,
+     "debut": 52.6,
+     "fin": 56.9,
+     "texte": "et garde ce même repère pour le reste de la pratique."
+    },
+    {
+     "bloc": 2,
+     "debut": 58.7,
+     "fin": 60.8,
+     "texte": "Si tu choisis ta respiration,"
+    },
+    {
+     "bloc": 2,
+     "debut": 62.1,
+     "fin": 64.7,
+     "texte": "laisse-la aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 76.1,
+     "fin": 80.7,
+     "texte": "Porte doucement ton attention sur cette sensation."
+    },
+    {
+     "bloc": 3,
+     "debut": 82.6,
+     "fin": 85.5,
+     "texte": "Remarque ce que tu peux sentir à cet endroit,"
+    },
+    {
+     "bloc": 3,
+     "debut": 86.8,
+     "fin": 89.9,
+     "texte": "sans chercher à provoquer quoi que ce soit."
+    },
+    {
+     "bloc": 3,
+     "debut": 91.8,
+     "fin": 95.2,
+     "texte": "Reste avec ton repère pendant quelques instants."
+    },
+    {
+     "bloc": 4,
+     "debut": 110.8,
+     "fin": 114.3,
+     "texte": "Peut-être que ton attention est déjà partie ailleurs."
+    },
+    {
+     "bloc": 4,
+     "debut": 115.8,
+     "fin": 116.9,
+     "texte": "Une pensée,"
+    },
+    {
+     "bloc": 4,
+     "debut": 117.8,
+     "fin": 118.7,
+     "texte": "un bruit,"
+    },
+    {
+     "bloc": 4,
+     "debut": 120.0,
+     "fin": 122.7,
+     "texte": "quelque chose que tu avais prévu de faire."
+    },
+    {
+     "bloc": 4,
+     "debut": 124.1,
+     "fin": 125.7,
+     "texte": "C'est tout à fait normal."
+    },
+    {
+     "bloc": 4,
+     "debut": 127.4,
+     "fin": 129.1,
+     "texte": "Lorsque tu t'en rends compte,"
+    },
+    {
+     "bloc": 4,
+     "debut": 130.3,
+     "fin": 135.5,
+     "texte": "ramène doucement ton attention vers la sensation que tu avais choisie."
+    },
+    {
+     "bloc": 4,
+     "debut": 138.3,
+     "fin": 140.8,
+     "texte": "Chaque fois que tu remarques une distraction"
+    },
+    {
+     "bloc": 4,
+     "debut": 140.9,
+     "fin": 143.2,
+     "texte": "et que tu reviens à ton repère,"
+    },
+    {
+     "bloc": 4,
+     "debut": 144.2,
+     "fin": 148.5,
+     "texte": "tu pratiques exactement ce qu'on cherche à faire ici."
+    },
+    {
+     "bloc": 5,
+     "debut": 165.3,
+     "fin": 167.3,
+     "texte": "Reprends avec cette sensation,"
+    },
+    {
+     "bloc": 5,
+     "debut": 168.3,
+     "fin": 170.3,
+     "texte": "telle qu'elle se présente maintenant."
+    },
+    {
+     "bloc": 5,
+     "debut": 172.2,
+     "fin": 174.3,
+     "texte": "Si une pensée reste présente,"
+    },
+    {
+     "bloc": 5,
+     "debut": 175.4,
+     "fin": 179.9,
+     "texte": "tu peux revenir à ton repère sans attendre qu'elle disparaisse."
+    },
+    {
+     "bloc": 6,
+     "debut": 196.8,
+     "fin": 199.6,
+     "texte": "Où se trouve ton attention en ce moment ?"
+    },
+    {
+     "bloc": 6,
+     "debut": 201.5,
+     "fin": 205.1,
+     "texte": "Si elle est ailleurs, ramène-la tranquillement."
+    },
+    {
+     "bloc": 6,
+     "debut": 206.9,
+     "fin": 209.1,
+     "texte": "Si elle est déjà sur ton repère,"
+    },
+    {
+     "bloc": 6,
+     "debut": 210.1,
+     "fin": 211.2,
+     "texte": "reste avec lui."
+    },
+    {
+     "bloc": 6,
+     "debut": 212.8,
+     "fin": 216.2,
+     "texte": "Je te laisse un moment pour pratiquer à ton rythme."
+    },
+    {
+     "bloc": 7,
+     "debut": 235.6,
+     "fin": 240.6,
+     "texte": "Si tu te distrais encore, tu peux revenir une nouvelle fois,"
+    },
+    {
+     "bloc": 7,
+     "debut": 241.6,
+     "fin": 243.1,
+     "texte": "sans te le reprocher."
+    },
+    {
+     "bloc": 8,
+     "debut": 252.1,
+     "fin": 256.2,
+     "texte": "Maintenant, retrouve tous les sons autour de toi"
+    },
+    {
+     "bloc": 8,
+     "debut": 257.3,
+     "fin": 259.3,
+     "texte": "et la présence de la pièce."
+    },
+    {
+     "bloc": 8,
+     "debut": 261.1,
+     "fin": 262.9,
+     "texte": "Si tu avais fermé les yeux,"
+    },
+    {
+     "bloc": 8,
+     "debut": 263.9,
+     "fin": 265.2,
+     "texte": "tu peux les ouvrir."
+    },
+    {
+     "bloc": 8,
+     "debut": 266.8,
+     "fin": 269.4,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 8,
+     "debut": 270.7,
+     "fin": 274.6,
+     "texte": "Quel serait le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 9,
+     "debut": 280.9,
+     "fin": 282.3,
+     "texte": "Quand tu te sens prêt,"
+    },
+    {
+     "bloc": 9,
+     "debut": 283.3,
+     "fin": 285.0,
+     "texte": "commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-5-equilibre",
+   "intention": "focus",
+   "minutes": 5,
+   "niveau": "equilibre",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "focus-5-equilibre-v3.mp3",
+   "taille": 3600638,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.5,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 5.5,
+     "fin": 10.4,
+     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
+    },
+    {
+     "bloc": 1,
+     "debut": 11.5,
+     "fin": 13.4,
+     "texte": "Installe-toi confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 13.7,
+     "fin": 16.4,
+     "texte": "Tu peux laisser ton regard se poser devant toi"
+    },
+    {
+     "bloc": 1,
+     "debut": 17.6,
+     "fin": 19.7,
+     "texte": "ou fermer les yeux si tu préfères."
+    },
+    {
+     "bloc": 2,
+     "debut": 29.3,
+     "fin": 31.2,
+     "texte": "Choisis un point d'attention,"
+    },
+    {
+     "bloc": 2,
+     "debut": 32.4,
+     "fin": 35.0,
+     "texte": "la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 36.3,
+     "fin": 39.0,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 40.1,
+     "fin": 43.8,
+     "texte": "Garde ce même repère pour le reste de la pratique."
+    },
+    {
+     "bloc": 2,
+     "debut": 45.0,
+     "fin": 49.9,
+     "texte": "Si tu choisis ta respiration, laisse-la aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 68.5,
+     "fin": 72.1,
+     "texte": "Porte doucement ton attention sur cette sensation."
+    },
+    {
+     "bloc": 4,
+     "debut": 108.8,
+     "fin": 112.2,
+     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
+    },
+    {
+     "bloc": 4,
+     "debut": 113.3,
+     "fin": 116.4,
+     "texte": "ramène-la doucement vers ton repère."
+    },
+    {
+     "bloc": 4,
+     "debut": 118.2,
+     "fin": 120.8,
+     "texte": "C'est tout à fait normal de se distraire."
+    },
+    {
+     "bloc": 5,
+     "debut": 160.5,
+     "fin": 162.4,
+     "texte": "Reprends avec cette sensation,"
+    },
+    {
+     "bloc": 5,
+     "debut": 163.5,
+     "fin": 165.7,
+     "texte": "telle qu'elle se présente maintenant."
+    },
+    {
+     "bloc": 6,
+     "debut": 194.8,
+     "fin": 197.3,
+     "texte": "Où se trouve ton attention en ce moment ?"
+    },
+    {
+     "bloc": 6,
+     "debut": 198.8,
+     "fin": 202.1,
+     "texte": "Si elle est ailleurs, ramène-la tranquillement."
+    },
+    {
+     "bloc": 7,
+     "debut": 231.2,
+     "fin": 234.0,
+     "texte": "Continue à pratiquer à ton rythme."
+    },
+    {
+     "bloc": 8,
+     "debut": 258.9,
+     "fin": 262.2,
+     "texte": "Maintenant, retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 8,
+     "debut": 263.3,
+     "fin": 266.2,
+     "texte": "Si tu avais fermé les yeux, tu peux les ouvrir."
+    },
+    {
+     "bloc": 8,
+     "debut": 269.0,
+     "fin": 270.9,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 8,
+     "debut": 271.4,
+     "fin": 275.0,
+     "texte": "Quel serait le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 9,
+     "debut": 281.3,
+     "fin": 282.3,
+     "texte": "Quand tu te sens prêt,"
+    },
+    {
+     "bloc": 9,
+     "debut": 283.5,
+     "fin": 285.0,
+     "texte": "commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-5-leger",
+   "intention": "focus",
+   "minutes": 5,
+   "niveau": "leger",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "focus-5-leger-v3.mp3",
+   "taille": 3600638,
+   "versionFichier": "v3",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 5.5,
+     "texte": "Allô."
+    },
+    {
+     "bloc": 1,
+     "debut": 6.6,
+     "fin": 8.5,
+     "texte": "Installe-toi confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.0,
+     "fin": 13.2,
+     "texte": "Tu peux garder les yeux ouverts ou les fermer."
+    },
+    {
+     "bloc": 2,
+     "debut": 27.2,
+     "fin": 28.9,
+     "texte": "Choisis un point d'attention,"
+    },
+    {
+     "bloc": 2,
+     "debut": 30.4,
+     "fin": 32.7,
+     "texte": "la sensation de l'air à l'entrée de ton nez"
+    },
+    {
+     "bloc": 2,
+     "debut": 34.5,
+     "fin": 37.6,
+     "texte": "ou le contact de tes pieds avec le sol."
+    },
+    {
+     "bloc": 2,
+     "debut": 39.2,
+     "fin": 42.4,
+     "texte": "Porte ton attention sur ce même repère."
+    },
+    {
+     "bloc": 2,
+     "debut": 44.2,
+     "fin": 47.8,
+     "texte": "Laisse ta respiration aller à son rythme."
+    },
+    {
+     "bloc": 3,
+     "debut": 90.5,
+     "fin": 94.6,
+     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
+    },
+    {
+     "bloc": 3,
+     "debut": 95.6,
+     "fin": 98.7,
+     "texte": "ramène-la doucement vers ton repère,"
+    },
+    {
+     "bloc": 3,
+     "debut": 99.8,
+     "fin": 101.2,
+     "texte": "sans te le reprocher."
+    },
+    {
+     "bloc": 4,
+     "debut": 168.6,
+     "fin": 171.8,
+     "texte": "Continue à pratiquer à ton rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 260.6,
+     "fin": 263.1,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 5,
+     "debut": 264.6,
+     "fin": 267.5,
+     "texte": "Rouvre les yeux si tu les avais fermés."
+    },
+    {
+     "bloc": 5,
+     "debut": 270.6,
+     "fin": 274.8,
+     "texte": "Choisis le premier geste de l'activité qui t'attend."
+    },
+    {
+     "bloc": 6,
+     "debut": 281.9,
+     "fin": 285.0,
+     "texte": "Quand tu te sens prêt, commence."
+    }
+   ]
+  },
+  {
+   "id": "avant-3-soutenu",
+   "intention": "avant",
+   "minutes": 3,
+   "niveau": "soutenu",
+   "duree": 180,
+   "voix": "phase",
+   "fichier": "avant-3-soutenu-v2.mp3",
+   "taille": 2160660,
+   "versionFichier": "v2",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.1,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.3,
+     "fin": 12.7,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 13.0,
+     "fin": 15.2,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.1,
+     "fin": 25.1,
+     "texte": "Laisse ta respiration suivre son rythme naturel."
+    },
+    {
+     "bloc": 1,
+     "debut": 26.9,
+     "fin": 28.1,
+     "texte": "Pendant quelques instants,"
+    },
+    {
+     "bloc": 1,
+     "debut": 28.7,
+     "fin": 32.0,
+     "texte": "laisse de côté ce qui ne concerne pas ta séance."
+    },
+    {
+     "bloc": 1,
+     "debut": 33.0,
+     "fin": 34.4,
+     "texte": "Tu n'as rien à prouver."
+    },
+    {
+     "bloc": 2,
+     "debut": 40.4,
+     "fin": 42.5,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 2,
+     "debut": 42.8,
+     "fin": 45.2,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 2,
+     "debut": 46.8,
+     "fin": 49.8,
+     "texte": "Retrouve ce que tu pourrais voir et entendre."
+    },
+    {
+     "bloc": 2,
+     "debut": 53.2,
+     "fin": 56.1,
+     "texte": "Imagine ces gestes dans l'ordre où tu vas les faire,"
+    },
+    {
+     "bloc": 2,
+     "debut": 56.9,
+     "fin": 58.1,
+     "texte": "comme si tu y étais."
+    },
+    {
+     "bloc": 3,
+     "debut": 64.3,
+     "fin": 66.4,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 3,
+     "debut": 67.9,
+     "fin": 71.3,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 3,
+     "debut": 76.6,
+     "fin": 80.2,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 3,
+     "debut": 81.5,
+     "fin": 84.5,
+     "texte": "Représente-toi des gestes que tu maîtrises."
+    },
+    {
+     "bloc": 3,
+     "debut": 85.8,
+     "fin": 87.3,
+     "texte": "Sans chercher la perfection,"
+    },
+    {
+     "bloc": 3,
+     "debut": 88.1,
+     "fin": 91.7,
+     "texte": "laisse cette scène se dérouler à son rythme réel."
+    },
+    {
+     "bloc": 4,
+     "debut": 102.2,
+     "fin": 104.9,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 4,
+     "debut": 105.6,
+     "fin": 107.2,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 4,
+     "debut": 108.8,
+     "fin": 111.8,
+     "texte": "Tu peux adapter ta séance à ce que tu ressens."
+    },
+    {
+     "bloc": 4,
+     "debut": 113.3,
+     "fin": 116.6,
+     "texte": "Imagine-toi prendre cette décision avec calme,"
+    },
+    {
+     "bloc": 4,
+     "debut": 117.2,
+     "fin": 118.9,
+     "texte": "sans te mettre de pression."
+    },
+    {
+     "bloc": 5,
+     "debut": 130.5,
+     "fin": 133.6,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 6,
+     "debut": 140.5,
+     "fin": 143.2,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 6,
+     "debut": 144.4,
+     "fin": 146.7,
+     "texte": "Quelque chose sur lequel tu peux agir."
+    },
+    {
+     "bloc": 6,
+     "debut": 147.9,
+     "fin": 149.7,
+     "texte": "Ça peut être de commencer progressivement,"
+    },
+    {
+     "bloc": 6,
+     "debut": 150.6,
+     "fin": 152.2,
+     "texte": "de bouger avec maîtrise"
+    },
+    {
+     "bloc": 6,
+     "debut": 152.9,
+     "fin": 154.3,
+     "texte": "ou de gérer ton effort."
+    },
+    {
+     "bloc": 7,
+     "debut": 163.0,
+     "fin": 165.6,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 7,
+     "debut": 168.8,
+     "fin": 171.0,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 7,
+     "debut": 172.1,
+     "fin": 175.0,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
+   "id": "avant-3-equilibre",
+   "intention": "avant",
+   "minutes": 3,
+   "niveau": "equilibre",
+   "duree": 180,
+   "voix": "phase",
+   "fichier": "avant-3-equilibre-v2.mp3",
+   "taille": 2160660,
+   "versionFichier": "v2",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.3,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 9.0,
+     "fin": 11.2,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 11.4,
+     "fin": 13.5,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 2,
+     "debut": 19.8,
+     "fin": 23.6,
+     "texte": "Laisse ta respiration suivre son rythme naturel."
+    },
+    {
+     "bloc": 3,
+     "debut": 35.4,
+     "fin": 37.4,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 3,
+     "debut": 37.9,
+     "fin": 40.1,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 3,
+     "debut": 41.2,
+     "fin": 44.2,
+     "texte": "Retrouve ce que tu pourrais voir et entendre."
+    },
+    {
+     "bloc": 4,
+     "debut": 63.4,
+     "fin": 65.4,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 4,
+     "debut": 66.1,
+     "fin": 69.4,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 5,
+     "debut": 79.6,
+     "fin": 83.4,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 5,
+     "debut": 84.1,
+     "fin": 86.8,
+     "texte": "Représente-toi des gestes que tu maîtrises."
+    },
+    {
+     "bloc": 6,
+     "debut": 107.8,
+     "fin": 110.4,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 6,
+     "debut": 110.6,
+     "fin": 112.4,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 6,
+     "debut": 113.5,
+     "fin": 116.1,
+     "texte": "Tu peux adapter ta séance à ce que tu ressens."
+    },
+    {
+     "bloc": 7,
+     "debut": 133.6,
+     "fin": 137.1,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 8,
+     "debut": 147.9,
+     "fin": 150.6,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 8,
+     "debut": 151.1,
+     "fin": 153.8,
+     "texte": "Quelque chose sur lequel tu peux agir."
+    },
+    {
+     "bloc": 9,
+     "debut": 166.2,
+     "fin": 168.7,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 9,
+     "debut": 169.9,
+     "fin": 171.8,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 9,
+     "debut": 172.4,
+     "fin": 174.9,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
+   "id": "avant-3-leger",
+   "intention": "avant",
+   "minutes": 3,
+   "niveau": "leger",
+   "duree": 180,
+   "voix": "phase",
+   "fichier": "avant-3-leger-v2.mp3",
+   "taille": 2160660,
+   "versionFichier": "v2",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.3,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.1,
+     "fin": 12.6,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 13.4,
+     "fin": 15.6,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 2,
+     "debut": 33.3,
+     "fin": 35.5,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 2,
+     "debut": 36.1,
+     "fin": 38.6,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 3,
+     "debut": 63.6,
+     "fin": 65.8,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 3,
+     "debut": 67.6,
+     "fin": 71.2,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 4,
+     "debut": 85.2,
+     "fin": 89.1,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 5,
+     "debut": 112.0,
+     "fin": 114.9,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 5,
+     "debut": 115.2,
+     "fin": 117.2,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 6,
+     "debut": 138.2,
+     "fin": 141.7,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 7,
+     "debut": 150.3,
+     "fin": 153.6,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 8,
+     "debut": 163.1,
+     "fin": 165.1,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 8,
+     "debut": 167.5,
+     "fin": 169.3,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 8,
+     "debut": 170.3,
+     "fin": 172.7,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
+   "id": "avant-5-soutenu",
+   "intention": "avant",
+   "minutes": 5,
+   "niveau": "soutenu",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-soutenu-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.3,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 9.1,
+     "fin": 11.6,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 12.5,
+     "fin": 14.8,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.3,
+     "fin": 23.7,
+     "texte": "Laisse ta respiration suivre son rythme naturel."
+    },
+    {
+     "bloc": 1,
+     "debut": 25.2,
+     "fin": 28.1,
+     "texte": "Prends le temps de reconnaître ton niveau d'énergie."
+    },
+    {
+     "bloc": 2,
+     "debut": 34.8,
+     "fin": 36.1,
+     "texte": "Pendant quelques instants,"
+    },
+    {
+     "bloc": 2,
+     "debut": 36.8,
+     "fin": 40.3,
+     "texte": "laisse de côté ce qui ne concerne pas ta séance."
+    },
+    {
+     "bloc": 2,
+     "debut": 41.4,
+     "fin": 42.9,
+     "texte": "Tu n'as rien à prouver."
+    },
+    {
+     "bloc": 3,
+     "debut": 53.9,
+     "fin": 56.6,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 3,
+     "debut": 57.5,
+     "fin": 59.9,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 3,
+     "debut": 61.5,
+     "fin": 64.9,
+     "texte": "Retrouve ce que tu pourrais voir et entendre."
+    },
+    {
+     "bloc": 4,
+     "debut": 72.9,
+     "fin": 76.3,
+     "texte": "Imagine ces gestes dans l'ordre où tu vas les faire,"
+    },
+    {
+     "bloc": 4,
+     "debut": 77.3,
+     "fin": 78.5,
+     "texte": "comme si tu y étais."
+    },
+    {
+     "bloc": 4,
+     "debut": 80.3,
+     "fin": 82.4,
+     "texte": "Prends le temps d'entrer dans cette scène."
+    },
+    {
+     "bloc": 5,
+     "debut": 93.3,
+     "fin": 95.1,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 5,
+     "debut": 96.3,
+     "fin": 99.7,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 6,
+     "debut": 106.2,
+     "fin": 110.0,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 6,
+     "debut": 111.4,
+     "fin": 114.2,
+     "texte": "Représente-toi des gestes que tu maîtrises."
+    },
+    {
+     "bloc": 6,
+     "debut": 115.4,
+     "fin": 116.8,
+     "texte": "Sans chercher la perfection,"
+    },
+    {
+     "bloc": 6,
+     "debut": 117.8,
+     "fin": 121.2,
+     "texte": "laisse cette scène se dérouler à son rythme réel."
+    },
+    {
+     "bloc": 6,
+     "debut": 122.9,
+     "fin": 126.1,
+     "texte": "Remarque ce qui te permet de garder le contrôle de tes mouvements."
+    },
+    {
+     "bloc": 7,
+     "debut": 139.9,
+     "fin": 143.4,
+     "texte": "Reprends mentalement les premiers instants de ta séance."
+    },
+    {
+     "bloc": 7,
+     "debut": 145.3,
+     "fin": 148.9,
+     "texte": "Laisse les gestes s'enchaîner à leur rythme naturel."
+    },
+    {
+     "bloc": 8,
+     "debut": 157.0,
+     "fin": 160.6,
+     "texte": "Retrouve le lien entre tes mouvements et tes sensations."
+    },
+    {
+     "bloc": 8,
+     "debut": 162.1,
+     "fin": 165.5,
+     "texte": "Si ton attention s'éloigne, reviens au mouvement."
+    },
+    {
+     "bloc": 9,
+     "debut": 182.3,
+     "fin": 185.3,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 9,
+     "debut": 185.9,
+     "fin": 187.6,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 9,
+     "debut": 189.1,
+     "fin": 191.8,
+     "texte": "Tu peux adapter ta séance à ce que tu ressens."
+    },
+    {
+     "bloc": 9,
+     "debut": 193.3,
+     "fin": 196.3,
+     "texte": "Imagine-toi prendre cette décision avec calme,"
+    },
+    {
+     "bloc": 9,
+     "debut": 197.2,
+     "fin": 198.8,
+     "texte": "sans te mettre de pression."
+    },
+    {
+     "bloc": 10,
+     "debut": 211.4,
+     "fin": 214.4,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 11,
+     "debut": 220.8,
+     "fin": 223.6,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 11,
+     "debut": 225.1,
+     "fin": 227.5,
+     "texte": "Quelque chose sur lequel tu peux agir."
+    },
+    {
+     "bloc": 11,
+     "debut": 228.8,
+     "fin": 231.0,
+     "texte": "Ça peut être de commencer progressivement,"
+    },
+    {
+     "bloc": 11,
+     "debut": 232.0,
+     "fin": 233.7,
+     "texte": "de bouger avec maîtrise"
+    },
+    {
+     "bloc": 11,
+     "debut": 234.0,
+     "fin": 236.4,
+     "texte": "ou de gérer ton effort."
+    },
+    {
+     "bloc": 12,
+     "debut": 247.5,
+     "fin": 250.5,
+     "texte": "Imagine-toi à nouveau au début de ta séance,"
+    },
+    {
+     "bloc": 12,
+     "debut": 251.1,
+     "fin": 252.9,
+     "texte": "avec cette intention en tête."
+    },
+    {
+     "bloc": 12,
+     "debut": 254.5,
+     "fin": 257.8,
+     "texte": "Représente-toi comment elle se traduit dans tes gestes."
+    },
+    {
+     "bloc": 12,
+     "debut": 259.0,
+     "fin": 262.3,
+     "texte": "Concentre-toi sur la première chose que tu peux faire."
+    },
+    {
+     "bloc": 13,
+     "debut": 279.9,
+     "fin": 282.2,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 13,
+     "debut": 284.0,
+     "fin": 286.0,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 13,
+     "debut": 287.6,
+     "fin": 290.1,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
+   "id": "avant-5-equilibre",
+   "intention": "avant",
+   "minutes": 5,
+   "niveau": "equilibre",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-equilibre-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.2,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.4,
+     "fin": 12.9,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 13.6,
+     "fin": 16.0,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 2,
+     "debut": 23.2,
+     "fin": 27.3,
+     "texte": "Laisse ta respiration suivre son rythme naturel."
+    },
+    {
+     "bloc": 2,
+     "debut": 28.6,
+     "fin": 31.8,
+     "texte": "Prends le temps de reconnaître ton niveau d'énergie."
+    },
+    {
+     "bloc": 3,
+     "debut": 49.0,
+     "fin": 51.4,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 3,
+     "debut": 52.1,
+     "fin": 54.3,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 3,
+     "debut": 56.0,
+     "fin": 59.3,
+     "texte": "Retrouve ce que tu pourrais voir et entendre."
+    },
+    {
+     "bloc": 4,
+     "debut": 82.1,
+     "fin": 84.1,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 4,
+     "debut": 85.1,
+     "fin": 88.3,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 5,
+     "debut": 95.9,
+     "fin": 99.8,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 5,
+     "debut": 101.0,
+     "fin": 104.1,
+     "texte": "Représente-toi des gestes que tu maîtrises."
+    },
+    {
+     "bloc": 6,
+     "debut": 128.1,
+     "fin": 131.7,
+     "texte": "Reprends mentalement les premiers instants de ta séance."
+    },
+    {
+     "bloc": 6,
+     "debut": 135.0,
+     "fin": 138.9,
+     "texte": "Laisse les gestes s'enchaîner à leur rythme naturel."
+    },
+    {
+     "bloc": 6,
+     "debut": 139.9,
+     "fin": 143.8,
+     "texte": "Retrouve le lien entre tes mouvements et tes sensations."
+    },
+    {
+     "bloc": 7,
+     "debut": 169.1,
+     "fin": 172.1,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 7,
+     "debut": 172.2,
+     "fin": 174.4,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 7,
+     "debut": 175.5,
+     "fin": 178.5,
+     "texte": "Tu peux adapter ta séance à ce que tu ressens."
+    },
+    {
+     "bloc": 8,
+     "debut": 200.8,
+     "fin": 204.2,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 9,
+     "debut": 211.7,
+     "fin": 214.9,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 9,
+     "debut": 216.4,
+     "fin": 219.1,
+     "texte": "Quelque chose sur lequel tu peux agir."
+    },
+    {
+     "bloc": 10,
+     "debut": 237.8,
+     "fin": 241.0,
+     "texte": "Imagine-toi à nouveau au début de ta séance,"
+    },
+    {
+     "bloc": 10,
+     "debut": 241.3,
+     "fin": 243.3,
+     "texte": "avec cette intention en tête."
+    },
+    {
+     "bloc": 10,
+     "debut": 244.7,
+     "fin": 248.2,
+     "texte": "Représente-toi comment elle se traduit dans tes gestes."
+    },
+    {
+     "bloc": 11,
+     "debut": 279.5,
+     "fin": 282.4,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 11,
+     "debut": 285.1,
+     "fin": 287.2,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 11,
+     "debut": 287.6,
+     "fin": 290.0,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
+   "id": "avant-5-leger",
+   "intention": "avant",
+   "minutes": 5,
+   "niveau": "leger",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-leger-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.5,
+     "texte": "Prends un instant avant de commencer."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.3,
+     "fin": 12.5,
+     "texte": "Remarque comment tu te sens aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 13.7,
+     "fin": 16.6,
+     "texte": "dans ton corps et dans ta tête."
+    },
+    {
+     "bloc": 2,
+     "debut": 37.4,
+     "fin": 39.5,
+     "texte": "Imagine l'endroit où tu vas t'entraîner,"
+    },
+    {
+     "bloc": 2,
+     "debut": 40.8,
+     "fin": 43.1,
+     "texte": "puis les premiers gestes de ta préparation."
+    },
+    {
+     "bloc": 3,
+     "debut": 69.0,
+     "fin": 71.4,
+     "texte": "Imagine-toi en train de bouger."
+    },
+    {
+     "bloc": 3,
+     "debut": 72.8,
+     "fin": 76.7,
+     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+    },
+    {
+     "bloc": 3,
+     "debut": 78.6,
+     "fin": 83.2,
+     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+    },
+    {
+     "bloc": 4,
+     "debut": 112.6,
+     "fin": 117.0,
+     "texte": "Reprends mentalement les premiers instants de ta séance."
+    },
+    {
+     "bloc": 4,
+     "debut": 120.2,
+     "fin": 123.9,
+     "texte": "Laisse les gestes s'enchaîner à leur rythme naturel."
+    },
+    {
+     "bloc": 5,
+     "debut": 152.1,
+     "fin": 155.3,
+     "texte": "Imagine comment tu pourrais ajuster ton effort"
+    },
+    {
+     "bloc": 5,
+     "debut": 156.1,
+     "fin": 158.3,
+     "texte": "ou t'arrêter si nécessaire."
+    },
+    {
+     "bloc": 6,
+     "debut": 183.2,
+     "fin": 187.3,
+     "texte": "Choisis une intention concrète pour ta séance."
+    },
+    {
+     "bloc": 6,
+     "debut": 188.9,
+     "fin": 191.8,
+     "texte": "Un seul repère pour guider ton exécution."
+    },
+    {
+     "bloc": 7,
+     "debut": 212.4,
+     "fin": 216.3,
+     "texte": "Imagine-toi à nouveau au début de ta séance,"
+    },
+    {
+     "bloc": 7,
+     "debut": 217.2,
+     "fin": 219.6,
+     "texte": "avec cette intention en tête."
+    },
+    {
+     "bloc": 7,
+     "debut": 221.1,
+     "fin": 224.7,
+     "texte": "Représente-toi comment elle se traduit dans tes gestes."
+    },
+    {
+     "bloc": 8,
+     "debut": 279.3,
+     "fin": 282.2,
+     "texte": "Ramène ton attention à ce qui t'entoure."
+    },
+    {
+     "bloc": 8,
+     "debut": 283.6,
+     "fin": 285.9,
+     "texte": "Garde ton intention en tête."
+    },
+    {
+     "bloc": 8,
+     "debut": 287.0,
+     "fin": 289.9,
+     "texte": "Tu peux maintenant commencer ton échauffement."
+    }
+   ]
+  },
+  {
    "id": "redescendre-5",
    "intention": "redescendre",
    "minutes": 5,
    "niveau": "soutenu",
    "duree": 300,
    "voix": "phase",
-   "fichier": "redescendre-5-v6.mp3",
-   "taille": 4800836,
-   "versionFichier": "v6",
+   "fichier": "redescendre-5-soutenu-v7.mp3",
+   "taille": 3600644,
+   "versionFichier": "v7",
    "respiration": "libre",
    "phrases": [
     {
@@ -364,9 +3058,9 @@
    "niveau": "equilibre",
    "duree": 300,
    "voix": "phase",
-   "fichier": "redescendre-5-equilibre-v1.mp3",
-   "taille": 4800836,
-   "versionFichier": "v1",
+   "fichier": "redescendre-5-equilibre-v2.mp3",
+   "taille": 3600644,
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -600,9 +3294,9 @@
    "niveau": "leger",
    "duree": 300,
    "voix": "phase",
-   "fichier": "redescendre-5-leger-v1.mp3",
-   "taille": 4800836,
-   "versionFichier": "v1",
+   "fichier": "redescendre-5-leger-v2.mp3",
+   "taille": 3600644,
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -740,579 +3434,15 @@
    ]
   },
   {
-   "id": "focus-5-soutenu",
-   "intention": "focus",
-   "minutes": 5,
-   "niveau": "soutenu",
-   "duree": 300,
-   "voix": "phase",
-   "fichier": "focus-5-soutenu-v2.mp3",
-   "taille": 3600638,
-   "versionFichier": "v2",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 5.6,
-     "texte": "Allô."
-    },
-    {
-     "bloc": 1,
-     "debut": 5.9,
-     "fin": 10.4,
-     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
-    },
-    {
-     "bloc": 1,
-     "debut": 11.8,
-     "fin": 14.1,
-     "texte": "Installe-toi confortablement,"
-    },
-    {
-     "bloc": 1,
-     "debut": 14.6,
-     "fin": 17.7,
-     "texte": "dans une position qui te permet de rester éveillé."
-    },
-    {
-     "bloc": 1,
-     "debut": 19.1,
-     "fin": 21.6,
-     "texte": "Tu peux laisser ton regard se poser devant toi"
-    },
-    {
-     "bloc": 1,
-     "debut": 22.6,
-     "fin": 24.6,
-     "texte": "ou fermer les yeux si tu préfères."
-    },
-    {
-     "bloc": 2,
-     "debut": 33.0,
-     "fin": 35.8,
-     "texte": "Choisis maintenant un point d'attention."
-    },
-    {
-     "bloc": 2,
-     "debut": 37.0,
-     "fin": 40.2,
-     "texte": "Ça peut être la sensation de l'air à l'entrée de ton nez"
-    },
-    {
-     "bloc": 2,
-     "debut": 41.7,
-     "fin": 44.3,
-     "texte": "ou le contact de tes pieds avec le sol."
-    },
-    {
-     "bloc": 2,
-     "debut": 46.8,
-     "fin": 49.7,
-     "texte": "Choisis celui que tu sens le plus facilement"
-    },
-    {
-     "bloc": 2,
-     "debut": 51.2,
-     "fin": 55.2,
-     "texte": "et garde ce même repère pour le reste de la pratique."
-    },
-    {
-     "bloc": 2,
-     "debut": 56.9,
-     "fin": 58.8,
-     "texte": "Si tu choisis ta respiration,"
-    },
-    {
-     "bloc": 2,
-     "debut": 60.0,
-     "fin": 62.4,
-     "texte": "laisse-la aller à son rythme."
-    },
-    {
-     "bloc": 3,
-     "debut": 76.1,
-     "fin": 80.2,
-     "texte": "Porte doucement ton attention sur cette sensation."
-    },
-    {
-     "bloc": 3,
-     "debut": 82.0,
-     "fin": 84.7,
-     "texte": "Remarque ce que tu peux sentir à cet endroit,"
-    },
-    {
-     "bloc": 3,
-     "debut": 85.8,
-     "fin": 88.7,
-     "texte": "sans chercher à provoquer quoi que ce soit."
-    },
-    {
-     "bloc": 3,
-     "debut": 90.5,
-     "fin": 93.6,
-     "texte": "Reste avec ton repère pendant quelques instants."
-    },
-    {
-     "bloc": 4,
-     "debut": 110.8,
-     "fin": 114.1,
-     "texte": "Peut-être que ton attention est déjà partie ailleurs."
-    },
-    {
-     "bloc": 4,
-     "debut": 115.4,
-     "fin": 116.4,
-     "texte": "Une pensée,"
-    },
-    {
-     "bloc": 4,
-     "debut": 117.2,
-     "fin": 118.0,
-     "texte": "un bruit,"
-    },
-    {
-     "bloc": 4,
-     "debut": 119.2,
-     "fin": 121.7,
-     "texte": "quelque chose que tu avais prévu de faire."
-    },
-    {
-     "bloc": 4,
-     "debut": 123.0,
-     "fin": 124.5,
-     "texte": "C'est tout à fait normal."
-    },
-    {
-     "bloc": 4,
-     "debut": 126.0,
-     "fin": 127.6,
-     "texte": "Lorsque tu t'en rends compte,"
-    },
-    {
-     "bloc": 4,
-     "debut": 128.6,
-     "fin": 133.5,
-     "texte": "ramène doucement ton attention vers la sensation que tu avais choisie."
-    },
-    {
-     "bloc": 4,
-     "debut": 136.1,
-     "fin": 138.5,
-     "texte": "Chaque fois que tu remarques une distraction"
-    },
-    {
-     "bloc": 4,
-     "debut": 138.6,
-     "fin": 140.7,
-     "texte": "et que tu reviens à ton repère,"
-    },
-    {
-     "bloc": 4,
-     "debut": 141.6,
-     "fin": 145.6,
-     "texte": "tu pratiques exactement ce qu'on cherche à faire ici."
-    },
-    {
-     "bloc": 5,
-     "debut": 165.3,
-     "fin": 167.2,
-     "texte": "Reprends avec cette sensation,"
-    },
-    {
-     "bloc": 5,
-     "debut": 167.9,
-     "fin": 169.8,
-     "texte": "telle qu'elle se présente maintenant."
-    },
-    {
-     "bloc": 5,
-     "debut": 171.5,
-     "fin": 173.5,
-     "texte": "Si une pensée reste présente,"
-    },
-    {
-     "bloc": 5,
-     "debut": 174.1,
-     "fin": 178.3,
-     "texte": "tu peux revenir à ton repère sans attendre qu'elle disparaisse."
-    },
-    {
-     "bloc": 6,
-     "debut": 196.8,
-     "fin": 199.4,
-     "texte": "Où se trouve ton attention en ce moment ?"
-    },
-    {
-     "bloc": 6,
-     "debut": 201.2,
-     "fin": 204.5,
-     "texte": "Si elle est ailleurs, ramène-la tranquillement."
-    },
-    {
-     "bloc": 6,
-     "debut": 206.2,
-     "fin": 208.2,
-     "texte": "Si elle est déjà sur ton repère,"
-    },
-    {
-     "bloc": 6,
-     "debut": 209.1,
-     "fin": 210.1,
-     "texte": "reste avec lui."
-    },
-    {
-     "bloc": 6,
-     "debut": 211.6,
-     "fin": 214.7,
-     "texte": "Je te laisse un moment pour pratiquer à ton rythme."
-    },
-    {
-     "bloc": 7,
-     "debut": 235.6,
-     "fin": 239.9,
-     "texte": "Si tu te distrais encore, tu peux revenir une nouvelle fois,"
-    },
-    {
-     "bloc": 7,
-     "debut": 240.5,
-     "fin": 241.9,
-     "texte": "sans te le reprocher."
-    },
-    {
-     "bloc": 8,
-     "debut": 254.2,
-     "fin": 258.1,
-     "texte": "Maintenant, retrouve tous les sons autour de toi"
-    },
-    {
-     "bloc": 8,
-     "debut": 258.7,
-     "fin": 260.6,
-     "texte": "et la présence de la pièce."
-    },
-    {
-     "bloc": 8,
-     "debut": 262.3,
-     "fin": 263.9,
-     "texte": "Si tu avais fermé les yeux,"
-    },
-    {
-     "bloc": 8,
-     "debut": 264.8,
-     "fin": 266.0,
-     "texte": "tu peux les ouvrir."
-    },
-    {
-     "bloc": 8,
-     "debut": 267.5,
-     "fin": 269.9,
-     "texte": "Pense à ce que tu vas faire ensuite."
-    },
-    {
-     "bloc": 8,
-     "debut": 271.0,
-     "fin": 274.7,
-     "texte": "Quel serait le premier geste concret pour commencer ?"
-    },
-    {
-     "bloc": 9,
-     "debut": 281.3,
-     "fin": 282.6,
-     "texte": "Quand tu te sens prêt,"
-    },
-    {
-     "bloc": 9,
-     "debut": 283.4,
-     "fin": 285.0,
-     "texte": "commence par ce geste."
-    }
-   ]
-  },
-  {
-   "id": "focus-5-equilibre",
-   "intention": "focus",
-   "minutes": 5,
-   "niveau": "equilibre",
-   "duree": 300,
-   "voix": "phase",
-   "fichier": "focus-5-equilibre-v2.mp3",
-   "taille": 3600638,
-   "versionFichier": "v2",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 5.5,
-     "texte": "Allô."
-    },
-    {
-     "bloc": 1,
-     "debut": 5.5,
-     "fin": 10.0,
-     "texte": "Je te propose de prendre ces prochaines minutes pour entraîner ton attention."
-    },
-    {
-     "bloc": 1,
-     "debut": 10.7,
-     "fin": 12.5,
-     "texte": "Installe-toi confortablement."
-    },
-    {
-     "bloc": 1,
-     "debut": 12.8,
-     "fin": 15.3,
-     "texte": "Tu peux laisser ton regard se poser devant toi"
-    },
-    {
-     "bloc": 1,
-     "debut": 15.9,
-     "fin": 17.9,
-     "texte": "ou fermer les yeux si tu préfères."
-    },
-    {
-     "bloc": 2,
-     "debut": 29.3,
-     "fin": 31.1,
-     "texte": "Choisis un point d'attention,"
-    },
-    {
-     "bloc": 2,
-     "debut": 31.7,
-     "fin": 34.2,
-     "texte": "la sensation de l'air à l'entrée de ton nez"
-    },
-    {
-     "bloc": 2,
-     "debut": 35.2,
-     "fin": 37.7,
-     "texte": "ou le contact de tes pieds avec le sol."
-    },
-    {
-     "bloc": 2,
-     "debut": 38.6,
-     "fin": 42.0,
-     "texte": "Garde ce même repère pour le reste de la pratique."
-    },
-    {
-     "bloc": 2,
-     "debut": 43.0,
-     "fin": 47.6,
-     "texte": "Si tu choisis ta respiration, laisse-la aller à son rythme."
-    },
-    {
-     "bloc": 3,
-     "debut": 68.5,
-     "fin": 71.9,
-     "texte": "Porte doucement ton attention sur cette sensation."
-    },
-    {
-     "bloc": 4,
-     "debut": 108.8,
-     "fin": 112.0,
-     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
-    },
-    {
-     "bloc": 4,
-     "debut": 112.7,
-     "fin": 115.6,
-     "texte": "ramène-la doucement vers ton repère."
-    },
-    {
-     "bloc": 4,
-     "debut": 117.2,
-     "fin": 119.6,
-     "texte": "C'est tout à fait normal de se distraire."
-    },
-    {
-     "bloc": 5,
-     "debut": 160.5,
-     "fin": 162.3,
-     "texte": "Reprends avec cette sensation,"
-    },
-    {
-     "bloc": 5,
-     "debut": 163.0,
-     "fin": 165.1,
-     "texte": "telle qu'elle se présente maintenant."
-    },
-    {
-     "bloc": 6,
-     "debut": 194.8,
-     "fin": 197.1,
-     "texte": "Où se trouve ton attention en ce moment ?"
-    },
-    {
-     "bloc": 6,
-     "debut": 198.4,
-     "fin": 201.5,
-     "texte": "Si elle est ailleurs, ramène-la tranquillement."
-    },
-    {
-     "bloc": 7,
-     "debut": 231.2,
-     "fin": 233.8,
-     "texte": "Continue à pratiquer à ton rythme."
-    },
-    {
-     "bloc": 8,
-     "debut": 258.9,
-     "fin": 262.0,
-     "texte": "Maintenant, retrouve les sons autour de toi."
-    },
-    {
-     "bloc": 8,
-     "debut": 262.7,
-     "fin": 265.4,
-     "texte": "Si tu avais fermé les yeux, tu peux les ouvrir."
-    },
-    {
-     "bloc": 8,
-     "debut": 268.0,
-     "fin": 269.8,
-     "texte": "Pense à ce que tu vas faire ensuite."
-    },
-    {
-     "bloc": 8,
-     "debut": 270.2,
-     "fin": 273.6,
-     "texte": "Quel serait le premier geste concret pour commencer ?"
-    },
-    {
-     "bloc": 9,
-     "debut": 282.0,
-     "fin": 283.0,
-     "texte": "Quand tu te sens prêt,"
-    },
-    {
-     "bloc": 9,
-     "debut": 283.6,
-     "fin": 285.0,
-     "texte": "commence par ce geste."
-    }
-   ]
-  },
-  {
-   "id": "focus-5-leger",
-   "intention": "focus",
-   "minutes": 5,
-   "niveau": "leger",
-   "duree": 300,
-   "voix": "phase",
-   "fichier": "focus-5-leger-v2.mp3",
-   "taille": 3600638,
-   "versionFichier": "v2",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 5.5,
-     "texte": "Allô."
-    },
-    {
-     "bloc": 1,
-     "debut": 6.2,
-     "fin": 8.0,
-     "texte": "Installe-toi confortablement."
-    },
-    {
-     "bloc": 1,
-     "debut": 9.2,
-     "fin": 12.2,
-     "texte": "Tu peux garder les yeux ouverts ou les fermer."
-    },
-    {
-     "bloc": 2,
-     "debut": 27.2,
-     "fin": 28.8,
-     "texte": "Choisis un point d'attention,"
-    },
-    {
-     "bloc": 2,
-     "debut": 30.0,
-     "fin": 32.2,
-     "texte": "la sensation de l'air à l'entrée de ton nez"
-    },
-    {
-     "bloc": 2,
-     "debut": 33.7,
-     "fin": 36.6,
-     "texte": "ou le contact de tes pieds avec le sol."
-    },
-    {
-     "bloc": 2,
-     "debut": 38.0,
-     "fin": 41.0,
-     "texte": "Porte ton attention sur ce même repère."
-    },
-    {
-     "bloc": 2,
-     "debut": 42.5,
-     "fin": 45.9,
-     "texte": "Laisse ta respiration aller à son rythme."
-    },
-    {
-     "bloc": 3,
-     "debut": 90.5,
-     "fin": 94.3,
-     "texte": "Lorsque tu remarques que ton attention est partie ailleurs,"
-    },
-    {
-     "bloc": 3,
-     "debut": 94.9,
-     "fin": 97.8,
-     "texte": "ramène-la doucement vers ton repère,"
-    },
-    {
-     "bloc": 3,
-     "debut": 98.4,
-     "fin": 99.7,
-     "texte": "sans te le reprocher."
-    },
-    {
-     "bloc": 4,
-     "debut": 168.6,
-     "fin": 171.6,
-     "texte": "Continue à pratiquer à ton rythme."
-    },
-    {
-     "bloc": 5,
-     "debut": 260.6,
-     "fin": 262.9,
-     "texte": "Retrouve les sons autour de toi."
-    },
-    {
-     "bloc": 5,
-     "debut": 264.2,
-     "fin": 266.9,
-     "texte": "Rouvre les yeux si tu les avais fermés."
-    },
-    {
-     "bloc": 5,
-     "debut": 269.7,
-     "fin": 273.7,
-     "texte": "Choisis le premier geste de l'activité qui t'attend."
-    },
-    {
-     "bloc": 6,
-     "debut": 282.5,
-     "fin": 285.0,
-     "texte": "Quand tu te sens prêt, commence."
-    }
-   ]
-  },
-  {
    "id": "tete-10-soutenu",
    "intention": "tete",
    "minutes": 10,
    "niveau": "soutenu",
    "duree": 600,
    "voix": "phase",
-   "fichier": "tete-10-soutenu-v1.mp3",
+   "fichier": "tete-10-soutenu-v2.mp3",
    "taille": 7200660,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -1798,9 +3928,9 @@
    "niveau": "equilibre",
    "duree": 600,
    "voix": "phase",
-   "fichier": "tete-10-equilibre-v1.mp3",
+   "fichier": "tete-10-equilibre-v2.mp3",
    "taille": 7200660,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -2082,9 +4212,9 @@
    "niveau": "leger",
    "duree": 600,
    "voix": "phase",
-   "fichier": "tete-10-leger-v1.mp3",
+   "fichier": "tete-10-leger-v2.mp3",
    "taille": 7200660,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -2216,902 +4346,1088 @@
    ]
   },
   {
-   "id": "reveil-5-equilibre",
-   "intention": "reveil",
-   "minutes": 5,
-   "niveau": "equilibre",
-   "duree": 300,
-   "voix": "phase",
-   "fichier": "reveil-5-equilibre-v2.mp3",
-   "taille": 3600654,
-   "versionFichier": "v2",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 5.8,
-     "texte": "Bon matin."
-    },
-    {
-     "bloc": 1,
-     "debut": 7.0,
-     "fin": 10.1,
-     "texte": "Prenons quelques minutes pour nous réveiller tranquillement."
-    },
-    {
-     "bloc": 1,
-     "debut": 11.7,
-     "fin": 15.2,
-     "texte": "Tu peux rester allongé ou t'installer en position assise."
-    },
-    {
-     "bloc": 1,
-     "debut": 18.4,
-     "fin": 19.9,
-     "texte": "Sens le poids de ton corps"
-    },
-    {
-     "bloc": 1,
-     "debut": 20.5,
-     "fin": 24.0,
-     "texte": "et les endroits où il repose, sur ce qui te soutient."
-    },
-    {
-     "bloc": 1,
-     "debut": 26.2,
-     "fin": 28.8,
-     "texte": "Prends le temps de sentir ces contacts."
-    },
-    {
-     "bloc": 2,
-     "debut": 61.2,
-     "fin": 64.8,
-     "texte": "Remarque maintenant quelques sensations dans ton corps,"
-    },
-    {
-     "bloc": 2,
-     "debut": 66.3,
-     "fin": 68.0,
-     "texte": "la température sur ta peau,"
-    },
-    {
-     "bloc": 2,
-     "debut": 69.6,
-     "fin": 74.3,
-     "texte": "le contact du tissu ou le mouvement de ta respiration."
-    },
-    {
-     "bloc": 2,
-     "debut": 78.0,
-     "fin": 82.0,
-     "texte": "Laisse ta respiration suivre son rythme naturel"
-    },
-    {
-     "bloc": 2,
-     "debut": 83.3,
-     "fin": 87.6,
-     "texte": "et observe simplement ce que tu ressens ce matin."
-    },
-    {
-     "bloc": 3,
-     "debut": 140.1,
-     "fin": 143.2,
-     "texte": "Tu peux commencer à bouger doucement les doigts,"
-    },
-    {
-     "bloc": 3,
-     "debut": 144.0,
-     "fin": 145.1,
-     "texte": "puis les orteils."
-    },
-    {
-     "bloc": 3,
-     "debut": 148.4,
-     "fin": 151.5,
-     "texte": "Si tu en as envie, étire un peu tes bras"
-    },
-    {
-     "bloc": 3,
-     "debut": 152.2,
-     "fin": 155.3,
-     "texte": "ou mobilise doucement tes chevilles et tes poignets."
-    },
-    {
-     "bloc": 3,
-     "debut": 157.1,
-     "fin": 160.5,
-     "texte": "Continue quelques instants à ton rythme."
-    },
-    {
-     "bloc": 4,
-     "debut": 206.9,
-     "fin": 210.0,
-     "texte": "Porte maintenant ton attention sur ce qui t'entoure,"
-    },
-    {
-     "bloc": 4,
-     "debut": 211.4,
-     "fin": 212.1,
-     "texte": "les sons,"
-    },
-    {
-     "bloc": 4,
-     "debut": 213.4,
-     "fin": 214.5,
-     "texte": "la lumière,"
-    },
-    {
-     "bloc": 4,
-     "debut": 215.6,
-     "fin": 217.5,
-     "texte": "la présence de la pièce."
-    },
-    {
-     "bloc": 4,
-     "debut": 220.1,
-     "fin": 224.0,
-     "texte": "Si tes yeux sont fermés, laisse-les s'ouvrir doucement"
-    },
-    {
-     "bloc": 4,
-     "debut": 225.1,
-     "fin": 227.6,
-     "texte": "et prends le temps de regarder autour de toi."
-    },
-    {
-     "bloc": 5,
-     "debut": 269.0,
-     "fin": 272.7,
-     "texte": "Avant de poursuivre ta journée, reste encore un instant ici."
-    },
-    {
-     "bloc": 5,
-     "debut": 274.4,
-     "fin": 277.2,
-     "texte": "Tu pourras changer de position lorsque tu en auras envie,"
-    },
-    {
-     "bloc": 5,
-     "debut": 278.1,
-     "fin": 279.2,
-     "texte": "sans te presser."
-    },
-    {
-     "bloc": 5,
-     "debut": 283.1,
-     "fin": 285.1,
-     "texte": "Je te souhaite une belle journée."
-    }
-   ]
-  },
-  {
-   "id": "reveil-5-leger",
-   "intention": "reveil",
-   "minutes": 5,
-   "niveau": "leger",
-   "duree": 300,
-   "voix": "phase",
-   "fichier": "reveil-5-leger-v2.mp3",
-   "taille": 3600654,
-   "versionFichier": "v2",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 5.8,
-     "texte": "Bon matin."
-    },
-    {
-     "bloc": 1,
-     "debut": 6.5,
-     "fin": 9.8,
-     "texte": "Que tu sois encore allongé ou déjà assis,"
-    },
-    {
-     "bloc": 1,
-     "debut": 11.1,
-     "fin": 14.8,
-     "texte": "prends un moment pour sentir les points de contact de ton corps."
-    },
-    {
-     "bloc": 2,
-     "debut": 61.8,
-     "fin": 64.0,
-     "texte": "Remarque les sensations sur ta peau,"
-    },
-    {
-     "bloc": 2,
-     "debut": 65.1,
-     "fin": 65.8,
-     "texte": "dans tes mains"
-    },
-    {
-     "bloc": 2,
-     "debut": 66.8,
-     "fin": 69.8,
-     "texte": "et le mouvement naturel de ta respiration."
-    },
-    {
-     "bloc": 3,
-     "debut": 131.7,
-     "fin": 137.2,
-     "texte": "À ton rythme, commence à bouger doucement les doigts et les orteils."
-    },
-    {
-     "bloc": 3,
-     "debut": 138.4,
-     "fin": 140.1,
-     "texte": "Tu peux aussi t'étirer un peu."
-    },
-    {
-     "bloc": 4,
-     "debut": 202.7,
-     "fin": 205.0,
-     "texte": "Remarque les sons autour de toi."
-    },
-    {
-     "bloc": 4,
-     "debut": 206.6,
-     "fin": 209.8,
-     "texte": "Si tes yeux sont fermés, ouvre-les doucement"
-    },
-    {
-     "bloc": 4,
-     "debut": 210.6,
-     "fin": 212.3,
-     "texte": "et découvre la pièce."
-    },
-    {
-     "bloc": 5,
-     "debut": 278.2,
-     "fin": 282.3,
-     "texte": "Prends ton temps avant de te lever ou de poursuivre ta journée."
-    },
-    {
-     "bloc": 5,
-     "debut": 284.3,
-     "fin": 285.1,
-     "texte": "Bon réveil."
-    }
-   ]
-  },
-  {
-   "id": "reveil-5-soutenu",
-   "intention": "reveil",
-   "minutes": 5,
+   "id": "tete-15-soutenu",
+   "intention": "tete",
+   "minutes": 15,
    "niveau": "soutenu",
-   "duree": 300,
+   "duree": 900,
    "voix": "phase",
-   "fichier": "reveil-5-soutenu-v2.mp3",
-   "taille": 3600654,
-   "versionFichier": "v2",
+   "fichier": "tete-15-soutenu-v1.mp3",
+   "taille": 10800660,
+   "versionFichier": "v1",
    "respiration": "libre",
    "phrases": [
     {
      "bloc": 1,
      "debut": 5.0,
-     "fin": 5.8,
-     "texte": "Bon matin."
+     "fin": 6.6,
+     "texte": "Prends un moment pour t'installer."
     },
     {
      "bloc": 1,
-     "debut": 7.0,
-     "fin": 11.1,
-     "texte": "Tu peux rester allongé ou t'installer en position assise."
+     "debut": 7.8,
+     "fin": 9.9,
+     "texte": "Si tu as beaucoup de choses en tête aujourd'hui,"
     },
     {
      "bloc": 1,
-     "debut": 12.6,
-     "fin": 16.0,
-     "texte": "Prends un instant pour sentir les endroits"
+     "debut": 10.6,
+     "fin": 14.6,
+     "texte": "je te propose de passer ces prochaines minutes un peu différemment."
     },
     {
      "bloc": 1,
-     "debut": 16.1,
-     "fin": 17.7,
-     "texte": "où ton corps repose sur ce qui te soutient."
+     "debut": 16.3,
+     "fin": 19.3,
+     "texte": "On va prendre le temps de remarquer ce qui nous occupe l'esprit,"
     },
     {
      "bloc": 1,
-     "debut": 20.8,
+     "debut": 20.3,
      "fin": 22.7,
-     "texte": "Remarque le poids de ton corps,"
-    },
-    {
-     "bloc": 1,
-     "debut": 23.7,
-     "fin": 26.1,
-     "texte": "sans chercher à changer ta position."
+     "texte": "sans nécessairement chercher à s'en occuper."
     },
     {
      "bloc": 2,
-     "debut": 48.2,
-     "fin": 51.5,
-     "texte": "Porte ton attention sur les sensations présentes,"
+     "debut": 44.8,
+     "fin": 46.8,
+     "texte": "Trouve une position dans laquelle tu te sens bien."
     },
     {
      "bloc": 2,
-     "debut": 53.1,
-     "fin": 54.7,
-     "texte": "le contact du tissu,"
+     "debut": 47.9,
+     "fin": 51.1,
+     "texte": "Laisse tes mains se déposer naturellement sur tes cuisses."
     },
     {
      "bloc": 2,
-     "debut": 56.4,
-     "fin": 58.6,
-     "texte": "la température de l'air sur ta peau"
-    },
-    {
-     "bloc": 2,
-     "debut": 60.2,
-     "fin": 61.9,
-     "texte": "ou la position de tes mains."
-    },
-    {
-     "bloc": 3,
-     "debut": 90.3,
-     "fin": 94.8,
-     "texte": "Observe aussi le mouvement naturel de ta respiration."
-    },
-    {
-     "bloc": 3,
-     "debut": 96.6,
-     "fin": 99.4,
-     "texte": "Il n'est pas nécessaire de modifier ton rythme."
-    },
-    {
-     "bloc": 4,
-     "debut": 122.4,
-     "fin": 124.6,
-     "texte": "Comment se sent ton corps ce matin ?"
-    },
-    {
-     "bloc": 4,
-     "debut": 126.0,
-     "fin": 127.6,
-     "texte": "Encore un peu lourd,"
-    },
-    {
-     "bloc": 4,
-     "debut": 128.4,
-     "fin": 129.3,
-     "texte": "engourdi"
-    },
-    {
-     "bloc": 4,
-     "debut": 130.4,
-     "fin": 131.9,
-     "texte": "ou déjà bien réveillé."
-    },
-    {
-     "bloc": 4,
-     "debut": 133.6,
-     "fin": 135.8,
-     "texte": "Tout ça peut simplement être là."
-    },
-    {
-     "bloc": 5,
-     "debut": 164.0,
-     "fin": 165.2,
-     "texte": "Quand tu en as envie,"
-    },
-    {
-     "bloc": 5,
-     "debut": 166.3,
-     "fin": 168.0,
-     "texte": "bouge doucement les doigts,"
-    },
-    {
-     "bloc": 5,
-     "debut": 168.8,
-     "fin": 169.9,
-     "texte": "puis les orteils."
-    },
-    {
-     "bloc": 6,
-     "debut": 192.4,
-     "fin": 195.2,
-     "texte": "Tu peux mobiliser les poignets et les chevilles"
-    },
-    {
-     "bloc": 6,
-     "debut": 196.5,
-     "fin": 198.4,
-     "texte": "ou étirer légèrement les bras."
-    },
-    {
-     "bloc": 6,
-     "debut": 200.7,
-     "fin": 202.9,
-     "texte": "Prends le temps de sentir ces mouvements."
-    },
-    {
-     "bloc": 7,
-     "debut": 235.3,
-     "fin": 238.6,
-     "texte": "Écoute maintenant les sons autour de toi."
-    },
-    {
-     "bloc": 7,
-     "debut": 240.3,
-     "fin": 241.8,
-     "texte": "Si tes yeux sont fermés,"
-    },
-    {
-     "bloc": 7,
-     "debut": 243.0,
-     "fin": 244.3,
-     "texte": "ouvre-les doucement."
-    },
-    {
-     "bloc": 7,
-     "debut": 246.8,
-     "fin": 250.4,
-     "texte": "Laisse ton regard se poser sur ce qui t'entoure."
-    },
-    {
-     "bloc": 8,
-     "debut": 274.6,
-     "fin": 277.7,
-     "texte": "Prends encore un instant avant de changer de position."
-    },
-    {
-     "bloc": 8,
-     "debut": 279.1,
-     "fin": 282.0,
-     "texte": "Tu pourras poursuivre ta journée à ton rythme."
-    },
-    {
-     "bloc": 8,
-     "debut": 283.2,
-     "fin": 285.1,
-     "texte": "Je te souhaite une belle journée."
-    }
-   ]
-  },
-  {
-   "id": "avant-3-equilibre",
-   "intention": "avant",
-   "minutes": 3,
-   "niveau": "equilibre",
-   "duree": 180,
-   "voix": "phase",
-   "fichier": "avant-3-equilibre-v1.mp3",
-   "taille": 2160660,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 7.3,
-     "texte": "Prends un instant avant de commencer."
-    },
-    {
-     "bloc": 1,
-     "debut": 9.0,
-     "fin": 11.2,
-     "texte": "Remarque comment tu te sens aujourd'hui,"
-    },
-    {
-     "bloc": 1,
-     "debut": 11.4,
-     "fin": 13.5,
-     "texte": "dans ton corps et dans ta tête."
-    },
-    {
-     "bloc": 2,
-     "debut": 19.8,
-     "fin": 23.6,
-     "texte": "Laisse ta respiration suivre son rythme naturel."
-    },
-    {
-     "bloc": 3,
-     "debut": 35.4,
-     "fin": 37.4,
-     "texte": "Imagine l'endroit où tu vas t'entraîner,"
-    },
-    {
-     "bloc": 3,
-     "debut": 37.9,
-     "fin": 40.1,
-     "texte": "puis les premiers gestes de ta préparation."
-    },
-    {
-     "bloc": 3,
-     "debut": 41.2,
-     "fin": 44.2,
-     "texte": "Retrouve ce que tu pourrais voir et entendre."
-    },
-    {
-     "bloc": 4,
-     "debut": 63.4,
-     "fin": 65.4,
-     "texte": "Imagine-toi en train de bouger."
-    },
-    {
-     "bloc": 4,
-     "debut": 66.1,
-     "fin": 69.4,
-     "texte": "Retrouve les sensations et le rythme de tes mouvements."
-    },
-    {
-     "bloc": 5,
-     "debut": 79.6,
-     "fin": 83.4,
-     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
-    },
-    {
-     "bloc": 5,
-     "debut": 84.1,
-     "fin": 86.8,
-     "texte": "Représente-toi des gestes que tu maîtrises."
-    },
-    {
-     "bloc": 6,
-     "debut": 107.8,
-     "fin": 110.4,
-     "texte": "Imagine comment tu pourrais ajuster ton effort"
-    },
-    {
-     "bloc": 6,
-     "debut": 110.6,
-     "fin": 112.4,
-     "texte": "ou t'arrêter si nécessaire."
-    },
-    {
-     "bloc": 6,
-     "debut": 113.5,
-     "fin": 116.1,
-     "texte": "Tu peux adapter ta séance à ce que tu ressens."
-    },
-    {
-     "bloc": 7,
-     "debut": 133.6,
-     "fin": 137.1,
-     "texte": "Choisis une intention concrète pour ta séance."
-    },
-    {
-     "bloc": 8,
-     "debut": 147.9,
-     "fin": 150.6,
-     "texte": "Un seul repère pour guider ton exécution."
-    },
-    {
-     "bloc": 8,
-     "debut": 151.1,
-     "fin": 153.8,
-     "texte": "Quelque chose sur lequel tu peux agir."
-    },
-    {
-     "bloc": 9,
-     "debut": 166.2,
-     "fin": 168.7,
-     "texte": "Ramène ton attention à ce qui t'entoure."
-    },
-    {
-     "bloc": 9,
-     "debut": 169.9,
-     "fin": 171.8,
-     "texte": "Garde ton intention en tête."
-    },
-    {
-     "bloc": 9,
-     "debut": 172.4,
-     "fin": 174.9,
-     "texte": "Tu peux maintenant commencer ton échauffement."
-    }
-   ]
-  },
-  {
-   "id": "avant-3-leger",
-   "intention": "avant",
-   "minutes": 3,
-   "niveau": "leger",
-   "duree": 180,
-   "voix": "phase",
-   "fichier": "avant-3-leger-v1.mp3",
-   "taille": 2160660,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 7.3,
-     "texte": "Prends un instant avant de commencer."
-    },
-    {
-     "bloc": 1,
-     "debut": 10.1,
-     "fin": 12.6,
-     "texte": "Remarque comment tu te sens aujourd'hui,"
-    },
-    {
-     "bloc": 1,
-     "debut": 13.4,
-     "fin": 15.6,
-     "texte": "dans ton corps et dans ta tête."
-    },
-    {
-     "bloc": 2,
-     "debut": 33.3,
-     "fin": 35.5,
-     "texte": "Imagine l'endroit où tu vas t'entraîner,"
-    },
-    {
-     "bloc": 2,
-     "debut": 36.1,
-     "fin": 38.6,
-     "texte": "puis les premiers gestes de ta préparation."
-    },
-    {
-     "bloc": 3,
-     "debut": 63.6,
-     "fin": 65.8,
-     "texte": "Imagine-toi en train de bouger."
-    },
-    {
-     "bloc": 3,
-     "debut": 67.6,
-     "fin": 71.2,
-     "texte": "Retrouve les sensations et le rythme de tes mouvements."
-    },
-    {
-     "bloc": 4,
-     "debut": 85.2,
-     "fin": 89.1,
-     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
-    },
-    {
-     "bloc": 5,
-     "debut": 112.0,
-     "fin": 114.9,
-     "texte": "Imagine comment tu pourrais ajuster ton effort"
-    },
-    {
-     "bloc": 5,
-     "debut": 115.2,
-     "fin": 117.2,
-     "texte": "ou t'arrêter si nécessaire."
-    },
-    {
-     "bloc": 6,
-     "debut": 138.2,
-     "fin": 141.7,
-     "texte": "Choisis une intention concrète pour ta séance."
-    },
-    {
-     "bloc": 7,
-     "debut": 150.3,
-     "fin": 153.6,
-     "texte": "Un seul repère pour guider ton exécution."
-    },
-    {
-     "bloc": 8,
-     "debut": 163.1,
-     "fin": 165.1,
-     "texte": "Ramène ton attention à ce qui t'entoure."
-    },
-    {
-     "bloc": 8,
-     "debut": 167.5,
-     "fin": 169.3,
-     "texte": "Garde ton intention en tête."
-    },
-    {
-     "bloc": 8,
-     "debut": 170.3,
-     "fin": 172.7,
-     "texte": "Tu peux maintenant commencer ton échauffement."
-    }
-   ]
-  },
-  {
-   "id": "avant-3-soutenu",
-   "intention": "avant",
-   "minutes": 3,
-   "niveau": "soutenu",
-   "duree": 180,
-   "voix": "phase",
-   "fichier": "avant-3-soutenu-v1.mp3",
-   "taille": 2160660,
-   "versionFichier": "v1",
-   "respiration": "libre",
-   "phrases": [
-    {
-     "bloc": 1,
-     "debut": 5.0,
-     "fin": 7.1,
-     "texte": "Prends un instant avant de commencer."
-    },
-    {
-     "bloc": 1,
-     "debut": 10.3,
-     "fin": 12.7,
-     "texte": "Remarque comment tu te sens aujourd'hui,"
-    },
-    {
-     "bloc": 1,
-     "debut": 13.0,
-     "fin": 15.2,
-     "texte": "dans ton corps et dans ta tête."
-    },
-    {
-     "bloc": 1,
-     "debut": 21.1,
-     "fin": 25.1,
-     "texte": "Laisse ta respiration suivre son rythme naturel."
-    },
-    {
-     "bloc": 1,
-     "debut": 26.9,
-     "fin": 28.1,
-     "texte": "Pendant quelques instants,"
-    },
-    {
-     "bloc": 1,
-     "debut": 28.7,
-     "fin": 32.0,
-     "texte": "laisse de côté ce qui ne concerne pas ta séance."
-    },
-    {
-     "bloc": 1,
-     "debut": 33.0,
-     "fin": 34.4,
-     "texte": "Tu n'as rien à prouver."
-    },
-    {
-     "bloc": 2,
-     "debut": 40.4,
-     "fin": 42.5,
-     "texte": "Imagine l'endroit où tu vas t'entraîner,"
-    },
-    {
-     "bloc": 2,
-     "debut": 42.8,
-     "fin": 45.2,
-     "texte": "puis les premiers gestes de ta préparation."
-    },
-    {
-     "bloc": 2,
-     "debut": 46.8,
-     "fin": 49.8,
-     "texte": "Retrouve ce que tu pourrais voir et entendre."
-    },
-    {
-     "bloc": 2,
-     "debut": 53.2,
-     "fin": 56.1,
-     "texte": "Imagine ces gestes dans l'ordre où tu vas les faire,"
+     "debut": 52.5,
+     "fin": 55.5,
+     "texte": "Si tu en as envie, ferme doucement les yeux."
     },
     {
      "bloc": 2,
      "debut": 56.9,
-     "fin": 58.1,
-     "texte": "comme si tu y étais."
+     "fin": 60.0,
+     "texte": "Sinon, garde simplement le regard posé devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 63.6,
+     "fin": 67.1,
+     "texte": "Prends le temps de trouver une position que tu peux garder confortablement."
+    },
+    {
+     "bloc": 2,
+     "debut": 68.4,
+     "fin": 71.2,
+     "texte": "Tu pourras toujours t'ajuster en cours de route."
     },
     {
      "bloc": 3,
-     "debut": 64.3,
-     "fin": 66.4,
-     "texte": "Imagine-toi en train de bouger."
+     "debut": 95.5,
+     "fin": 98.2,
+     "texte": "Commence par sentir le contact de tes mains,"
     },
     {
      "bloc": 3,
-     "debut": 67.9,
-     "fin": 71.3,
-     "texte": "Retrouve les sensations et le rythme de tes mouvements."
+     "debut": 99.6,
+     "fin": 100.3,
+     "texte": "leur poids,"
     },
     {
      "bloc": 3,
-     "debut": 76.6,
-     "fin": 80.2,
-     "texte": "Imagine une exécution adaptée à ton état d'aujourd'hui."
+     "debut": 101.7,
+     "fin": 102.7,
+     "texte": "leur chaleur,"
     },
     {
      "bloc": 3,
-     "debut": 81.5,
-     "fin": 84.5,
-     "texte": "Représente-toi des gestes que tu maîtrises."
+     "debut": 104.3,
+     "fin": 107.1,
+     "texte": "la sensation du tissu sous tes doigts."
     },
     {
      "bloc": 3,
-     "debut": 85.8,
-     "fin": 87.3,
-     "texte": "Sans chercher la perfection,"
+     "debut": 109.1,
+     "fin": 111.0,
+     "texte": "Si tu préfères,"
     },
     {
      "bloc": 3,
-     "debut": 88.1,
-     "fin": 91.7,
-     "texte": "laisse cette scène se dérouler à son rythme réel."
+     "debut": 110.9,
+     "fin": 114.1,
+     "texte": "tu peux porter ton attention sur le mouvement naturel de ta respiration."
     },
     {
      "bloc": 4,
-     "debut": 102.2,
-     "fin": 104.9,
-     "texte": "Imagine comment tu pourrais ajuster ton effort"
+     "debut": 138.8,
+     "fin": 141.6,
+     "texte": "Choisis ce qui te semble le plus confortable."
     },
     {
      "bloc": 4,
-     "debut": 105.6,
-     "fin": 107.2,
-     "texte": "ou t'arrêter si nécessaire."
+     "debut": 144.7,
+     "fin": 146.9,
+     "texte": "Reste quelques instants avec cette sensation."
     },
     {
      "bloc": 4,
-     "debut": 108.8,
-     "fin": 111.8,
-     "texte": "Tu peux adapter ta séance à ce que tu ressens."
+     "debut": 148.2,
+     "fin": 152.4,
+     "texte": "Tu n'as pas besoin de la rendre plus agréable ou plus précise."
     },
     {
      "bloc": 4,
-     "debut": 113.3,
-     "fin": 116.6,
-     "texte": "Imagine-toi prendre cette décision avec calme,"
-    },
-    {
-     "bloc": 4,
-     "debut": 117.2,
-     "fin": 118.9,
-     "texte": "sans te mettre de pression."
+     "debut": 154.0,
+     "fin": 157.1,
+     "texte": "Remarque simplement ce que tu peux sentir."
     },
     {
      "bloc": 5,
-     "debut": 130.5,
-     "fin": 133.6,
-     "texte": "Choisis une intention concrète pour ta séance."
+     "debut": 186.5,
+     "fin": 189.1,
+     "texte": "Il se peut que ton esprit soit déjà ailleurs,"
+    },
+    {
+     "bloc": 5,
+     "debut": 189.4,
+     "fin": 191.7,
+     "texte": "peut-être dans une conversation que tu as eue,"
+    },
+    {
+     "bloc": 5,
+     "debut": 192.7,
+     "fin": 194.6,
+     "texte": "dans quelque chose que tu dois faire"
+    },
+    {
+     "bloc": 5,
+     "debut": 195.4,
+     "fin": 196.8,
+     "texte": "ou dans un événement qui s'en vient."
+    },
+    {
+     "bloc": 5,
+     "debut": 198.6,
+     "fin": 199.8,
+     "texte": "Quand tu t'en rends compte,"
+    },
+    {
+     "bloc": 5,
+     "debut": 200.4,
+     "fin": 203.8,
+     "texte": "prends simplement un instant pour reconnaître cette pensée."
+    },
+    {
+     "bloc": 5,
+     "debut": 205.9,
+     "fin": 207.4,
+     "texte": "Tu peux la laisser en suspens,"
+    },
+    {
+     "bloc": 5,
+     "debut": 208.2,
+     "fin": 209.6,
+     "texte": "même si elle n'est pas terminée."
     },
     {
      "bloc": 6,
-     "debut": 140.5,
-     "fin": 143.2,
-     "texte": "Un seul repère pour guider ton exécution."
+     "debut": 238.9,
+     "fin": 241.7,
+     "texte": "Puis retrouve la sensation que tu avais choisie."
     },
     {
      "bloc": 6,
-     "debut": 144.4,
-     "fin": 146.7,
-     "texte": "Quelque chose sur lequel tu peux agir."
+     "debut": 245.8,
+     "fin": 248.4,
+     "texte": "Prends le temps de retrouver ce contact."
     },
     {
      "bloc": 6,
-     "debut": 147.9,
-     "fin": 149.7,
-     "texte": "Ça peut être de commencer progressivement,"
+     "debut": 248.7,
+     "fin": 250.2,
+     "texte": "Il peut être très discret."
     },
     {
      "bloc": 6,
-     "debut": 150.6,
-     "fin": 152.2,
-     "texte": "de bouger avec maîtrise"
+     "debut": 251.5,
+     "fin": 252.6,
+     "texte": "La chaleur de tes mains,"
     },
     {
      "bloc": 6,
-     "debut": 152.9,
-     "fin": 154.3,
-     "texte": "ou de gérer ton effort."
+     "debut": 253.3,
+     "fin": 254.5,
+     "texte": "une légère pression"
+    },
+    {
+     "bloc": 6,
+     "debut": 255.4,
+     "fin": 257.2,
+     "texte": "ou le mouvement de ta respiration."
     },
     {
      "bloc": 7,
-     "debut": 163.0,
-     "fin": 165.6,
-     "texte": "Ramène ton attention à ce qui t'entoure."
+     "debut": 288.6,
+     "fin": 291.1,
+     "texte": "Reste avec ce qui est accessible pour toi."
     },
     {
      "bloc": 7,
-     "debut": 168.8,
-     "fin": 171.0,
-     "texte": "Garde ton intention en tête."
+     "debut": 295.7,
+     "fin": 299.3,
+     "texte": "Si ça t'aide, tu peux mettre un mot sur ce qui vient de passer."
     },
     {
      "bloc": 7,
-     "debut": 172.1,
-     "fin": 175.0,
-     "texte": "Tu peux maintenant commencer ton échauffement."
+     "debut": 300.4,
+     "fin": 301.4,
+     "texte": "Un souvenir,"
+    },
+    {
+     "bloc": 7,
+     "debut": 302.2,
+     "fin": 303.2,
+     "texte": "une anticipation,"
+    },
+    {
+     "bloc": 7,
+     "debut": 304.0,
+     "fin": 305.1,
+     "texte": "une chose à faire"
+    },
+    {
+     "bloc": 7,
+     "debut": 306.1,
+     "fin": 307.9,
+     "texte": "ou simplement une pensée."
+    },
+    {
+     "bloc": 8,
+     "debut": 341.9,
+     "fin": 343.8,
+     "texte": "Ce mot n'a pas besoin d'être précis."
+    },
+    {
+     "bloc": 8,
+     "debut": 344.2,
+     "fin": 346.7,
+     "texte": "Il sert seulement à reconnaître ce qui est là,"
+    },
+    {
+     "bloc": 8,
+     "debut": 347.3,
+     "fin": 348.8,
+     "texte": "sans entrer dans les détails."
+    },
+    {
+     "bloc": 8,
+     "debut": 350.2,
+     "fin": 351.9,
+     "texte": "Et si tu préfères ne rien nommer,"
+    },
+    {
+     "bloc": 8,
+     "debut": 352.4,
+     "fin": 353.5,
+     "texte": "c'est très bien aussi."
+    },
+    {
+     "bloc": 8,
+     "debut": 356.3,
+     "fin": 358.9,
+     "texte": "Retrouve doucement ton point de contact."
+    },
+    {
+     "bloc": 8,
+     "debut": 360.3,
+     "fin": 364.0,
+     "texte": "Je te laisse un moment pour expérimenter cette façon de faire,"
+    },
+    {
+     "bloc": 8,
+     "debut": 364.8,
+     "fin": 365.6,
+     "texte": "à ton rythme."
+    },
+    {
+     "bloc": 9,
+     "debut": 404.6,
+     "fin": 407.2,
+     "texte": "Peut-être qu'une pensée revient régulièrement,"
+    },
+    {
+     "bloc": 9,
+     "debut": 408.0,
+     "fin": 409.7,
+     "texte": "quelque chose d'important pour toi"
+    },
+    {
+     "bloc": 9,
+     "debut": 410.5,
+     "fin": 412.9,
+     "texte": "ou une situation qui reste sans réponse."
+    },
+    {
+     "bloc": 9,
+     "debut": 414.4,
+     "fin": 416.4,
+     "texte": "Tu peux reconnaître sa présence"
+    },
+    {
+     "bloc": 9,
+     "debut": 416.5,
+     "fin": 418.8,
+     "texte": "sans poursuivre la réflexion pour l'instant."
+    },
+    {
+     "bloc": 10,
+     "debut": 457.3,
+     "fin": 459.1,
+     "texte": "Même si cette pensée est encore là,"
+    },
+    {
+     "bloc": 10,
+     "debut": 460.0,
+     "fin": 462.2,
+     "texte": "tu peux sentir le contact de tes mains"
+    },
+    {
+     "bloc": 10,
+     "debut": 462.9,
+     "fin": 464.7,
+     "texte": "ou le mouvement de ta respiration."
+    },
+    {
+     "bloc": 10,
+     "debut": 466.0,
+     "fin": 468.4,
+     "texte": "Les deux peuvent être présents en même temps."
+    },
+    {
+     "bloc": 10,
+     "debut": 471.6,
+     "fin": 473.7,
+     "texte": "Si une autre pensée se présente,"
+    },
+    {
+     "bloc": 10,
+     "debut": 474.1,
+     "fin": 476.2,
+     "texte": "laisse-toi le temps de la remarquer."
+    },
+    {
+     "bloc": 10,
+     "debut": 477.5,
+     "fin": 480.2,
+     "texte": "Tu peux ensuite retrouver ton point de contact"
+    },
+    {
+     "bloc": 10,
+     "debut": 480.8,
+     "fin": 483.3,
+     "texte": "sans attendre que cette pensée disparaisse."
+    },
+    {
+     "bloc": 11,
+     "debut": 524.9,
+     "fin": 527.3,
+     "texte": "Il arrive aussi qu'on passe un long moment à réfléchir"
+    },
+    {
+     "bloc": 11,
+     "debut": 527.3,
+     "fin": 530.1,
+     "texte": "avant de s'en apercevoir."
+    },
+    {
+     "bloc": 11,
+     "debut": 531.6,
+     "fin": 532.8,
+     "texte": "Si ça vient de t'arriver,"
+    },
+    {
+     "bloc": 11,
+     "debut": 532.9,
+     "fin": 535.3,
+     "texte": "reprends simplement à partir d'ici."
+    },
+    {
+     "bloc": 11,
+     "debut": 536.8,
+     "fin": 539.5,
+     "texte": "Retrouve une sensation familière."
+    },
+    {
+     "bloc": 11,
+     "debut": 540.7,
+     "fin": 542.3,
+     "texte": "Prends le temps de la sentir."
+    },
+    {
+     "bloc": 12,
+     "debut": 585.9,
+     "fin": 587.2,
+     "texte": "Continue tranquillement."
+    },
+    {
+     "bloc": 12,
+     "debut": 587.8,
+     "fin": 590.8,
+     "texte": "Lorsqu'une pensée se présente, tu peux la reconnaître,"
+    },
+    {
+     "bloc": 12,
+     "debut": 591.5,
+     "fin": 593.6,
+     "texte": "puis revenir à ton point de contact."
+    },
+    {
+     "bloc": 12,
+     "debut": 595.3,
+     "fin": 598.6,
+     "texte": "Et lorsqu'il n'y a rien de particulier qui attire ton attention,"
+    },
+    {
+     "bloc": 12,
+     "debut": 599.6,
+     "fin": 601.8,
+     "texte": "reste simplement avec ce que tu sens."
+    },
+    {
+     "bloc": 13,
+     "debut": 649.4,
+     "fin": 653.3,
+     "texte": "Peut-être que certaines pensées sont plus présentes que d'autres aujourd'hui."
+    },
+    {
+     "bloc": 13,
+     "debut": 654.6,
+     "fin": 656.5,
+     "texte": "Tu peux continuer la pratique de la même manière,"
+    },
+    {
+     "bloc": 13,
+     "debut": 656.5,
+     "fin": 660.6,
+     "texte": "sans avoir à décider lesquelles sont importantes."
+    },
+    {
+     "bloc": 13,
+     "debut": 663.6,
+     "fin": 665.4,
+     "texte": "Retrouve ton point de contact"
+    },
+    {
+     "bloc": 13,
+     "debut": 665.5,
+     "fin": 668.0,
+     "texte": "et reste un moment avec cette sensation."
+    },
+    {
+     "bloc": 14,
+     "debut": 717.3,
+     "fin": 721.4,
+     "texte": "Pour les prochains instants, je vais te laisser pratiquer un peu plus librement."
+    },
+    {
+     "bloc": 14,
+     "debut": 722.7,
+     "fin": 724.2,
+     "texte": "Tu connais maintenant le mouvement."
+    },
+    {
+     "bloc": 14,
+     "debut": 724.9,
+     "fin": 726.8,
+     "texte": "Remarquer ce qui se présente,"
+    },
+    {
+     "bloc": 14,
+     "debut": 727.6,
+     "fin": 730.8,
+     "texte": "puis retrouver ton point de contact quand tu le souhaites."
+    },
+    {
+     "bloc": 14,
+     "debut": 732.7,
+     "fin": 734.9,
+     "texte": "Si ton esprit t'a emmené ailleurs,"
+    },
+    {
+     "bloc": 14,
+     "debut": 734.9,
+     "fin": 737.7,
+     "texte": "tu peux revenir doucement à ce que tu sens."
+    },
+    {
+     "bloc": 14,
+     "debut": 739.2,
+     "fin": 740.5,
+     "texte": "Je te laisse encore un peu de temps."
+    },
+    {
+     "bloc": 15,
+     "debut": 792.8,
+     "fin": 795.6,
+     "texte": "On arrive doucement à la fin de cette pratique."
+    },
+    {
+     "bloc": 15,
+     "debut": 796.9,
+     "fin": 799.9,
+     "texte": "Commence à sentir l'ensemble de ton corps,"
+    },
+    {
+     "bloc": 15,
+     "debut": 801.3,
+     "fin": 802.5,
+     "texte": "le poids de tes jambes,"
+    },
+    {
+     "bloc": 15,
+     "debut": 803.5,
+     "fin": 805.0,
+     "texte": "la position de tes mains,"
+    },
+    {
+     "bloc": 15,
+     "debut": 805.5,
+     "fin": 806.6,
+     "texte": "ce qui te soutient."
+    },
+    {
+     "bloc": 15,
+     "debut": 809.4,
+     "fin": 811.6,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 16,
+     "debut": 862.5,
+     "fin": 865.2,
+     "texte": "Tu peux bouger légèrement les doigts, les pieds"
+    },
+    {
+     "bloc": 16,
+     "debut": 866.2,
+     "fin": 869.2,
+     "texte": "et laisser tes yeux s'ouvrir s'ils étaient fermés."
+    },
+    {
+     "bloc": 16,
+     "debut": 871.5,
+     "fin": 874.8,
+     "texte": "Certaines choses sont peut-être encore présentes dans ton esprit."
+    },
+    {
+     "bloc": 16,
+     "debut": 875.9,
+     "fin": 877.7,
+     "texte": "Tu peux reprendre ta journée"
+    },
+    {
+     "bloc": 16,
+     "debut": 877.8,
+     "fin": 880.4,
+     "texte": "sans avoir tout réglé pendant ces quelques minutes."
+    },
+    {
+     "bloc": 16,
+     "debut": 882.1,
+     "fin": 884.6,
+     "texte": "Prends ton temps pour revenir à ce qui t'entoure."
+    }
+   ]
+  },
+  {
+   "id": "tete-15-equilibre",
+   "intention": "tete",
+   "minutes": 15,
+   "niveau": "equilibre",
+   "duree": 900,
+   "voix": "phase",
+   "fichier": "tete-15-equilibre-v1.mp3",
+   "taille": 10800660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.6,
+     "texte": "Prends un moment pour t'installer."
+    },
+    {
+     "bloc": 1,
+     "debut": 8.0,
+     "fin": 10.2,
+     "texte": "Si tu as beaucoup de choses en tête aujourd'hui,"
+    },
+    {
+     "bloc": 1,
+     "debut": 11.2,
+     "fin": 14.3,
+     "texte": "je te propose de remarquer ce qui occupe ton esprit,"
+    },
+    {
+     "bloc": 1,
+     "debut": 15.0,
+     "fin": 17.6,
+     "texte": "sans nécessairement chercher à t'en occuper."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.8,
+     "fin": 24.0,
+     "texte": "Trouve une position confortable."
+    },
+    {
+     "bloc": 2,
+     "debut": 56.9,
+     "fin": 60.5,
+     "texte": "Laisse tes mains se déposer naturellement sur tes cuisses."
+    },
+    {
+     "bloc": 2,
+     "debut": 62.5,
+     "fin": 64.6,
+     "texte": "Tu peux fermer doucement les yeux"
+    },
+    {
+     "bloc": 2,
+     "debut": 65.9,
+     "fin": 68.2,
+     "texte": "ou garder le regard posé devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 73.8,
+     "fin": 76.6,
+     "texte": "Commence par sentir le contact de tes mains,"
+    },
+    {
+     "bloc": 2,
+     "debut": 77.7,
+     "fin": 78.4,
+     "texte": "leur poids,"
+    },
+    {
+     "bloc": 2,
+     "debut": 79.7,
+     "fin": 80.5,
+     "texte": "leur chaleur."
+    },
+    {
+     "bloc": 3,
+     "debut": 119.2,
+     "fin": 125.6,
+     "texte": "Si tu préfères, porte ton attention sur le mouvement naturel de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 131.0,
+     "fin": 135.5,
+     "texte": "Reste quelques instants avec la sensation que tu as choisie."
+    },
+    {
+     "bloc": 4,
+     "debut": 179.1,
+     "fin": 182.2,
+     "texte": "Prends le temps de la sentir telle qu'elle est."
+    },
+    {
+     "bloc": 5,
+     "debut": 189.8,
+     "fin": 192.2,
+     "texte": "Lorsqu'une pensée attire ton attention,"
+    },
+    {
+     "bloc": 5,
+     "debut": 193.7,
+     "fin": 196.6,
+     "texte": "prends simplement un instant pour la reconnaître."
+    },
+    {
+     "bloc": 6,
+     "debut": 245.1,
+     "fin": 246.8,
+     "texte": "Tu peux la laisser en suspens,"
+    },
+    {
+     "bloc": 6,
+     "debut": 247.5,
+     "fin": 249.0,
+     "texte": "même si elle n'est pas terminée."
+    },
+    {
+     "bloc": 6,
+     "debut": 251.0,
+     "fin": 253.2,
+     "texte": "Puis retrouve ton point de contact."
+    },
+    {
+     "bloc": 7,
+     "debut": 259.6,
+     "fin": 260.4,
+     "texte": "Si ça t'aide,"
+    },
+    {
+     "bloc": 7,
+     "debut": 261.4,
+     "fin": 264.1,
+     "texte": "tu peux mettre un mot sur ce qui vient de passer."
+    },
+    {
+     "bloc": 7,
+     "debut": 265.6,
+     "fin": 266.6,
+     "texte": "Un souvenir,"
+    },
+    {
+     "bloc": 7,
+     "debut": 267.7,
+     "fin": 268.7,
+     "texte": "une anticipation"
+    },
+    {
+     "bloc": 7,
+     "debut": 270.0,
+     "fin": 271.7,
+     "texte": "ou simplement une pensée."
+    },
+    {
+     "bloc": 8,
+     "debut": 325.3,
+     "fin": 327.3,
+     "texte": "Et si tu préfères ne rien nommer,"
+    },
+    {
+     "bloc": 8,
+     "debut": 328.2,
+     "fin": 329.2,
+     "texte": "c'est très bien aussi."
+    },
+    {
+     "bloc": 8,
+     "debut": 330.5,
+     "fin": 333.6,
+     "texte": "Je te laisse pratiquer un moment à ton rythme."
+    },
+    {
+     "bloc": 9,
+     "debut": 397.1,
+     "fin": 399.8,
+     "texte": "Peut-être qu'une pensée revient régulièrement."
+    },
+    {
+     "bloc": 9,
+     "debut": 401.5,
+     "fin": 402.8,
+     "texte": "Même si elle est encore là,"
+    },
+    {
+     "bloc": 9,
+     "debut": 404.0,
+     "fin": 406.1,
+     "texte": "tu peux sentir le contact de tes mains"
+    },
+    {
+     "bloc": 9,
+     "debut": 407.6,
+     "fin": 409.6,
+     "texte": "ou le mouvement de ta respiration."
+    },
+    {
+     "bloc": 9,
+     "debut": 411.1,
+     "fin": 414.0,
+     "texte": "Les deux peuvent être présents en même temps."
+    },
+    {
+     "bloc": 10,
+     "debut": 481.0,
+     "fin": 483.8,
+     "texte": "Si tu viens de passer un moment à réfléchir,"
+    },
+    {
+     "bloc": 10,
+     "debut": 485.0,
+     "fin": 487.5,
+     "texte": "reprends simplement à partir d'ici."
+    },
+    {
+     "bloc": 10,
+     "debut": 489.1,
+     "fin": 491.6,
+     "texte": "Retrouve une sensation familière."
+    },
+    {
+     "bloc": 10,
+     "debut": 493.1,
+     "fin": 495.1,
+     "texte": "Prends le temps de la sentir."
+    },
+    {
+     "bloc": 11,
+     "debut": 568.0,
+     "fin": 569.4,
+     "texte": "Continue tranquillement."
+    },
+    {
+     "bloc": 11,
+     "debut": 571.0,
+     "fin": 573.8,
+     "texte": "Tu peux reconnaître les pensées qui se présentent,"
+    },
+    {
+     "bloc": 11,
+     "debut": 575.2,
+     "fin": 577.6,
+     "texte": "puis retrouver ton point de contact."
+    },
+    {
+     "bloc": 11,
+     "debut": 582.4,
+     "fin": 585.5,
+     "texte": "Je te laisse maintenant pratiquer un peu plus librement."
+    },
+    {
+     "bloc": 11,
+     "debut": 587.0,
+     "fin": 589.1,
+     "texte": "Remarquer ce qui se présente,"
+    },
+    {
+     "bloc": 11,
+     "debut": 590.1,
+     "fin": 593.7,
+     "texte": "puis retrouver ton point de contact quand tu le souhaites."
+    },
+    {
+     "bloc": 12,
+     "debut": 672.2,
+     "fin": 674.5,
+     "texte": "Si ton esprit t'a emmené ailleurs,"
+    },
+    {
+     "bloc": 12,
+     "debut": 675.6,
+     "fin": 677.9,
+     "texte": "retrouve doucement ce que tu sens."
+    },
+    {
+     "bloc": 13,
+     "debut": 761.8,
+     "fin": 764.9,
+     "texte": "On arrive doucement à la fin de cette pratique."
+    },
+    {
+     "bloc": 13,
+     "debut": 766.7,
+     "fin": 771.3,
+     "texte": "Commence à sentir l'ensemble de ton corps et ce qui te soutient."
+    },
+    {
+     "bloc": 13,
+     "debut": 773.3,
+     "fin": 775.5,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 14,
+     "debut": 863.2,
+     "fin": 865.2,
+     "texte": "Tu peux bouger légèrement les doigts,"
+    },
+    {
+     "bloc": 14,
+     "debut": 866.5,
+     "fin": 867.1,
+     "texte": "les pieds"
+    },
+    {
+     "bloc": 14,
+     "debut": 868.6,
+     "fin": 871.5,
+     "texte": "et laisser tes yeux s'ouvrir s'ils étaient fermés."
+    },
+    {
+     "bloc": 14,
+     "debut": 873.7,
+     "fin": 879.0,
+     "texte": "Tu peux reprendre ta journée sans avoir tout réglé pendant ces quelques minutes."
+    },
+    {
+     "bloc": 14,
+     "debut": 880.7,
+     "fin": 883.4,
+     "texte": "Prends ton temps pour revenir à ce qui t'entoure."
+    }
+   ]
+  },
+  {
+   "id": "tete-15-leger",
+   "intention": "tete",
+   "minutes": 15,
+   "niveau": "leger",
+   "duree": 900,
+   "voix": "phase",
+   "fichier": "tete-15-leger-v1.mp3",
+   "taille": 10800660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 7.6,
+     "texte": "Prends un moment pour t'installer."
+    },
+    {
+     "bloc": 1,
+     "debut": 8.4,
+     "fin": 12.7,
+     "texte": "Pendant ces quelques minutes, tu peux remarquer ce qui occupe ton esprit,"
+    },
+    {
+     "bloc": 1,
+     "debut": 13.5,
+     "fin": 16.4,
+     "texte": "sans nécessairement chercher à t'en occuper."
+    },
+    {
+     "bloc": 2,
+     "debut": 92.5,
+     "fin": 96.0,
+     "texte": "Laisse tes mains se déposer naturellement sur tes cuisses."
+    },
+    {
+     "bloc": 2,
+     "debut": 97.5,
+     "fin": 98.7,
+     "texte": "Tu peux fermer les yeux"
+    },
+    {
+     "bloc": 2,
+     "debut": 99.7,
+     "fin": 101.9,
+     "texte": "ou garder le regard posé devant toi."
+    },
+    {
+     "bloc": 3,
+     "debut": 200.4,
+     "fin": 202.0,
+     "texte": "Sens le contact de tes mains"
+    },
+    {
+     "bloc": 3,
+     "debut": 203.1,
+     "fin": 205.8,
+     "texte": "ou le mouvement naturel de ta respiration."
+    },
+    {
+     "bloc": 3,
+     "debut": 207.0,
+     "fin": 209.6,
+     "texte": "Prends le temps de retrouver cette sensation."
+    },
+    {
+     "bloc": 4,
+     "debut": 331.3,
+     "fin": 333.2,
+     "texte": "Lorsqu'une pensée se présente,"
+    },
+    {
+     "bloc": 4,
+     "debut": 334.1,
+     "fin": 335.5,
+     "texte": "reconnais-la simplement."
+    },
+    {
+     "bloc": 4,
+     "debut": 336.8,
+     "fin": 339.0,
+     "texte": "Si ça t'aide, tu peux la nommer,"
+    },
+    {
+     "bloc": 4,
+     "debut": 340.7,
+     "fin": 343.5,
+     "texte": "puis retrouve ton point de contact."
+    },
+    {
+     "bloc": 5,
+     "debut": 487.7,
+     "fin": 489.4,
+     "texte": "Même si une pensée est encore là,"
+    },
+    {
+     "bloc": 5,
+     "debut": 490.0,
+     "fin": 492.3,
+     "texte": "tu peux revenir à ce que tu sens."
+    },
+    {
+     "bloc": 5,
+     "debut": 496.2,
+     "fin": 498.1,
+     "texte": "Si ton esprit t'a emmené ailleurs,"
+    },
+    {
+     "bloc": 5,
+     "debut": 498.6,
+     "fin": 501.6,
+     "texte": "retrouve doucement ton point de contact."
+    },
+    {
+     "bloc": 6,
+     "debut": 668.0,
+     "fin": 669.3,
+     "texte": "Continue à ton rythme."
+    },
+    {
+     "bloc": 6,
+     "debut": 669.8,
+     "fin": 671.6,
+     "texte": "Je te laisse pratiquer librement."
+    },
+    {
+     "bloc": 7,
+     "debut": 861.3,
+     "fin": 864.4,
+     "texte": "On arrive doucement à la fin de cette pratique."
+    },
+    {
+     "bloc": 7,
+     "debut": 865.7,
+     "fin": 868.0,
+     "texte": "Retrouve les sensations de ton corps,"
+    },
+    {
+     "bloc": 7,
+     "debut": 869.1,
+     "fin": 870.9,
+     "texte": "puis les sons autour de toi."
+    },
+    {
+     "bloc": 7,
+     "debut": 874.0,
+     "fin": 875.7,
+     "texte": "Tu peux bouger doucement"
+    },
+    {
+     "bloc": 7,
+     "debut": 876.1,
+     "fin": 878.8,
+     "texte": "et laisser tes yeux s'ouvrir s'ils étaient fermés."
+    },
+    {
+     "bloc": 7,
+     "debut": 881.0,
+     "fin": 884.0,
+     "texte": "Prends ton temps pour revenir à ce qui t'entoure."
     }
    ]
   },
@@ -3122,9 +5438,9 @@
    "niveau": "soutenu",
    "duree": 900,
    "voix": "phase",
-   "fichier": "dormir-15-soutenu-v1.mp3",
+   "fichier": "dormir-15-soutenu-v2.mp3",
    "taille": 10800639,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -3622,9 +5938,9 @@
    "niveau": "equilibre",
    "duree": 900,
    "voix": "phase",
-   "fichier": "dormir-15-equilibre-v1.mp3",
+   "fichier": "dormir-15-equilibre-v2.mp3",
    "taille": 10800639,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -3912,9 +6228,9 @@
    "niveau": "leger",
    "duree": 900,
    "voix": "phase",
-   "fichier": "dormir-15-leger-v1.mp3",
+   "fichier": "dormir-15-leger-v2.mp3",
    "taille": 10800639,
-   "versionFichier": "v1",
+   "versionFichier": "v2",
    "respiration": "libre",
    "phrases": [
     {
@@ -4101,6 +6417,1152 @@
      "bloc": 9,
      "debut": 768.2,
      "fin": 770.9,
+     "texte": "Tu peux simplement rester comme tu es."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-soutenu",
+   "intention": "dormir",
+   "minutes": 20,
+   "niveau": "soutenu",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-soutenu-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 9.2,
+     "texte": "Prends le temps de t'installer comme tu aimes le faire pour dormir."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.9,
+     "fin": 13.1,
+     "texte": "Tu peux fermer les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 16.2,
+     "fin": 18.9,
+     "texte": "On va parcourir ton corps tranquillement,"
+    },
+    {
+     "bloc": 1,
+     "debut": 19.8,
+     "fin": 22.6,
+     "texte": "des pieds jusqu'au visage."
+    },
+    {
+     "bloc": 1,
+     "debut": 24.3,
+     "fin": 27.4,
+     "texte": "On va prendre un peu de temps avec chaque région,"
+    },
+    {
+     "bloc": 1,
+     "debut": 28.3,
+     "fin": 32.2,
+     "texte": "sans chercher à obtenir une sensation particulière."
+    },
+    {
+     "bloc": 1,
+     "debut": 33.8,
+     "fin": 37.7,
+     "texte": "Si tu perds le fil ou que tu t'endors en cours de route,"
+    },
+    {
+     "bloc": 1,
+     "debut": 38.1,
+     "fin": 39.4,
+     "texte": "c'est bien correct."
+    },
+    {
+     "bloc": 1,
+     "debut": 40.2,
+     "fin": 42.8,
+     "texte": "Tu n'as pas besoin de suivre toutes mes paroles."
+    },
+    {
+     "bloc": 2,
+     "debut": 77.0,
+     "fin": 78.0,
+     "texte": "Pour commencer,"
+    },
+    {
+     "bloc": 2,
+     "debut": 79.1,
+     "fin": 82.0,
+     "texte": "laisse ton attention se poser sur tes pieds."
+    },
+    {
+     "bloc": 2,
+     "debut": 83.1,
+     "fin": 87.0,
+     "texte": "Remarque ce que tu peux sentir autour de tes orteils."
+    },
+    {
+     "bloc": 2,
+     "debut": 88.8,
+     "fin": 90.5,
+     "texte": "Le contact du tissu,"
+    },
+    {
+     "bloc": 2,
+     "debut": 91.7,
+     "fin": 93.2,
+     "texte": "l'air sur ta peau"
+    },
+    {
+     "bloc": 2,
+     "debut": 94.6,
+     "fin": 97.5,
+     "texte": "ou simplement la présence de tes pieds."
+    },
+    {
+     "bloc": 2,
+     "debut": 101.0,
+     "fin": 104.8,
+     "texte": "Si certaines sensations sont difficiles à percevoir,"
+    },
+    {
+     "bloc": 2,
+     "debut": 105.7,
+     "fin": 107.4,
+     "texte": "tu peux laisser ça comme c'est."
+    },
+    {
+     "bloc": 3,
+     "debut": 143.4,
+     "fin": 143.8,
+     "texte": "Puis,"
+    },
+    {
+     "bloc": 3,
+     "debut": 144.6,
+     "fin": 149.4,
+     "texte": "remarque la plante de tes pieds et le contour de tes talons."
+    },
+    {
+     "bloc": 3,
+     "debut": 151.2,
+     "fin": 154.9,
+     "texte": "Il se peut qu'un pied repose différemment de l'autre."
+    },
+    {
+     "bloc": 3,
+     "debut": 158.0,
+     "fin": 162.4,
+     "texte": "Prends un peu de temps pour percevoir tes deux pieds dans leur ensemble,"
+    },
+    {
+     "bloc": 3,
+     "debut": 163.3,
+     "fin": 164.9,
+     "texte": "sans avoir à les bouger."
+    },
+    {
+     "bloc": 4,
+     "debut": 207.5,
+     "fin": 210.3,
+     "texte": "Remonte doucement vers tes chevilles,"
+    },
+    {
+     "bloc": 4,
+     "debut": 210.9,
+     "fin": 212.0,
+     "texte": "puis tes mollets."
+    },
+    {
+     "bloc": 4,
+     "debut": 214.2,
+     "fin": 218.2,
+     "texte": "Peut-être que la couverture touche une partie de tes jambes."
+    },
+    {
+     "bloc": 4,
+     "debut": 220.1,
+     "fin": 224.1,
+     "texte": "Peut-être que tu remarques le poids d'un mollet contre le matelas."
+    },
+    {
+     "bloc": 4,
+     "debut": 228.6,
+     "fin": 232.2,
+     "texte": "Laisse ton attention rester un moment avec ce que tu sens,"
+    },
+    {
+     "bloc": 4,
+     "debut": 233.3,
+     "fin": 235.0,
+     "texte": "même si c'est très discret."
+    },
+    {
+     "bloc": 5,
+     "debut": 281.0,
+     "fin": 283.8,
+     "texte": "Puis les genoux et les cuisses."
+    },
+    {
+     "bloc": 5,
+     "debut": 285.3,
+     "fin": 286.7,
+     "texte": "L'avant des jambes,"
+    },
+    {
+     "bloc": 5,
+     "debut": 287.8,
+     "fin": 288.9,
+     "texte": "l'arrière,"
+    },
+    {
+     "bloc": 5,
+     "debut": 289.8,
+     "fin": 290.6,
+     "texte": "les côtés."
+    },
+    {
+     "bloc": 5,
+     "debut": 294.5,
+     "fin": 297.7,
+     "texte": "Remarque les endroits où tes jambes prennent appui"
+    },
+    {
+     "bloc": 5,
+     "debut": 298.7,
+     "fin": 300.5,
+     "texte": "ou la sensation de leur poids."
+    },
+    {
+     "bloc": 5,
+     "debut": 302.4,
+     "fin": 306.6,
+     "texte": "Tu n'as pas besoin de distinguer chaque partie à la perfection."
+    },
+    {
+     "bloc": 6,
+     "debut": 354.1,
+     "fin": 359.4,
+     "texte": "Laisse maintenant ton attention rejoindre ton bassin et tes hanches."
+    },
+    {
+     "bloc": 6,
+     "debut": 361.3,
+     "fin": 365.8,
+     "texte": "Remarque comment ton corps repose sur le matelas à cet endroit."
+    },
+    {
+     "bloc": 6,
+     "debut": 368.8,
+     "fin": 372.1,
+     "texte": "Quelle que soit la position dans laquelle tu te trouves,"
+    },
+    {
+     "bloc": 6,
+     "debut": 373.1,
+     "fin": 376.8,
+     "texte": "tu peux simplement percevoir les contacts présents,"
+    },
+    {
+     "bloc": 6,
+     "debut": 378.0,
+     "fin": 379.8,
+     "texte": "sans essayer de les modifier."
+    },
+    {
+     "bloc": 7,
+     "debut": 427.3,
+     "fin": 429.0,
+     "texte": "Puis le ventre."
+    },
+    {
+     "bloc": 7,
+     "debut": 430.6,
+     "fin": 434.1,
+     "texte": "Peut-être que tu sens le tissu qui repose sur ta peau"
+    },
+    {
+     "bloc": 7,
+     "debut": 435.3,
+     "fin": 438.2,
+     "texte": "ou un léger mouvement lié à ta respiration."
+    },
+    {
+     "bloc": 7,
+     "debut": 441.8,
+     "fin": 445.8,
+     "texte": "Tu n'as pas à changer sa profondeur ni son rythme."
+    },
+    {
+     "bloc": 7,
+     "debut": 447.2,
+     "fin": 450.5,
+     "texte": "Laisse ta respiration continuer d'elle-même."
+    },
+    {
+     "bloc": 8,
+     "debut": 503.8,
+     "fin": 506.3,
+     "texte": "Porte ton attention vers le bas du dos."
+    },
+    {
+     "bloc": 8,
+     "debut": 508.1,
+     "fin": 512.2,
+     "texte": "Tu peux remarquer les points de contact avec ce qui te soutient."
+    },
+    {
+     "bloc": 8,
+     "debut": 513.9,
+     "fin": 518.0,
+     "texte": "Certaines parties sont peut-être plus perceptibles que d'autres."
+    },
+    {
+     "bloc": 8,
+     "debut": 522.7,
+     "fin": 524.9,
+     "texte": "S'il y a de la tension à cet endroit,"
+    },
+    {
+     "bloc": 8,
+     "debut": 525.9,
+     "fin": 528.4,
+     "texte": "tu n'as pas besoin de la faire disparaître."
+    },
+    {
+     "bloc": 9,
+     "debut": 583.4,
+     "fin": 586.5,
+     "texte": "Remonte tranquillement vers le milieu du dos,"
+    },
+    {
+     "bloc": 9,
+     "debut": 587.4,
+     "fin": 589.4,
+     "texte": "puis entre tes omoplates."
+    },
+    {
+     "bloc": 9,
+     "debut": 591.3,
+     "fin": 595.0,
+     "texte": "Peut-être que tu perçois cette région dans son ensemble,"
+    },
+    {
+     "bloc": 9,
+     "debut": 595.8,
+     "fin": 598.9,
+     "texte": "plutôt que des sensations bien précises."
+    },
+    {
+     "bloc": 9,
+     "debut": 602.2,
+     "fin": 603.2,
+     "texte": "C'est suffisant."
+    },
+    {
+     "bloc": 9,
+     "debut": 604.8,
+     "fin": 609.6,
+     "texte": "Prends quelques instants avec les sensations que tu remarques naturellement."
+    },
+    {
+     "bloc": 10,
+     "debut": 666.5,
+     "fin": 668.3,
+     "texte": "Puis ta poitrine."
+    },
+    {
+     "bloc": 10,
+     "debut": 669.6,
+     "fin": 672.1,
+     "texte": "Remarque ce qui est présent à cet endroit,"
+    },
+    {
+     "bloc": 10,
+     "debut": 673.0,
+     "fin": 675.5,
+     "texte": "sans chercher à suivre chaque mouvement."
+    },
+    {
+     "bloc": 10,
+     "debut": 677.6,
+     "fin": 679.8,
+     "texte": "Si une pensée t'a emmené ailleurs,"
+    },
+    {
+     "bloc": 10,
+     "debut": 680.4,
+     "fin": 681.9,
+     "texte": "tu peux reprendre ici,"
+    },
+    {
+     "bloc": 10,
+     "debut": 682.8,
+     "fin": 685.6,
+     "texte": "sans avoir à recommencer le parcours."
+    },
+    {
+     "bloc": 11,
+     "debut": 748.6,
+     "fin": 751.3,
+     "texte": "Laisse ton attention rejoindre tes mains."
+    },
+    {
+     "bloc": 11,
+     "debut": 752.6,
+     "fin": 753.6,
+     "texte": "Le bout des doigts,"
+    },
+    {
+     "bloc": 11,
+     "debut": 755.0,
+     "fin": 756.0,
+     "texte": "la paume,"
+    },
+    {
+     "bloc": 11,
+     "debut": 757.1,
+     "fin": 758.4,
+     "texte": "le dos des mains."
+    },
+    {
+     "bloc": 11,
+     "debut": 763.3,
+     "fin": 765.4,
+     "texte": "Peut-être qu'elles reposent sur le lit,"
+    },
+    {
+     "bloc": 11,
+     "debut": 766.5,
+     "fin": 767.8,
+     "texte": "sur ton corps"
+    },
+    {
+     "bloc": 11,
+     "debut": 768.8,
+     "fin": 770.7,
+     "texte": "ou l'une contre l'autre."
+    },
+    {
+     "bloc": 11,
+     "debut": 772.4,
+     "fin": 776.6,
+     "texte": "Tu peux simplement remarquer ces contacts, tels qu'ils sont."
+    },
+    {
+     "bloc": 12,
+     "debut": 831.7,
+     "fin": 833.4,
+     "texte": "Remonte vers tes poignets,"
+    },
+    {
+     "bloc": 12,
+     "debut": 834.6,
+     "fin": 835.7,
+     "texte": "tes avant-bras,"
+    },
+    {
+     "bloc": 12,
+     "debut": 837.2,
+     "fin": 838.1,
+     "texte": "tes coudes,"
+    },
+    {
+     "bloc": 12,
+     "debut": 839.2,
+     "fin": 840.6,
+     "texte": "puis le haut des bras."
+    },
+    {
+     "bloc": 12,
+     "debut": 842.5,
+     "fin": 847.7,
+     "texte": "Il y a peut-être une sensation de poids ou de contact à certains endroits."
+    },
+    {
+     "bloc": 12,
+     "debut": 849.4,
+     "fin": 852.7,
+     "texte": "Tu peux maintenant percevoir tes bras ensemble,"
+    },
+    {
+     "bloc": 12,
+     "debut": 853.3,
+     "fin": 855.0,
+     "texte": "là où ils reposent."
+    },
+    {
+     "bloc": 13,
+     "debut": 903.9,
+     "fin": 906.3,
+     "texte": "Puis les épaules et la nuque."
+    },
+    {
+     "bloc": 13,
+     "debut": 907.8,
+     "fin": 913.0,
+     "texte": "Remarque aussi le contact de ta tête avec l'oreiller, si tu en utilises un."
+    },
+    {
+     "bloc": 13,
+     "debut": 917.2,
+     "fin": 920.0,
+     "texte": "Il n'y a rien à ajuster pour continuer."
+    },
+    {
+     "bloc": 14,
+     "debut": 968.6,
+     "fin": 972.7,
+     "texte": "Laisse doucement ton attention rejoindre ton visage."
+    },
+    {
+     "bloc": 14,
+     "debut": 974.2,
+     "fin": 975.3,
+     "texte": "La mâchoire,"
+    },
+    {
+     "bloc": 14,
+     "debut": 976.6,
+     "fin": 977.6,
+     "texte": "les lèvres,"
+    },
+    {
+     "bloc": 14,
+     "debut": 979.0,
+     "fin": 979.6,
+     "texte": "les joues,"
+    },
+    {
+     "bloc": 14,
+     "debut": 981.7,
+     "fin": 983.8,
+     "texte": "puis les paupières et le front."
+    },
+    {
+     "bloc": 14,
+     "debut": 988.5,
+     "fin": 991.2,
+     "texte": "Tu peux laisser les sensations se mêler,"
+    },
+    {
+     "bloc": 14,
+     "debut": 992.0,
+     "fin": 996.1,
+     "texte": "sans essayer de distinguer chaque partie de ton corps."
+    },
+    {
+     "bloc": 14,
+     "debut": 997.6,
+     "fin": 1001.9,
+     "texte": "Ton attention n'a plus besoin de suivre un chemin précis."
+    },
+    {
+     "bloc": 15,
+     "debut": 1047.2,
+     "fin": 1049.5,
+     "texte": "Tu n'as plus besoin de suivre ma voix"
+    },
+    {
+     "bloc": 15,
+     "debut": 1050.5,
+     "fin": 1054.3,
+     "texte": "ni de garder ton attention quelque part en particulier."
+    },
+    {
+     "bloc": 15,
+     "debut": 1056.0,
+     "fin": 1058.7,
+     "texte": "Tu peux simplement rester comme tu es."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-equilibre",
+   "intention": "dormir",
+   "minutes": 20,
+   "niveau": "equilibre",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-equilibre-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.5,
+     "texte": "Installe-toi dans une position qui te convient pour dormir."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.0,
+     "fin": 12.3,
+     "texte": "Tu peux fermer les yeux si tu en as envie."
+    },
+    {
+     "bloc": 1,
+     "debut": 15.1,
+     "fin": 17.3,
+     "texte": "On va parcourir ton corps,"
+    },
+    {
+     "bloc": 1,
+     "debut": 17.7,
+     "fin": 20.1,
+     "texte": "des pieds jusqu'au visage,"
+    },
+    {
+     "bloc": 1,
+     "debut": 21.5,
+     "fin": 25.5,
+     "texte": "en remarquant simplement les sensations qui sont déjà là."
+    },
+    {
+     "bloc": 1,
+     "debut": 27.2,
+     "fin": 30.5,
+     "texte": "Si tu perds le fil ou que tu t'endors,"
+    },
+    {
+     "bloc": 1,
+     "debut": 31.2,
+     "fin": 32.7,
+     "texte": "tu n'as rien à rattraper."
+    },
+    {
+     "bloc": 2,
+     "debut": 91.2,
+     "fin": 94.4,
+     "texte": "Porte doucement ton attention vers tes pieds,"
+    },
+    {
+     "bloc": 2,
+     "debut": 96.2,
+     "fin": 97.4,
+     "texte": "les orteils,"
+    },
+    {
+     "bloc": 2,
+     "debut": 98.0,
+     "fin": 99.4,
+     "texte": "la plante des pieds,"
+    },
+    {
+     "bloc": 2,
+     "debut": 100.7,
+     "fin": 101.5,
+     "texte": "les talons."
+    },
+    {
+     "bloc": 2,
+     "debut": 104.3,
+     "fin": 107.0,
+     "texte": "Peut-être que tu remarques le contact des draps,"
+    },
+    {
+     "bloc": 2,
+     "debut": 107.8,
+     "fin": 110.6,
+     "texte": "un peu de chaleur ou de fraîcheur."
+    },
+    {
+     "bloc": 2,
+     "debut": 112.5,
+     "fin": 115.3,
+     "texte": "Tu peux rester avec les sensations présentes."
+    },
+    {
+     "bloc": 3,
+     "debut": 196.4,
+     "fin": 199.2,
+     "texte": "Remonte tranquillement vers tes chevilles,"
+    },
+    {
+     "bloc": 3,
+     "debut": 200.2,
+     "fin": 201.0,
+     "texte": "tes mollets,"
+    },
+    {
+     "bloc": 3,
+     "debut": 202.1,
+     "fin": 202.8,
+     "texte": "tes genoux,"
+    },
+    {
+     "bloc": 3,
+     "debut": 204.2,
+     "fin": 205.4,
+     "texte": "puis tes cuisses."
+    },
+    {
+     "bloc": 3,
+     "debut": 208.0,
+     "fin": 210.1,
+     "texte": "Remarque le poids de tes jambes"
+    },
+    {
+     "bloc": 3,
+     "debut": 211.1,
+     "fin": 213.0,
+     "texte": "ou les endroits où elles prennent appui."
+    },
+    {
+     "bloc": 3,
+     "debut": 215.1,
+     "fin": 219.2,
+     "texte": "Il n'est pas nécessaire de sentir chaque partie séparément."
+    },
+    {
+     "bloc": 4,
+     "debut": 307.0,
+     "fin": 309.4,
+     "texte": "Puis les hanches et le bassin."
+    },
+    {
+     "bloc": 4,
+     "debut": 311.0,
+     "fin": 314.4,
+     "texte": "Remarque comment cette région repose sur le matelas."
+    },
+    {
+     "bloc": 4,
+     "debut": 316.2,
+     "fin": 319.7,
+     "texte": "Peut-être que le contact est différent d'un côté à l'autre."
+    },
+    {
+     "bloc": 4,
+     "debut": 321.2,
+     "fin": 322.8,
+     "texte": "Tu n'as rien à changer."
+    },
+    {
+     "bloc": 5,
+     "debut": 411.1,
+     "fin": 414.3,
+     "texte": "Laisse ton attention rejoindre ton ventre."
+    },
+    {
+     "bloc": 5,
+     "debut": 415.9,
+     "fin": 420.4,
+     "texte": "Peut-être que tu perçois un léger mouvement au passage de ta respiration"
+    },
+    {
+     "bloc": 5,
+     "debut": 422.0,
+     "fin": 423.9,
+     "texte": "ou le contact de la couverture."
+    },
+    {
+     "bloc": 5,
+     "debut": 425.8,
+     "fin": 428.9,
+     "texte": "Laisse ta respiration aller à son rythme."
+    },
+    {
+     "bloc": 6,
+     "debut": 515.9,
+     "fin": 516.6,
+     "texte": "Puis le dos,"
+    },
+    {
+     "bloc": 6,
+     "debut": 517.5,
+     "fin": 520.9,
+     "texte": "du bas du dos jusqu'entre les omoplates."
+    },
+    {
+     "bloc": 6,
+     "debut": 523.1,
+     "fin": 526.6,
+     "texte": "Tu peux remarquer les endroits où tu perçois un contact,"
+    },
+    {
+     "bloc": 6,
+     "debut": 527.2,
+     "fin": 532.2,
+     "texte": "sans chercher à faire disparaître une sensation de tension s'il y en a."
+    },
+    {
+     "bloc": 7,
+     "debut": 621.2,
+     "fin": 622.5,
+     "texte": "Puis ta poitrine."
+    },
+    {
+     "bloc": 7,
+     "debut": 623.5,
+     "fin": 625.5,
+     "texte": "Les sensations présentes,"
+    },
+    {
+     "bloc": 7,
+     "debut": 626.1,
+     "fin": 628.8,
+     "texte": "même si elles sont difficiles à distinguer."
+    },
+    {
+     "bloc": 7,
+     "debut": 630.2,
+     "fin": 631.8,
+     "texte": "Si tu as perdu le fil,"
+    },
+    {
+     "bloc": 7,
+     "debut": 632.4,
+     "fin": 635.0,
+     "texte": "tu peux simplement reprendre ici."
+    },
+    {
+     "bloc": 8,
+     "debut": 725.8,
+     "fin": 728.4,
+     "texte": "Laisse ton attention passer par tes mains,"
+    },
+    {
+     "bloc": 8,
+     "debut": 729.4,
+     "fin": 730.1,
+     "texte": "tes doigts,"
+    },
+    {
+     "bloc": 8,
+     "debut": 731.3,
+     "fin": 733.4,
+     "texte": "puis remonter le long de tes bras."
+    },
+    {
+     "bloc": 8,
+     "debut": 735.3,
+     "fin": 740.0,
+     "texte": "Tu peux prendre le temps de remarquer les contacts et le poids de tes bras,"
+    },
+    {
+     "bloc": 8,
+     "debut": 740.7,
+     "fin": 742.6,
+     "texte": "là où ils reposent."
+    },
+    {
+     "bloc": 9,
+     "debut": 826.6,
+     "fin": 831.3,
+     "texte": "Porte doucement ton attention vers tes épaules et ta nuque."
+    },
+    {
+     "bloc": 9,
+     "debut": 833.0,
+     "fin": 837.0,
+     "texte": "Remarque aussi le contact de ta tête avec ce qui la soutient,"
+    },
+    {
+     "bloc": 9,
+     "debut": 838.4,
+     "fin": 841.2,
+     "texte": "sans chercher à changer quoi que ce soit."
+    },
+    {
+     "bloc": 10,
+     "debut": 936.4,
+     "fin": 937.7,
+     "texte": "Puis le visage,"
+    },
+    {
+     "bloc": 10,
+     "debut": 938.3,
+     "fin": 939.5,
+     "texte": "la mâchoire,"
+    },
+    {
+     "bloc": 10,
+     "debut": 940.4,
+     "fin": 941.0,
+     "texte": "les joues,"
+    },
+    {
+     "bloc": 10,
+     "debut": 942.5,
+     "fin": 944.5,
+     "texte": "les yeux et le front."
+    },
+    {
+     "bloc": 10,
+     "debut": 947.0,
+     "fin": 951.3,
+     "texte": "Tu peux laisser ton attention s'élargir à l'ensemble du corps"
+    },
+    {
+     "bloc": 10,
+     "debut": 952.4,
+     "fin": 957.3,
+     "texte": "ou se poser là où elle veut, sans avoir à suivre un ordre."
+    },
+    {
+     "bloc": 11,
+     "debut": 1031.1,
+     "fin": 1033.8,
+     "texte": "Même si ton attention est ailleurs maintenant,"
+    },
+    {
+     "bloc": 11,
+     "debut": 1034.8,
+     "fin": 1036.6,
+     "texte": "tu n'as rien à reprendre."
+    },
+    {
+     "bloc": 11,
+     "debut": 1037.5,
+     "fin": 1039.4,
+     "texte": "Tu peux simplement rester là,"
+    },
+    {
+     "bloc": 11,
+     "debut": 1040.4,
+     "fin": 1041.1,
+     "texte": "tranquillement."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-leger",
+   "intention": "dormir",
+   "minutes": 20,
+   "niveau": "leger",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-leger-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.0,
+     "texte": "Tu peux prendre le temps de t'installer confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 9.7,
+     "fin": 11.5,
+     "texte": "Ferme les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.9,
+     "fin": 19.6,
+     "texte": "On va parcourir ton corps, des pieds jusqu'au visage,"
+    },
+    {
+     "bloc": 1,
+     "debut": 20.4,
+     "fin": 22.5,
+     "texte": "en remarquant ce qui est déjà là."
+    },
+    {
+     "bloc": 1,
+     "debut": 24.2,
+     "fin": 27.1,
+     "texte": "Si tu perds le fil, c'est bien correct."
+    },
+    {
+     "bloc": 1,
+     "debut": 28.1,
+     "fin": 29.6,
+     "texte": "Il n'y a rien à terminer."
+    },
+    {
+     "bloc": 2,
+     "debut": 115.8,
+     "fin": 117.2,
+     "texte": "Commence par tes pieds,"
+    },
+    {
+     "bloc": 2,
+     "debut": 118.4,
+     "fin": 119.6,
+     "texte": "les orteils,"
+    },
+    {
+     "bloc": 2,
+     "debut": 120.6,
+     "fin": 121.9,
+     "texte": "la plante des pieds,"
+    },
+    {
+     "bloc": 2,
+     "debut": 123.4,
+     "fin": 124.1,
+     "texte": "les talons."
+    },
+    {
+     "bloc": 2,
+     "debut": 125.8,
+     "fin": 131.0,
+     "texte": "Tu peux simplement remarquer les contacts ou les sensations présentes."
+    },
+    {
+     "bloc": 3,
+     "debut": 232.8,
+     "fin": 235.4,
+     "texte": "Remonte tranquillement le long de tes jambes,"
+    },
+    {
+     "bloc": 3,
+     "debut": 236.2,
+     "fin": 238.6,
+     "texte": "des chevilles jusqu'aux cuisses."
+    },
+    {
+     "bloc": 3,
+     "debut": 240.2,
+     "fin": 241.6,
+     "texte": "Remarque leur poids,"
+    },
+    {
+     "bloc": 3,
+     "debut": 242.3,
+     "fin": 243.8,
+     "texte": "là où elles reposent."
+    },
+    {
+     "bloc": 4,
+     "debut": 347.8,
+     "fin": 349.9,
+     "texte": "Puis les hanches et le bassin."
+    },
+    {
+     "bloc": 4,
+     "debut": 351.3,
+     "fin": 353.4,
+     "texte": "Les points d'appui avec le matelas,"
+    },
+    {
+     "bloc": 4,
+     "debut": 353.9,
+     "fin": 356.1,
+     "texte": "dans la position où tu te trouves."
+    },
+    {
+     "bloc": 5,
+     "debut": 461.1,
+     "fin": 464.5,
+     "texte": "Laisse ton attention se poser sur ton ventre."
+    },
+    {
+     "bloc": 5,
+     "debut": 466.0,
+     "fin": 468.7,
+     "texte": "Peut-être que tu perçois un léger mouvement,"
+    },
+    {
+     "bloc": 5,
+     "debut": 469.7,
+     "fin": 471.7,
+     "texte": "sans rien avoir à changer."
+    },
+    {
+     "bloc": 6,
+     "debut": 577.3,
+     "fin": 579.7,
+     "texte": "Puis le dos et la poitrine."
+    },
+    {
+     "bloc": 6,
+     "debut": 581.1,
+     "fin": 586.3,
+     "texte": "Tu peux remarquer les contacts ou les autres sensations qui sont présentes,"
+    },
+    {
+     "bloc": 6,
+     "debut": 587.3,
+     "fin": 589.0,
+     "texte": "sans en chercher de nouvelles."
+    },
+    {
+     "bloc": 7,
+     "debut": 691.6,
+     "fin": 693.7,
+     "texte": "Puis tes mains et tes bras."
+    },
+    {
+     "bloc": 7,
+     "debut": 695.3,
+     "fin": 699.9,
+     "texte": "Prends un moment pour remarquer les sensations là où ils reposent."
+    },
+    {
+     "bloc": 8,
+     "debut": 806.6,
+     "fin": 807.6,
+     "texte": "Les épaules,"
+    },
+    {
+     "bloc": 8,
+     "debut": 808.8,
+     "fin": 809.8,
+     "texte": "puis la nuque."
+    },
+    {
+     "bloc": 8,
+     "debut": 811.7,
+     "fin": 815.0,
+     "texte": "Peut-être le contact de ta tête avec l'oreiller."
+    },
+    {
+     "bloc": 9,
+     "debut": 926.2,
+     "fin": 927.4,
+     "texte": "Puis le visage."
+    },
+    {
+     "bloc": 9,
+     "debut": 928.8,
+     "fin": 930.1,
+     "texte": "La mâchoire,"
+    },
+    {
+     "bloc": 9,
+     "debut": 930.9,
+     "fin": 931.6,
+     "texte": "les joues,"
+    },
+    {
+     "bloc": 9,
+     "debut": 932.7,
+     "fin": 933.3,
+     "texte": "les yeux"
+    },
+    {
+     "bloc": 9,
+     "debut": 934.4,
+     "fin": 935.1,
+     "texte": "et le front."
+    },
+    {
+     "bloc": 9,
+     "debut": 938.7,
+     "fin": 943.8,
+     "texte": "Ton attention peut devenir plus libre, sans suivre de chemin précis."
+    },
+    {
+     "bloc": 10,
+     "debut": 1026.8,
+     "fin": 1028.9,
+     "texte": "Tu n'as plus rien à suivre."
+    },
+    {
+     "bloc": 10,
+     "debut": 1029.6,
+     "fin": 1032.6,
      "texte": "Tu peux simplement rester comme tu es."
     }
    ]
