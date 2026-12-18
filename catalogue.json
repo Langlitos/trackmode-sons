@@ -3452,6 +3452,573 @@
    ]
   },
   {
+   "id": "avant-5-soutenu-l2",
+   "intention": "avant",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "soutenu",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-soutenu-l2-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.9,
+     "texte": "Avant de commencer ta séance, prends un instant pour reconnaître l'énergie que tu as en ce moment."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.7,
+     "fin": 14.1,
+     "texte": "Garde les yeux ouverts."
+    },
+    {
+     "bloc": 1,
+     "debut": 15.5,
+     "fin": 19.4,
+     "texte": "Installe-toi dans une position confortable et stable."
+    },
+    {
+     "bloc": 1,
+     "debut": 22.3,
+     "fin": 23.8,
+     "texte": "Observe ton niveau d'énergie,"
+    },
+    {
+     "bloc": 1,
+     "debut": 24.7,
+     "fin": 27.1,
+     "texte": "mais aussi les tensions dans ton corps."
+    },
+    {
+     "bloc": 1,
+     "debut": 28.8,
+     "fin": 35.6,
+     "texte": "Remarque ta posture, ta respiration et ton envie de te mettre en mouvement."
+    },
+    {
+     "bloc": 2,
+     "debut": 44.1,
+     "fin": 48.8,
+     "texte": "Prends le temps de reconnaître ton état, sans chercher à le modifier."
+    },
+    {
+     "bloc": 2,
+     "debut": 51.6,
+     "fin": 53.3,
+     "texte": "As-tu besoin d'un peu plus d'élan,"
+    },
+    {
+     "bloc": 2,
+     "debut": 54.6,
+     "fin": 60.3,
+     "texte": "de canaliser ton énergie ou simplement de conserver ton état actuel ?"
+    },
+    {
+     "bloc": 3,
+     "debut": 68.4,
+     "fin": 72.4,
+     "texte": "Tu n'as pas besoin d'être à ton maximum pour être prêt."
+    },
+    {
+     "bloc": 3,
+     "debut": 73.1,
+     "fin": 76.7,
+     "texte": "Cherche un état qui convient à ta séance d'aujourd'hui."
+    },
+    {
+     "bloc": 3,
+     "debut": 78.0,
+     "fin": 81.3,
+     "texte": "Il existe plusieurs façons d'ajuster ton état."
+    },
+    {
+     "bloc": 3,
+     "debut": 82.5,
+     "fin": 83.6,
+     "texte": "Pour te mobiliser,"
+    },
+    {
+     "bloc": 3,
+     "debut": 83.9,
+     "fin": 86.8,
+     "texte": "tu peux redresser légèrement ta posture,"
+    },
+    {
+     "bloc": 3,
+     "debut": 87.6,
+     "fin": 92.6,
+     "texte": "ouvrir ton regard et bouger doucement tes mains ou tes épaules."
+    },
+    {
+     "bloc": 3,
+     "debut": 94.1,
+     "fin": 99.4,
+     "texte": "Pour canaliser ton énergie, tu peux relâcher ta mâchoire et tes épaules,"
+    },
+    {
+     "bloc": 3,
+     "debut": 99.8,
+     "fin": 104.7,
+     "texte": "puis laisser ton expiration s'allonger légèrement, sans forcer."
+    },
+    {
+     "bloc": 3,
+     "debut": 106.0,
+     "fin": 113.6,
+     "texte": "Si ton état te convient déjà, tu peux simplement rester présent, sans chercher à le modifier."
+    },
+    {
+     "bloc": 3,
+     "debut": 114.7,
+     "fin": 119.8,
+     "texte": "Choisis maintenant ce qui répond le mieux à ton besoin."
+    },
+    {
+     "bloc": 4,
+     "debut": 139.7,
+     "fin": 144.6,
+     "texte": "Prends quelques instants pour le faire, à ton rythme."
+    },
+    {
+     "bloc": 4,
+     "debut": 148.3,
+     "fin": 151.2,
+     "texte": "Laisse ta respiration rester confortable."
+    },
+    {
+     "bloc": 4,
+     "debut": 151.9,
+     "fin": 155.7,
+     "texte": "Observe les sensations qui accompagnent ton exercice."
+    },
+    {
+     "bloc": 5,
+     "debut": 172.9,
+     "fin": 174.3,
+     "texte": "Poursuis encore un peu,"
+    },
+    {
+     "bloc": 5,
+     "debut": 175.3,
+     "fin": 179.7,
+     "texte": "sans chercher à amplifier les effets."
+    },
+    {
+     "bloc": 5,
+     "debut": 181.2,
+     "fin": 184.1,
+     "texte": "Laisse ton corps trouver son propre rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 187.2,
+     "fin": 190.9,
+     "texte": "Reviens maintenant à ton niveau d'énergie."
+    },
+    {
+     "bloc": 6,
+     "debut": 202.8,
+     "fin": 204.3,
+     "texte": "Remarque comment tu te sens,"
+    },
+    {
+     "bloc": 6,
+     "debut": 205.3,
+     "fin": 207.7,
+     "texte": "sans chercher un résultat particulier."
+    },
+    {
+     "bloc": 6,
+     "debut": 208.8,
+     "fin": 212.9,
+     "texte": "Observe si ton besoin est toujours le même qu'au début."
+    },
+    {
+     "bloc": 6,
+     "debut": 215.7,
+     "fin": 217.8,
+     "texte": "Tu peux poursuivre ton exercice,"
+    },
+    {
+     "bloc": 6,
+     "debut": 218.3,
+     "fin": 220.2,
+     "texte": "essayer un autre ajustement"
+    },
+    {
+     "bloc": 6,
+     "debut": 221.2,
+     "fin": 225.0,
+     "texte": "ou simplement conserver ton état actuel."
+    },
+    {
+     "bloc": 7,
+     "debut": 233.2,
+     "fin": 238.7,
+     "texte": "Prends le temps de faire ce qui te convient maintenant."
+    },
+    {
+     "bloc": 7,
+     "debut": 242.0,
+     "fin": 247.1,
+     "texte": "Observe une dernière fois ton niveau d'énergie et les tensions dans ton corps."
+    },
+    {
+     "bloc": 8,
+     "debut": 268.0,
+     "fin": 272.0,
+     "texte": "Il n'est pas nécessaire de ressentir une grande différence"
+    },
+    {
+     "bloc": 8,
+     "debut": 272.3,
+     "fin": 273.8,
+     "texte": "pour commencer ta séance."
+    },
+    {
+     "bloc": 9,
+     "debut": 281.7,
+     "fin": 285.3,
+     "texte": "Respecte ce que ton corps te communique aujourd'hui."
+    },
+    {
+     "bloc": 9,
+     "debut": 286.4,
+     "fin": 289.1,
+     "texte": "Tu n'as pas besoin de forcer ton énergie."
+    },
+    {
+     "bloc": 9,
+     "debut": 290.4,
+     "fin": 292.6,
+     "texte": "Tu peux maintenant commencer ton échauffement"
+    },
+    {
+     "bloc": 9,
+     "debut": 292.9,
+     "fin": 295.1,
+     "texte": "avec l'énergie dont tu disposes."
+    }
+   ]
+  },
+  {
+   "id": "avant-5-equilibre-l2",
+   "intention": "avant",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "equilibre",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-equilibre-l2-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 11.8,
+     "texte": "Avant de commencer ta séance, prends un instant pour reconnaître l'énergie que tu as en ce moment."
+    },
+    {
+     "bloc": 1,
+     "debut": 13.6,
+     "fin": 15.0,
+     "texte": "Garde les yeux ouverts."
+    },
+    {
+     "bloc": 1,
+     "debut": 16.9,
+     "fin": 20.6,
+     "texte": "Installe-toi dans une position confortable et stable."
+    },
+    {
+     "bloc": 1,
+     "debut": 23.4,
+     "fin": 30.1,
+     "texte": "Observe ton niveau d'énergie, mais aussi les tensions dans ton corps."
+    },
+    {
+     "bloc": 2,
+     "debut": 38.6,
+     "fin": 45.2,
+     "texte": "Prends le temps de reconnaître ton état sans chercher à le modifier."
+    },
+    {
+     "bloc": 2,
+     "debut": 49.7,
+     "fin": 55.0,
+     "texte": "As-tu besoin d'un peu plus d'élan, de canaliser ton énergie"
+    },
+    {
+     "bloc": 2,
+     "debut": 55.6,
+     "fin": 60.3,
+     "texte": "ou simplement de conserver ton état actuel ?"
+    },
+    {
+     "bloc": 3,
+     "debut": 71.6,
+     "fin": 74.8,
+     "texte": "Tu n'as pas besoin d'être à ton maximum pour être prêt."
+    },
+    {
+     "bloc": 3,
+     "debut": 76.3,
+     "fin": 80.8,
+     "texte": "Pour te mobiliser, tu peux redresser légèrement ta posture"
+    },
+    {
+     "bloc": 3,
+     "debut": 81.7,
+     "fin": 84.5,
+     "texte": "et bouger doucement tes mains ou tes épaules."
+    },
+    {
+     "bloc": 3,
+     "debut": 86.3,
+     "fin": 91.5,
+     "texte": "Pour canaliser ton énergie, tu peux relâcher ta mâchoire et tes épaules,"
+    },
+    {
+     "bloc": 3,
+     "debut": 92.8,
+     "fin": 98.3,
+     "texte": "puis laisser ton expiration s'allonger légèrement, sans forcer."
+    },
+    {
+     "bloc": 3,
+     "debut": 100.0,
+     "fin": 104.6,
+     "texte": "Si ton état te convient déjà, tu peux simplement rester présent."
+    },
+    {
+     "bloc": 3,
+     "debut": 106.3,
+     "fin": 109.9,
+     "texte": "Choisis maintenant ce qui répond le mieux à ton besoin."
+    },
+    {
+     "bloc": 4,
+     "debut": 135.6,
+     "fin": 139.0,
+     "texte": "Prends quelques instants pour le faire, à ton rythme."
+    },
+    {
+     "bloc": 4,
+     "debut": 143.1,
+     "fin": 146.8,
+     "texte": "Laisse ta respiration rester confortable."
+    },
+    {
+     "bloc": 5,
+     "debut": 170.7,
+     "fin": 175.5,
+     "texte": "Poursuis encore un peu, sans chercher à amplifier les effets."
+    },
+    {
+     "bloc": 5,
+     "debut": 177.7,
+     "fin": 181.3,
+     "texte": "Reviens maintenant à ton niveau d'énergie."
+    },
+    {
+     "bloc": 6,
+     "debut": 198.3,
+     "fin": 203.2,
+     "texte": "Remarque comment tu te sens, sans chercher un résultat particulier."
+    },
+    {
+     "bloc": 6,
+     "debut": 204.7,
+     "fin": 209.8,
+     "texte": "Observe si ton besoin est toujours le même qu'au début."
+    },
+    {
+     "bloc": 7,
+     "debut": 224.3,
+     "fin": 226.5,
+     "texte": "Tu peux poursuivre ton exercice,"
+    },
+    {
+     "bloc": 7,
+     "debut": 227.1,
+     "fin": 232.9,
+     "texte": "essayer un autre ajustement ou simplement conserver ton état actuel."
+    },
+    {
+     "bloc": 7,
+     "debut": 234.1,
+     "fin": 239.8,
+     "texte": "Prends le temps de faire ce qui te convient maintenant."
+    },
+    {
+     "bloc": 8,
+     "debut": 268.5,
+     "fin": 273.7,
+     "texte": "Observe une dernière fois ton niveau d'énergie et les tensions dans ton corps."
+    },
+    {
+     "bloc": 9,
+     "debut": 283.2,
+     "fin": 287.7,
+     "texte": "Respecte ce que ton corps te communique aujourd'hui."
+    },
+    {
+     "bloc": 9,
+     "debut": 289.3,
+     "fin": 295.0,
+     "texte": "Tu peux maintenant commencer ton échauffement avec l'énergie dont tu disposes."
+    }
+   ]
+  },
+  {
+   "id": "avant-5-leger-l2",
+   "intention": "avant",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "leger",
+   "duree": 300,
+   "voix": "phase",
+   "fichier": "avant-5-leger-l2-v1.mp3",
+   "taille": 3600660,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.5,
+     "texte": "Avant de commencer ta séance, prends un instant pour reconnaître l'énergie que tu as en ce moment."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.2,
+     "fin": 13.5,
+     "texte": "Garde les yeux ouverts."
+    },
+    {
+     "bloc": 1,
+     "debut": 16.0,
+     "fin": 21.0,
+     "texte": "Observe ton niveau d'énergie, mais aussi les tensions dans ton corps."
+    },
+    {
+     "bloc": 2,
+     "debut": 36.2,
+     "fin": 41.2,
+     "texte": "As-tu besoin d'un peu plus d'élan, de canaliser ton énergie"
+    },
+    {
+     "bloc": 2,
+     "debut": 41.5,
+     "fin": 45.2,
+     "texte": "ou simplement de conserver ton état actuel ?"
+    },
+    {
+     "bloc": 3,
+     "debut": 60.4,
+     "fin": 64.3,
+     "texte": "Pour te mobiliser, tu peux redresser légèrement ta posture"
+    },
+    {
+     "bloc": 3,
+     "debut": 64.9,
+     "fin": 67.1,
+     "texte": "et bouger doucement tes épaules."
+    },
+    {
+     "bloc": 3,
+     "debut": 68.4,
+     "fin": 70.6,
+     "texte": "Pour canaliser ton énergie,"
+    },
+    {
+     "bloc": 3,
+     "debut": 71.3,
+     "fin": 72.9,
+     "texte": "tu peux relâcher ta mâchoire"
+    },
+    {
+     "bloc": 3,
+     "debut": 73.8,
+     "fin": 78.1,
+     "texte": "et laisser ton expiration s'allonger légèrement, sans forcer."
+    },
+    {
+     "bloc": 3,
+     "debut": 80.0,
+     "fin": 84.9,
+     "texte": "Si ton état te convient déjà, tu peux simplement rester présent."
+    },
+    {
+     "bloc": 3,
+     "debut": 85.8,
+     "fin": 90.1,
+     "texte": "Choisis maintenant ce qui répond le mieux à ton besoin."
+    },
+    {
+     "bloc": 4,
+     "debut": 123.7,
+     "fin": 126.8,
+     "texte": "Prends quelques instants pour le faire, à ton rythme."
+    },
+    {
+     "bloc": 4,
+     "debut": 130.2,
+     "fin": 135.3,
+     "texte": "Poursuis encore un peu, sans chercher à amplifier les effets."
+    },
+    {
+     "bloc": 5,
+     "debut": 169.2,
+     "fin": 171.6,
+     "texte": "Reviens maintenant à ton niveau d'énergie."
+    },
+    {
+     "bloc": 5,
+     "debut": 172.9,
+     "fin": 177.6,
+     "texte": "Remarque comment tu te sens, sans chercher un résultat particulier."
+    },
+    {
+     "bloc": 6,
+     "debut": 200.9,
+     "fin": 202.6,
+     "texte": "Tu peux poursuivre ton exercice,"
+    },
+    {
+     "bloc": 6,
+     "debut": 203.0,
+     "fin": 209.8,
+     "texte": "essayer un autre ajustement ou simplement conserver ton état actuel."
+    },
+    {
+     "bloc": 7,
+     "debut": 227.1,
+     "fin": 230.2,
+     "texte": "Prends le temps de faire ce qui te convient maintenant."
+    },
+    {
+     "bloc": 8,
+     "debut": 269.0,
+     "fin": 274.1,
+     "texte": "Observe une dernière fois ton niveau d'énergie et les tensions dans ton corps."
+    },
+    {
+     "bloc": 9,
+     "debut": 289.6,
+     "fin": 294.6,
+     "texte": "Tu peux maintenant commencer ton échauffement avec l'énergie dont tu disposes."
+    }
+   ]
+  },
+  {
    "id": "redescendre-5",
    "intention": "redescendre",
    "minutes": 5,
@@ -8335,6 +8902,1392 @@
      "debut": 1029.6,
      "fin": 1032.6,
      "texte": "Tu peux simplement rester comme tu es."
+    }
+   ]
+  },
+  {
+   "id": "dormir-15-soutenu-l2",
+   "intention": "dormir",
+   "minutes": 15,
+   "lot": 2,
+   "niveau": "soutenu",
+   "duree": 900,
+   "voix": "phase",
+   "fichier": "dormir-15-soutenu-l2-v1.mp3",
+   "taille": 10800639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 9.5,
+     "texte": "Je te propose de passer un moment au bord d'un lac tranquille."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.7,
+     "fin": 16.8,
+     "texte": "Un endroit où tu n'as rien à faire, où tu peux simplement rester."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.1,
+     "fin": 22.4,
+     "texte": "Tu peux fermer les yeux si ça te convient,"
+    },
+    {
+     "bloc": 1,
+     "debut": 24.0,
+     "fin": 26.4,
+     "texte": "même si aucune image ne se forme."
+    },
+    {
+     "bloc": 1,
+     "debut": 27.3,
+     "fin": 30.2,
+     "texte": "Une simple impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 31.8,
+     "fin": 37.0,
+     "texte": "Et si tu t'endors en cours de route, c'est bien correct."
+    },
+    {
+     "bloc": 2,
+     "debut": 70.3,
+     "fin": 76.8,
+     "texte": "Ce lac peut être un lieu que tu connais ou un paysage qui se forme tranquillement dans ton esprit."
+    },
+    {
+     "bloc": 2,
+     "debut": 80.0,
+     "fin": 83.8,
+     "texte": "Tu peux rester sur la rive, à la distance qui te convient."
+    },
+    {
+     "bloc": 2,
+     "debut": 85.2,
+     "fin": 90.0,
+     "texte": "Si ton esprit s'en va ailleurs, tu peux retrouver ce paysage."
+    },
+    {
+     "bloc": 3,
+     "debut": 130.3,
+     "fin": 133.2,
+     "texte": "Remarque ce qu'il pourrait y avoir tout près de toi."
+    },
+    {
+     "bloc": 3,
+     "debut": 134.2,
+     "fin": 142.6,
+     "texte": "Peut-être du sable, quelques pierres arrondies ou de l'herbe qui longe la rive."
+    },
+    {
+     "bloc": 3,
+     "debut": 146.1,
+     "fin": 149.3,
+     "texte": "Tu peux laisser un seul détail prendre forme."
+    },
+    {
+     "bloc": 3,
+     "debut": 150.9,
+     "fin": 156.1,
+     "texte": "La couleur d'une pierre, par exemple, ou la texture du sable."
+    },
+    {
+     "bloc": 4,
+     "debut": 190.2,
+     "fin": 195.1,
+     "texte": "Porte doucement ton attention vers la surface du lac."
+    },
+    {
+     "bloc": 4,
+     "debut": 196.3,
+     "fin": 201.8,
+     "texte": "L'eau pourrait être presque immobile ou légèrement ondulée."
+    },
+    {
+     "bloc": 4,
+     "debut": 205.6,
+     "fin": 209.8,
+     "texte": "Imagine ces petits mouvements qui se forment et s'effacent d'eux-mêmes."
+    },
+    {
+     "bloc": 4,
+     "debut": 211.1,
+     "fin": 214.4,
+     "texte": "Il n'est pas nécessaire d'en suivre un en particulier."
+    },
+    {
+     "bloc": 4,
+     "debut": 216.0,
+     "fin": 219.8,
+     "texte": "Tu peux simplement garder l'impression de cette étendue d'eau."
+    },
+    {
+     "bloc": 5,
+     "debut": 253.3,
+     "fin": 259.4,
+     "texte": "Peut-être que la lumière se reflète sur le lac, très doucement."
+    },
+    {
+     "bloc": 5,
+     "debut": 261.1,
+     "fin": 266.9,
+     "texte": "Des couleurs se mêlent à la surface, sans contours parfaitement définis."
+    },
+    {
+     "bloc": 5,
+     "debut": 270.8,
+     "fin": 273.6,
+     "texte": "Peut-être qu'une seule couleur se laisse deviner."
+    },
+    {
+     "bloc": 5,
+     "debut": 274.7,
+     "fin": 276.9,
+     "texte": "Le reste peut demeurer un peu flou."
+    },
+    {
+     "bloc": 6,
+     "debut": 320.2,
+     "fin": 325.9,
+     "texte": "Un peu plus loin, il y a peut-être une ligne d'arbres ou des reliefs sur l'autre rive."
+    },
+    {
+     "bloc": 6,
+     "debut": 327.6,
+     "fin": 332.3,
+     "texte": "Tu peux imaginer leurs contours, même s'ils sont à peine visibles."
+    },
+    {
+     "bloc": 6,
+     "debut": 335.4,
+     "fin": 338.4,
+     "texte": "Les contours se fondent dans le paysage."
+    },
+    {
+     "bloc": 6,
+     "debut": 339.6,
+     "fin": 344.4,
+     "texte": "Tu peux rester avec cette impression, sans chercher à la préciser."
+    },
+    {
+     "bloc": 7,
+     "debut": 387.8,
+     "fin": 393.3,
+     "texte": "Imagine maintenant l'air dans cet endroit."
+    },
+    {
+     "bloc": 7,
+     "debut": 395.0,
+     "fin": 400.3,
+     "texte": "Peut-être une douceur sur la peau ou une légère fraîcheur agréable."
+    },
+    {
+     "bloc": 7,
+     "debut": 402.9,
+     "fin": 409.9,
+     "texte": "Si rien de particulier ne te vient, tu peux garder simplement l'idée d'être au bord de ce lac."
+    },
+    {
+     "bloc": 8,
+     "debut": 457.2,
+     "fin": 463.9,
+     "texte": "Il pourrait y avoir un petit bruit d'eau qui rejoint la rive ou presque aucun son."
+    },
+    {
+     "bloc": 8,
+     "debut": 465.5,
+     "fin": 470.2,
+     "texte": "Tu peux imaginer cette ambiance sans avoir à l'entendre précisément."
+    },
+    {
+     "bloc": 8,
+     "debut": 473.3,
+     "fin": 478.7,
+     "texte": "Rien de ce qui se passe dans ce paysage n'a besoin de retenir toute ton attention."
+    },
+    {
+     "bloc": 9,
+     "debut": 530.2,
+     "fin": 535.5,
+     "texte": "Laisse maintenant tous ces éléments retrouver leur place dans le même paysage."
+    },
+    {
+     "bloc": 9,
+     "debut": 536.8,
+     "fin": 543.0,
+     "texte": "L'eau devant toi, la rive, la lumière un peu plus loin."
+    },
+    {
+     "bloc": 9,
+     "debut": 544.3,
+     "fin": 547.6,
+     "texte": "Il n'y a rien à observer dans un ordre particulier."
+    },
+    {
+     "bloc": 9,
+     "debut": 548.9,
+     "fin": 552.4,
+     "texte": "Tu peux simplement laisser cet endroit être présent."
+    },
+    {
+     "bloc": 10,
+     "debut": 605.2,
+     "fin": 608.7,
+     "texte": "Il peut ne rester qu'un petit détail de cet endroit."
+    },
+    {
+     "bloc": 10,
+     "debut": 610.0,
+     "fin": 615.4,
+     "texte": "Le reflet sur l'eau ou la simple impression d'être près du lac."
+    },
+    {
+     "bloc": 10,
+     "debut": 617.0,
+     "fin": 621.5,
+     "texte": "Le reste du paysage peut tranquillement passer en arrière-plan."
+    },
+    {
+     "bloc": 11,
+     "debut": 680.2,
+     "fin": 682.5,
+     "texte": "L'image peut devenir moins nette."
+    },
+    {
+     "bloc": 11,
+     "debut": 683.4,
+     "fin": 691.5,
+     "texte": "Peut-être qu'il n'en reste qu'une couleur, une impression de calme ou plus aucun détail précis."
+    },
+    {
+     "bloc": 11,
+     "debut": 694.8,
+     "fin": 697.5,
+     "texte": "Tu n'as pas besoin de maintenir le paysage."
+    },
+    {
+     "bloc": 11,
+     "debut": 698.1,
+     "fin": 701.6,
+     "texte": "Il peut s'effacer tranquillement, à son rythme."
+    },
+    {
+     "bloc": 12,
+     "debut": 769.7,
+     "fin": 772.8,
+     "texte": "Tu n'as plus besoin de suivre ma voix."
+    },
+    {
+     "bloc": 12,
+     "debut": 773.3,
+     "fin": 776.5,
+     "texte": "Tu peux simplement rester là, comme tu es."
+    }
+   ]
+  },
+  {
+   "id": "dormir-15-equilibre-l2",
+   "intention": "dormir",
+   "minutes": 15,
+   "lot": 2,
+   "niveau": "equilibre",
+   "duree": 900,
+   "voix": "phase",
+   "fichier": "dormir-15-equilibre-l2-v1.mp3",
+   "taille": 10800639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.3,
+     "texte": "Pour ce moment de repos, imagine un endroit tranquille au bord de l'eau."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.2,
+     "fin": 16.5,
+     "texte": "Un lac, avec un coin de rive où tu aimerais être."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.5,
+     "fin": 23.0,
+     "texte": "Tu peux fermer les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 24.8,
+     "fin": 29.2,
+     "texte": "Même sans images précises, l'impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 31.1,
+     "fin": 37.0,
+     "texte": "Si tu perds le fil, tu n'as rien à rattraper."
+    },
+    {
+     "bloc": 2,
+     "debut": 88.2,
+     "fin": 91.2,
+     "texte": "Ce paysage peut te rappeler un endroit que tu connais"
+    },
+    {
+     "bloc": 2,
+     "debut": 92.5,
+     "fin": 94.2,
+     "texte": "ou un lieu que tu imagines."
+    },
+    {
+     "bloc": 2,
+     "debut": 97.6,
+     "fin": 99.1,
+     "texte": "Tu peux rester sur la rive."
+    },
+    {
+     "bloc": 2,
+     "debut": 100.3,
+     "fin": 102.0,
+     "texte": "Si ton esprit s'en va ailleurs,"
+    },
+    {
+     "bloc": 2,
+     "debut": 102.9,
+     "fin": 105.5,
+     "texte": "tu peux retrouver l'impression de cet endroit."
+    },
+    {
+     "bloc": 3,
+     "debut": 168.2,
+     "fin": 174.5,
+     "texte": "Tout près de toi, il pourrait y avoir du sable, des pierres ou de l'herbe."
+    },
+    {
+     "bloc": 3,
+     "debut": 176.6,
+     "fin": 178.8,
+     "texte": "Laisse quelques détails apparaître,"
+    },
+    {
+     "bloc": 3,
+     "debut": 179.0,
+     "fin": 183.5,
+     "texte": "aussi simplement qu'ils te viennent."
+    },
+    {
+     "bloc": 4,
+     "debut": 248.2,
+     "fin": 250.4,
+     "texte": "Porte doucement ton attention vers l'eau."
+    },
+    {
+     "bloc": 4,
+     "debut": 252.1,
+     "fin": 254.4,
+     "texte": "Peut-être qu'elle est presque immobile,"
+    },
+    {
+     "bloc": 4,
+     "debut": 255.5,
+     "fin": 257.8,
+     "texte": "ou qu'il y a quelques petites ondulations."
+    },
+    {
+     "bloc": 4,
+     "debut": 261.2,
+     "fin": 263.3,
+     "texte": "Tu n'as pas besoin de suivre leurs mouvements."
+    },
+    {
+     "bloc": 4,
+     "debut": 264.3,
+     "fin": 266.8,
+     "texte": "L'impression du lac suffit."
+    },
+    {
+     "bloc": 5,
+     "debut": 331.2,
+     "fin": 338.1,
+     "texte": "Imagine la lumière sur l'eau et, un peu plus loin, les contours de l'autre rive."
+    },
+    {
+     "bloc": 5,
+     "debut": 339.8,
+     "fin": 341.6,
+     "texte": "Les couleurs peuvent se mêler."
+    },
+    {
+     "bloc": 5,
+     "debut": 342.4,
+     "fin": 345.2,
+     "texte": "Rien n'a besoin d'être parfaitement dessiné."
+    },
+    {
+     "bloc": 6,
+     "debut": 411.6,
+     "fin": 416.8,
+     "texte": "Peut-être que ce paysage évoque une sensation d'air agréable,"
+    },
+    {
+     "bloc": 6,
+     "debut": 417.9,
+     "fin": 422.2,
+     "texte": "un léger bruit d'eau ou simplement le silence."
+    },
+    {
+     "bloc": 6,
+     "debut": 423.9,
+     "fin": 426.0,
+     "texte": "Laisse ces impressions être présentes,"
+    },
+    {
+     "bloc": 6,
+     "debut": 426.2,
+     "fin": 429.3,
+     "texte": "si elles te viennent naturellement."
+    },
+    {
+     "bloc": 7,
+     "debut": 494.3,
+     "fin": 500.0,
+     "texte": "La rive, les reflets sur l'eau, les contours au loin."
+    },
+    {
+     "bloc": 7,
+     "debut": 501.4,
+     "fin": 504.5,
+     "texte": "Tous ces détails font partie du même paysage."
+    },
+    {
+     "bloc": 7,
+     "debut": 505.7,
+     "fin": 510.6,
+     "texte": "Une simple impression de l'endroit suffit."
+    },
+    {
+     "bloc": 8,
+     "debut": 575.2,
+     "fin": 580.8,
+     "texte": "Il peut ne rester qu'un reflet sur l'eau ou l'impression d'être au bord du lac."
+    },
+    {
+     "bloc": 8,
+     "debut": 582.5,
+     "fin": 585.6,
+     "texte": "Le reste peut doucement passer en arrière-plan."
+    },
+    {
+     "bloc": 9,
+     "debut": 658.6,
+     "fin": 663.0,
+     "texte": "Peut-être que l'image devient moins précise."
+    },
+    {
+     "bloc": 9,
+     "debut": 664.6,
+     "fin": 667.3,
+     "texte": "Tu n'as plus besoin de garder les détails en tête."
+    },
+    {
+     "bloc": 9,
+     "debut": 668.6,
+     "fin": 674.6,
+     "texte": "Le paysage peut s'effacer ou simplement rester en arrière-plan."
+    },
+    {
+     "bloc": 10,
+     "debut": 750.2,
+     "fin": 752.5,
+     "texte": "C'est bien correct de perdre le fil."
+    },
+    {
+     "bloc": 10,
+     "debut": 753.5,
+     "fin": 755.7,
+     "texte": "Tu n'as plus besoin de suivre ma voix."
+    }
+   ]
+  },
+  {
+   "id": "dormir-15-leger-l2",
+   "intention": "dormir",
+   "minutes": 15,
+   "lot": 2,
+   "niveau": "leger",
+   "duree": 900,
+   "voix": "phase",
+   "fichier": "dormir-15-leger-l2-v1.mp3",
+   "taille": 10800639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.5,
+     "texte": "Imagine un lac tranquille, quelque part où tu aimerais te reposer."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.0,
+     "fin": 14.2,
+     "texte": "Tu peux fermer les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 18.7,
+     "fin": 23.8,
+     "texte": "Même sans images précises, l'impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 25.1,
+     "fin": 31.9,
+     "texte": "Tu peux perdre le fil ou t'endormir, sans avoir à terminer quoi que ce soit."
+    },
+    {
+     "bloc": 2,
+     "debut": 105.2,
+     "fin": 108.2,
+     "texte": "Imagine la rive, tout près de toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 110.2,
+     "fin": 115.4,
+     "texte": "Du sable, quelques pierres ou ce qui te vient naturellement."
+    },
+    {
+     "bloc": 2,
+     "debut": 117.5,
+     "fin": 122.1,
+     "texte": "Si ton esprit s'en va ailleurs, tu peux retrouver cet endroit."
+    },
+    {
+     "bloc": 3,
+     "debut": 192.1,
+     "fin": 202.0,
+     "texte": "La surface de l'eau peut être presque immobile ou doucement ondulée."
+    },
+    {
+     "bloc": 3,
+     "debut": 203.7,
+     "fin": 207.5,
+     "texte": "Tu peux rester avec cette impression."
+    },
+    {
+     "bloc": 4,
+     "debut": 289.9,
+     "fin": 292.2,
+     "texte": "Un peu de lumière sur le lac"
+    },
+    {
+     "bloc": 4,
+     "debut": 293.2,
+     "fin": 297.0,
+     "texte": "et les contours de l'autre rive qui se dessinent au loin."
+    },
+    {
+     "bloc": 5,
+     "debut": 385.2,
+     "fin": 388.0,
+     "texte": "Peut-être une sensation d'air agréable,"
+    },
+    {
+     "bloc": 5,
+     "debut": 389.2,
+     "fin": 394.2,
+     "texte": "un petit bruit d'eau ou simplement le silence de cet endroit."
+    },
+    {
+     "bloc": 6,
+     "debut": 480.2,
+     "fin": 488.1,
+     "texte": "Tu peux laisser l'ensemble du paysage être présent, sans avoir besoin d'en observer les détails."
+    },
+    {
+     "bloc": 7,
+     "debut": 575.2,
+     "fin": 581.2,
+     "texte": "Il peut ne rester qu'un reflet sur l'eau ou une simple impression du lac."
+    },
+    {
+     "bloc": 8,
+     "debut": 669.6,
+     "fin": 672.8,
+     "texte": "Le paysage peut devenir moins précis"
+    },
+    {
+     "bloc": 8,
+     "debut": 673.9,
+     "fin": 675.5,
+     "texte": "ou s'effacer de lui-même."
+    },
+    {
+     "bloc": 8,
+     "debut": 677.4,
+     "fin": 679.2,
+     "texte": "Tu n'as rien à maintenir."
+    },
+    {
+     "bloc": 9,
+     "debut": 750.2,
+     "fin": 752.1,
+     "texte": "Tu n'as plus rien à suivre."
+    },
+    {
+     "bloc": 9,
+     "debut": 753.6,
+     "fin": 755.6,
+     "texte": "Tu peux simplement rester là."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-soutenu-l2",
+   "intention": "dormir",
+   "minutes": 20,
+   "lot": 2,
+   "niveau": "soutenu",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-soutenu-l2-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 9.4,
+     "texte": "Je te propose de passer un moment au bord d'un lac tranquille."
+    },
+    {
+     "bloc": 1,
+     "debut": 11.0,
+     "fin": 16.3,
+     "texte": "Un endroit où tu n'as rien à faire, où tu peux simplement rester."
+    },
+    {
+     "bloc": 1,
+     "debut": 19.1,
+     "fin": 25.4,
+     "texte": "Tu peux fermer les yeux si ça te convient, même si aucune image ne se forme."
+    },
+    {
+     "bloc": 1,
+     "debut": 26.4,
+     "fin": 29.2,
+     "texte": "Une simple impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.4,
+     "fin": 34.7,
+     "texte": "Et si tu t'endors en cours de route, c'est bien correct."
+    },
+    {
+     "bloc": 2,
+     "debut": 75.2,
+     "fin": 83.0,
+     "texte": "Ce lac peut être un lieu que tu connais ou un paysage qui se forme tranquillement dans ton esprit."
+    },
+    {
+     "bloc": 2,
+     "debut": 85.5,
+     "fin": 88.2,
+     "texte": "Tu peux rester dans un coin de rive qui te convient."
+    },
+    {
+     "bloc": 2,
+     "debut": 89.6,
+     "fin": 96.0,
+     "texte": "Si ton esprit s'en va ailleurs, tu peux retrouver l'impression de cet endroit."
+    },
+    {
+     "bloc": 3,
+     "debut": 140.2,
+     "fin": 143.6,
+     "texte": "Tout près de toi, il pourrait y avoir du sable,"
+    },
+    {
+     "bloc": 3,
+     "debut": 144.7,
+     "fin": 150.1,
+     "texte": "quelques pierres arrondies ou de l'herbe qui longe la rive."
+    },
+    {
+     "bloc": 3,
+     "debut": 152.9,
+     "fin": 156.5,
+     "texte": "Un seul détail peut retenir ton attention un moment."
+    },
+    {
+     "bloc": 3,
+     "debut": 158.0,
+     "fin": 163.4,
+     "texte": "Peut-être la couleur d'une pierre ou la texture du sable."
+    },
+    {
+     "bloc": 4,
+     "debut": 210.2,
+     "fin": 215.3,
+     "texte": "Un peu plus loin, il y a l'endroit où la terre rejoint l'eau."
+    },
+    {
+     "bloc": 4,
+     "debut": 216.8,
+     "fin": 222.3,
+     "texte": "La ligne de la rive pourrait être très simple, à peine dessinée."
+    },
+    {
+     "bloc": 4,
+     "debut": 225.3,
+     "fin": 229.4,
+     "texte": "Tu peux laisser le reste du paysage encore un peu flou."
+    },
+    {
+     "bloc": 5,
+     "debut": 278.5,
+     "fin": 284.9,
+     "texte": "Porte doucement ton attention vers la surface du lac."
+    },
+    {
+     "bloc": 5,
+     "debut": 286.9,
+     "fin": 292.6,
+     "texte": "L'eau pourrait être presque immobile ou légèrement ondulée."
+    },
+    {
+     "bloc": 5,
+     "debut": 295.1,
+     "fin": 299.5,
+     "texte": "Les petits mouvements apparaissent et s'effacent d'eux-mêmes."
+    },
+    {
+     "bloc": 5,
+     "debut": 301.1,
+     "fin": 307.0,
+     "texte": "Il n'y a pas d'ondulation particulière à suivre."
+    },
+    {
+     "bloc": 6,
+     "debut": 355.2,
+     "fin": 361.8,
+     "texte": "Peut-être qu'à certains endroits, la surface de l'eau ressemble presque à un miroir."
+    },
+    {
+     "bloc": 6,
+     "debut": 362.9,
+     "fin": 365.6,
+     "texte": "À d'autres, elle se trouble un peu."
+    },
+    {
+     "bloc": 6,
+     "debut": 369.1,
+     "fin": 377.7,
+     "texte": "Tu peux rester avec cette impression d'une eau tranquille, même si son image change."
+    },
+    {
+     "bloc": 7,
+     "debut": 430.2,
+     "fin": 434.8,
+     "texte": "Il y a peut-être une lumière douce qui se reflète sur le lac."
+    },
+    {
+     "bloc": 7,
+     "debut": 436.0,
+     "fin": 438.8,
+     "texte": "Les couleurs se mêlent à la surface."
+    },
+    {
+     "bloc": 7,
+     "debut": 440.7,
+     "fin": 443.4,
+     "texte": "Une seule couleur peut suffire."
+    },
+    {
+     "bloc": 7,
+     "debut": 444.6,
+     "fin": 447.5,
+     "texte": "Laisse les autres demeurer un peu floues."
+    },
+    {
+     "bloc": 8,
+     "debut": 505.2,
+     "fin": 508.4,
+     "texte": "Au loin, il pourrait y avoir une ligne d'arbres"
+    },
+    {
+     "bloc": 8,
+     "debut": 509.5,
+     "fin": 511.6,
+     "texte": "ou des reliefs sur l'autre rive."
+    },
+    {
+     "bloc": 8,
+     "debut": 513.8,
+     "fin": 517.0,
+     "texte": "Les contours se fondent dans le paysage."
+    },
+    {
+     "bloc": 8,
+     "debut": 518.2,
+     "fin": 522.9,
+     "texte": "Ils peuvent rester à peine visibles, comme un arrière-plan."
+    },
+    {
+     "bloc": 9,
+     "debut": 580.2,
+     "fin": 582.3,
+     "texte": "Imagine l'air dans cet endroit."
+    },
+    {
+     "bloc": 9,
+     "debut": 583.7,
+     "fin": 589.6,
+     "texte": "Peut-être une douceur sur la peau ou une fraîcheur agréable."
+    },
+    {
+     "bloc": 9,
+     "debut": 591.6,
+     "fin": 601.5,
+     "texte": "Si cette sensation ne te vient pas, l'impression d'être près du lac est déjà suffisante."
+    },
+    {
+     "bloc": 10,
+     "debut": 655.2,
+     "fin": 663.3,
+     "texte": "Il pourrait y avoir un léger bruit d'eau qui rejoint la rive ou presque aucun son."
+    },
+    {
+     "bloc": 10,
+     "debut": 665.8,
+     "fin": 669.5,
+     "texte": "Ce bruit peut rester très discret dans ton esprit,"
+    },
+    {
+     "bloc": 10,
+     "debut": 670.8,
+     "fin": 675.0,
+     "texte": "comme quelque chose qui fait simplement partie du lieu."
+    },
+    {
+     "bloc": 11,
+     "debut": 732.3,
+     "fin": 741.5,
+     "texte": "La rive, l'eau, la lumière et les contours au loin."
+    },
+    {
+     "bloc": 11,
+     "debut": 743.2,
+     "fin": 748.2,
+     "texte": "Tout peut se fondre dans un même paysage."
+    },
+    {
+     "bloc": 11,
+     "debut": 749.0,
+     "fin": 756.4,
+     "texte": "Tu peux rester avec cette impression d'ensemble, sans passer d'une chose à l'autre."
+    },
+    {
+     "bloc": 12,
+     "debut": 815.2,
+     "fin": 818.6,
+     "texte": "Peut-être que certains détails disparaissent déjà."
+    },
+    {
+     "bloc": 12,
+     "debut": 820.4,
+     "fin": 827.5,
+     "texte": "Il peut rester un reflet sur l'eau ou simplement l'impression d'être à cet endroit."
+    },
+    {
+     "bloc": 12,
+     "debut": 829.3,
+     "fin": 833.1,
+     "texte": "Le reste peut tranquillement passer en arrière-plan."
+    },
+    {
+     "bloc": 13,
+     "debut": 895.2,
+     "fin": 898.1,
+     "texte": "L'image n'a plus besoin de rester nette."
+    },
+    {
+     "bloc": 13,
+     "debut": 899.5,
+     "fin": 902.5,
+     "texte": "Si elle change ou si elle s'efface par moments,"
+    },
+    {
+     "bloc": 13,
+     "debut": 903.9,
+     "fin": 905.6,
+     "texte": "tu peux la laisser faire."
+    },
+    {
+     "bloc": 13,
+     "debut": 908.1,
+     "fin": 914.3,
+     "texte": "Même l'impression du paysage peut devenir plus vague."
+    },
+    {
+     "bloc": 14,
+     "debut": 979.9,
+     "fin": 983.2,
+     "texte": "Il peut ne plus rester grand-chose du lac."
+    },
+    {
+     "bloc": 14,
+     "debut": 984.5,
+     "fin": 990.5,
+     "texte": "Un peu de lumière, peut-être, ou l'impression d'un endroit tranquille."
+    },
+    {
+     "bloc": 14,
+     "debut": 992.1,
+     "fin": 996.5,
+     "texte": "Tu peux laisser tout ça s'effacer à son rythme."
+    },
+    {
+     "bloc": 15,
+     "debut": 1065.0,
+     "fin": 1068.2,
+     "texte": "Tu n'as plus besoin de suivre ma voix."
+    },
+    {
+     "bloc": 15,
+     "debut": 1069.4,
+     "fin": 1072.4,
+     "texte": "Tu peux simplement rester là, comme tu es."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-equilibre-l2",
+   "intention": "dormir",
+   "minutes": 20,
+   "lot": 2,
+   "niveau": "equilibre",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-equilibre-l2-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.7,
+     "texte": "Pour ce moment de repos, imagine un endroit tranquille au bord de l'eau."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.6,
+     "fin": 17.5,
+     "texte": "Un lac, avec un coin de rive où tu aimerais être."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.5,
+     "fin": 24.9,
+     "texte": "Tu peux fermer les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 25.9,
+     "fin": 30.8,
+     "texte": "Même sans images précises, l'impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 32.5,
+     "fin": 37.0,
+     "texte": "Si tu perds le fil, tu n'as rien à rattraper."
+    },
+    {
+     "bloc": 2,
+     "debut": 90.2,
+     "fin": 95.9,
+     "texte": "Ce paysage peut te rappeler un endroit que tu connais ou un lieu que tu imagines."
+    },
+    {
+     "bloc": 2,
+     "debut": 99.0,
+     "fin": 100.8,
+     "texte": "Tu peux rester sur la rive."
+    },
+    {
+     "bloc": 2,
+     "debut": 101.6,
+     "fin": 103.5,
+     "texte": "Si ton esprit s'en va ailleurs,"
+    },
+    {
+     "bloc": 2,
+     "debut": 103.6,
+     "fin": 106.8,
+     "texte": "tu peux retrouver l'impression de cet endroit."
+    },
+    {
+     "bloc": 3,
+     "debut": 180.2,
+     "fin": 182.9,
+     "texte": "Tout près de toi, peut-être du sable,"
+    },
+    {
+     "bloc": 3,
+     "debut": 183.4,
+     "fin": 187.9,
+     "texte": "quelques pierres ou de l'herbe, là où la rive rejoint l'eau."
+    },
+    {
+     "bloc": 3,
+     "debut": 189.1,
+     "fin": 191.5,
+     "texte": "Un seul de ces détails peut suffire."
+    },
+    {
+     "bloc": 4,
+     "debut": 270.2,
+     "fin": 275.8,
+     "texte": "La surface du lac pourrait être presque immobile ou doucement ondulée."
+    },
+    {
+     "bloc": 4,
+     "debut": 278.9,
+     "fin": 282.2,
+     "texte": "Les petits mouvements apparaissent et s'effacent."
+    },
+    {
+     "bloc": 4,
+     "debut": 283.4,
+     "fin": 287.3,
+     "texte": "Tu peux simplement rester avec l'impression de l'eau."
+    },
+    {
+     "bloc": 5,
+     "debut": 362.9,
+     "fin": 367.9,
+     "texte": "Peut-être une lumière douce sur le lac."
+    },
+    {
+     "bloc": 5,
+     "debut": 369.2,
+     "fin": 371.9,
+     "texte": "Quelques couleurs qui se mêlent à la surface,"
+    },
+    {
+     "bloc": 5,
+     "debut": 372.1,
+     "fin": 373.4,
+     "texte": "sans contours précis."
+    },
+    {
+     "bloc": 6,
+     "debut": 459.1,
+     "fin": 463.9,
+     "texte": "Un peu plus loin, les contours de l'autre rive,"
+    },
+    {
+     "bloc": 6,
+     "debut": 465.0,
+     "fin": 469.7,
+     "texte": "des arbres ou des reliefs qui se fondent dans le paysage."
+    },
+    {
+     "bloc": 7,
+     "debut": 553.2,
+     "fin": 564.1,
+     "texte": "Il pourrait y avoir une sensation d'air agréable, un petit bruit d'eau ou simplement le silence."
+    },
+    {
+     "bloc": 7,
+     "debut": 566.2,
+     "fin": 571.3,
+     "texte": "Laisse ces impressions être présentes, si elles te viennent naturellement."
+    },
+    {
+     "bloc": 8,
+     "debut": 655.2,
+     "fin": 660.9,
+     "texte": "La rive, la surface du lac, la lumière au loin."
+    },
+    {
+     "bloc": 8,
+     "debut": 662.8,
+     "fin": 669.3,
+     "texte": "Tout peut se fondre dans un même paysage, sans que tu aies à en suivre les détails."
+    },
+    {
+     "bloc": 9,
+     "debut": 755.2,
+     "fin": 757.5,
+     "texte": "Il peut ne rester qu'un reflet sur l'eau"
+    },
+    {
+     "bloc": 9,
+     "debut": 758.4,
+     "fin": 760.2,
+     "texte": "ou une impression de cet endroit."
+    },
+    {
+     "bloc": 9,
+     "debut": 761.6,
+     "fin": 765.1,
+     "texte": "Le reste peut tranquillement passer en arrière-plan."
+    },
+    {
+     "bloc": 10,
+     "debut": 845.2,
+     "fin": 849.0,
+     "texte": "L'image peut devenir floue ou changer d'elle-même."
+    },
+    {
+     "bloc": 10,
+     "debut": 851.6,
+     "fin": 855.0,
+     "texte": "Tu n'as pas à la rendre plus nette."
+    },
+    {
+     "bloc": 11,
+     "debut": 940.2,
+     "fin": 943.6,
+     "texte": "Même l'impression du lac peut s'effacer tranquillement."
+    },
+    {
+     "bloc": 11,
+     "debut": 945.0,
+     "fin": 948.8,
+     "texte": "Tu n'as plus besoin de garder le paysage en tête."
+    },
+    {
+     "bloc": 12,
+     "debut": 1050.2,
+     "fin": 1052.5,
+     "texte": "C'est bien correct de perdre le fil."
+    },
+    {
+     "bloc": 12,
+     "debut": 1052.9,
+     "fin": 1056.0,
+     "texte": "Tu n'as plus besoin de suivre ma voix."
+    }
+   ]
+  },
+  {
+   "id": "dormir-20-leger-l2",
+   "intention": "dormir",
+   "minutes": 20,
+   "lot": 2,
+   "niveau": "leger",
+   "duree": 1200,
+   "voix": "phase",
+   "fichier": "dormir-20-leger-l2-v1.mp3",
+   "taille": 14400639,
+   "versionFichier": "v1",
+   "respiration": "libre",
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.0,
+     "texte": "Pour ce moment de repos, imagine un endroit tranquille au bord de l'eau."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.9,
+     "fin": 14.9,
+     "texte": "Un lac, avec un coin de rive où tu aimerais être."
+    },
+    {
+     "bloc": 1,
+     "debut": 18.5,
+     "fin": 20.2,
+     "texte": "Tu peux fermer les yeux si ça te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.7,
+     "fin": 25.4,
+     "texte": "Même sans images précises, l'impression du lieu suffit."
+    },
+    {
+     "bloc": 1,
+     "debut": 26.5,
+     "fin": 28.9,
+     "texte": "Si tu perds le fil, tu n'as rien à rattraper."
+    },
+    {
+     "bloc": 2,
+     "debut": 105.2,
+     "fin": 110.4,
+     "texte": "Ce paysage peut te rappeler un endroit que tu connais ou un lieu que tu imagines."
+    },
+    {
+     "bloc": 2,
+     "debut": 114.3,
+     "fin": 115.6,
+     "texte": "Tu peux rester sur la rive."
+    },
+    {
+     "bloc": 2,
+     "debut": 116.4,
+     "fin": 117.9,
+     "texte": "Si ton esprit s'en va ailleurs,"
+    },
+    {
+     "bloc": 2,
+     "debut": 118.1,
+     "fin": 120.3,
+     "texte": "tu peux retrouver l'impression de cet endroit."
+    },
+    {
+     "bloc": 3,
+     "debut": 214.7,
+     "fin": 221.1,
+     "texte": "Tout près de toi, peut-être du sable, quelques pierres ou de l'herbe, là où la rive rejoint l'eau."
+    },
+    {
+     "bloc": 3,
+     "debut": 222.6,
+     "fin": 224.8,
+     "texte": "Un seul de ces détails peut suffire."
+    },
+    {
+     "bloc": 4,
+     "debut": 325.2,
+     "fin": 328.2,
+     "texte": "La surface du lac pourrait être presque immobile"
+    },
+    {
+     "bloc": 4,
+     "debut": 328.8,
+     "fin": 330.2,
+     "texte": "ou doucement ondulée."
+    },
+    {
+     "bloc": 4,
+     "debut": 332.3,
+     "fin": 334.9,
+     "texte": "Les petits mouvements apparaissent et s'effacent."
+    },
+    {
+     "bloc": 4,
+     "debut": 335.9,
+     "fin": 341.6,
+     "texte": "Tu peux simplement rester avec l'impression de l'eau."
+    },
+    {
+     "bloc": 5,
+     "debut": 435.2,
+     "fin": 437.3,
+     "texte": "Peut-être une lumière douce sur le lac."
+    },
+    {
+     "bloc": 5,
+     "debut": 438.4,
+     "fin": 442.1,
+     "texte": "Quelques couleurs qui se mêlent à la surface, sans contours précis."
+    },
+    {
+     "bloc": 6,
+     "debut": 540.2,
+     "fin": 543.2,
+     "texte": "Un peu plus loin, les contours de l'autre rive,"
+    },
+    {
+     "bloc": 6,
+     "debut": 544.2,
+     "fin": 547.8,
+     "texte": "des arbres ou des reliefs qui se fondent dans le paysage."
+    },
+    {
+     "bloc": 7,
+     "debut": 650.2,
+     "fin": 657.4,
+     "texte": "Il pourrait y avoir une sensation d'air agréable, un petit bruit d'eau ou simplement le silence."
+    },
+    {
+     "bloc": 7,
+     "debut": 659.3,
+     "fin": 661.5,
+     "texte": "Laisse ces impressions être présentes,"
+    },
+    {
+     "bloc": 7,
+     "debut": 661.7,
+     "fin": 663.8,
+     "texte": "si elles te viennent naturellement."
+    },
+    {
+     "bloc": 8,
+     "debut": 757.5,
+     "fin": 764.6,
+     "texte": "La rive, la surface du lac, la lumière au loin."
+    },
+    {
+     "bloc": 8,
+     "debut": 765.9,
+     "fin": 772.8,
+     "texte": "Tout peut se fondre dans un même paysage, sans que tu aies à en suivre les détails."
+    },
+    {
+     "bloc": 9,
+     "debut": 864.9,
+     "fin": 869.7,
+     "texte": "Il peut ne rester qu'un reflet sur l'eau ou une impression de cet endroit."
+    },
+    {
+     "bloc": 9,
+     "debut": 871.2,
+     "fin": 874.1,
+     "texte": "Le reste peut tranquillement passer en arrière-plan."
+    },
+    {
+     "bloc": 10,
+     "debut": 954.9,
+     "fin": 958.0,
+     "texte": "L'image peut devenir floue ou changer d'elle-même."
+    },
+    {
+     "bloc": 10,
+     "debut": 959.5,
+     "fin": 961.6,
+     "texte": "Tu n'as pas à la rendre plus nette."
+    },
+    {
+     "bloc": 10,
+     "debut": 963.2,
+     "fin": 966.0,
+     "texte": "Même l'impression du lac peut s'effacer tranquillement."
+    },
+    {
+     "bloc": 10,
+     "debut": 967.1,
+     "fin": 970.0,
+     "texte": "Tu n'as plus besoin de garder le paysage en tête."
+    },
+    {
+     "bloc": 11,
+     "debut": 1050.2,
+     "fin": 1052.4,
+     "texte": "C'est bien correct de perdre le fil."
+    },
+    {
+     "bloc": 11,
+     "debut": 1052.9,
+     "fin": 1055.4,
+     "texte": "Tu n'as plus besoin de suivre ma voix."
     }
    ]
   },
