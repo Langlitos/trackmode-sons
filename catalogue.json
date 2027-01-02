@@ -3062,6 +3062,678 @@
    ]
   },
   {
+   "id": "focus-5-soutenu-l2",
+   "intention": "focus",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "soutenu",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-5-soutenu-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.6,
+     "texte": "Je suis contente de t'accompagner pour ces prochaines minutes."
+    },
+    {
+     "bloc": 1,
+     "debut": 10.8,
+     "fin": 17.3,
+     "texte": "Aujourd'hui, on va entraîner ton attention en comptant tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 22.6,
+     "fin": 26.8,
+     "texte": "Installe-toi dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.9,
+     "fin": 34.3,
+     "texte": "Le dos droit, les épaules détendues."
+    },
+    {
+     "bloc": 1,
+     "debut": 36.3,
+     "fin": 41.4,
+     "texte": "Tu peux fermer les yeux, ou poser ton regard sur un point devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 62.7,
+     "fin": 67.3,
+     "texte": "Commence par remarquer ta respiration, sans la modifier."
+    },
+    {
+     "bloc": 2,
+     "debut": 72.8,
+     "fin": 78.8,
+     "texte": "Maintenant, à la fin de chaque expiration, compte mentalement."
+    },
+    {
+     "bloc": 2,
+     "debut": 80.9,
+     "fin": 87.6,
+     "texte": "Un à la première, deux à la suivante, jusqu'à cinq."
+    },
+    {
+     "bloc": 2,
+     "debut": 91.6,
+     "fin": 93.6,
+     "texte": "Puis recommence à un."
+    },
+    {
+     "bloc": 3,
+     "debut": 132.6,
+     "fin": 137.1,
+     "texte": "Peut-être que tu as perdu le fil, ou que tu as dépassé cinq."
+    },
+    {
+     "bloc": 3,
+     "debut": 139.2,
+     "fin": 142.1,
+     "texte": "C'est exactement ce qu'on vient entraîner."
+    },
+    {
+     "bloc": 3,
+     "debut": 144.1,
+     "fin": 146.1,
+     "texte": "Reviens simplement à un."
+    },
+    {
+     "bloc": 4,
+     "debut": 185.3,
+     "fin": 193.0,
+     "texte": "Si une pensée arrive en plein milieu du compte, laisse-la passer, et retrouve le chiffre suivant."
+    },
+    {
+     "bloc": 5,
+     "debut": 213.5,
+     "fin": 215.6,
+     "texte": "Je te laisse compter à ton rythme."
+    },
+    {
+     "bloc": 6,
+     "debut": 255.2,
+     "fin": 257.6,
+     "texte": "Laisse maintenant tomber le compte."
+    },
+    {
+     "bloc": 6,
+     "debut": 259.5,
+     "fin": 262.0,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 7,
+     "debut": 268.8,
+     "fin": 272.3,
+     "texte": "Si tes yeux étaient fermés, tu peux les ouvrir."
+    },
+    {
+     "bloc": 7,
+     "debut": 276.1,
+     "fin": 278.6,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 7,
+     "debut": 280.6,
+     "fin": 284.1,
+     "texte": "Quel est le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 7,
+     "debut": 286.3,
+     "fin": 290.0,
+     "texte": "Quand tu te sens prêt, commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-5-equilibre-l2",
+   "intention": "focus",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "equilibre",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-5-equilibre-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.7,
+     "texte": "Je suis contente de t'accompagner pour ces prochaines minutes."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.8,
+     "fin": 17.4,
+     "texte": "On va entraîner ton attention en comptant tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 22.5,
+     "fin": 26.8,
+     "texte": "Installe-toi dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.9,
+     "fin": 35.3,
+     "texte": "Tu peux fermer les yeux, ou poser ton regard devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 66.7,
+     "fin": 71.2,
+     "texte": "À la fin de chaque expiration, compte mentalement."
+    },
+    {
+     "bloc": 2,
+     "debut": 73.3,
+     "fin": 76.8,
+     "texte": "Un, deux, jusqu'à cinq."
+    },
+    {
+     "bloc": 2,
+     "debut": 78.6,
+     "fin": 80.3,
+     "texte": "Puis recommence à un."
+    },
+    {
+     "bloc": 3,
+     "debut": 143.2,
+     "fin": 149.8,
+     "texte": "Si tu perds le fil, ou si tu dépasses cinq, reviens simplement à un."
+    },
+    {
+     "bloc": 4,
+     "debut": 212.4,
+     "fin": 214.7,
+     "texte": "Je te laisse compter à ton rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 271.7,
+     "fin": 276.6,
+     "texte": "Laisse tomber le compte, et retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 6,
+     "debut": 284.0,
+     "fin": 290.0,
+     "texte": "Quand tu te sens prêt, commence par le premier geste de ce que tu vas faire ensuite."
+    }
+   ]
+  },
+  {
+   "id": "focus-5-leger-l2",
+   "intention": "focus",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "leger",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-5-leger-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.9,
+     "texte": "Pour ces prochaines minutes, compte tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.2,
+     "fin": 27.3,
+     "texte": "À la fin de chaque expiration, compte mentalement, de un à cinq. Puis recommence."
+    },
+    {
+     "bloc": 2,
+     "debut": 118.8,
+     "fin": 122.0,
+     "texte": "Si tu perds le fil, reviens à un."
+    },
+    {
+     "bloc": 3,
+     "debut": 271.3,
+     "fin": 276.0,
+     "texte": "Laisse tomber le compte, et retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 4,
+     "debut": 283.5,
+     "fin": 290.0,
+     "texte": "Quand tu es prêt, commence par le premier geste de ce que tu vas faire ensuite."
+    }
+   ]
+  },
+  {
+   "id": "focus-10-soutenu-l2",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 2,
+   "niveau": "soutenu",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-10-soutenu-l2-r1.mp3",
+   "taille": 7200659,
+   "versionFichier": "r1",
+   "duree": 600,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.0,
+     "texte": "Je suis contente de t'accompagner pour ces prochaines minutes."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.8,
+     "fin": 19.2,
+     "texte": "Aujourd'hui, on va entraîner ton attention en comptant tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 24.2,
+     "fin": 28.2,
+     "texte": "Installe-toi dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 32.1,
+     "fin": 35.3,
+     "texte": "Le dos droit, les épaules détendues."
+    },
+    {
+     "bloc": 1,
+     "debut": 39.4,
+     "fin": 45.3,
+     "texte": "Tu peux fermer les yeux, ou poser ton regard sur un point devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 70.1,
+     "fin": 74.7,
+     "texte": "Commence par remarquer ta respiration, sans la modifier."
+    },
+    {
+     "bloc": 2,
+     "debut": 79.7,
+     "fin": 83.5,
+     "texte": "L'air qui entre, puis l'air qui ressort."
+    },
+    {
+     "bloc": 3,
+     "debut": 107.0,
+     "fin": 113.1,
+     "texte": "Maintenant, à la fin de chaque expiration, compte mentalement."
+    },
+    {
+     "bloc": 3,
+     "debut": 115.4,
+     "fin": 121.3,
+     "texte": "Un à la première, deux à la suivante, jusqu'à cinq."
+    },
+    {
+     "bloc": 3,
+     "debut": 125.4,
+     "fin": 127.5,
+     "texte": "Puis recommence à un."
+    },
+    {
+     "bloc": 3,
+     "debut": 129.4,
+     "fin": 132.9,
+     "texte": "Tu n'as pas besoin de respirer plus lentement pour compter."
+    },
+    {
+     "bloc": 3,
+     "debut": 138.0,
+     "fin": 142.9,
+     "texte": "Laisse le souffle faire son travail, et le compte suivre."
+    },
+    {
+     "bloc": 4,
+     "debut": 184.9,
+     "fin": 191.3,
+     "texte": "Peut-être que tu as perdu le fil, et que tu ne sais plus si tu étais à trois ou à quatre."
+    },
+    {
+     "bloc": 4,
+     "debut": 193.6,
+     "fin": 196.2,
+     "texte": "C'est exactement ce qu'on vient entraîner."
+    },
+    {
+     "bloc": 4,
+     "debut": 198.4,
+     "fin": 200.7,
+     "texte": "Reviens simplement à un."
+    },
+    {
+     "bloc": 5,
+     "debut": 242.8,
+     "fin": 246.8,
+     "texte": "Il arrive aussi qu'on dépasse cinq sans s'en rendre compte."
+    },
+    {
+     "bloc": 5,
+     "debut": 249.0,
+     "fin": 254.1,
+     "texte": "Si ça t'arrive, remarque-le, et reprends à un."
+    },
+    {
+     "bloc": 6,
+     "debut": 261.6,
+     "fin": 266.9,
+     "texte": "Chaque retour à un, c'est une répétition de plus pour ton attention."
+    },
+    {
+     "bloc": 7,
+     "debut": 307.8,
+     "fin": 313.4,
+     "texte": "Si une pensée arrive en plein milieu du compte, tu n'as pas besoin de la chasser."
+    },
+    {
+     "bloc": 7,
+     "debut": 315.7,
+     "fin": 319.9,
+     "texte": "Laisse-la passer, et retrouve le chiffre suivant."
+    },
+    {
+     "bloc": 8,
+     "debut": 362.4,
+     "fin": 367.9,
+     "texte": "Si ça devient facile, tu peux compter jusqu'à dix avant de recommencer."
+    },
+    {
+     "bloc": 8,
+     "debut": 370.1,
+     "fin": 373.6,
+     "texte": "Si c'est plus difficile, reste à cinq."
+    },
+    {
+     "bloc": 8,
+     "debut": 375.5,
+     "fin": 377.2,
+     "texte": "Les deux sont utiles."
+    },
+    {
+     "bloc": 9,
+     "debut": 418.5,
+     "fin": 420.9,
+     "texte": "Je te laisse compter à ton rythme."
+    },
+    {
+     "bloc": 10,
+     "debut": 462.4,
+     "fin": 464.8,
+     "texte": "Où en est ton compte en ce moment ?"
+    },
+    {
+     "bloc": 10,
+     "debut": 469.1,
+     "fin": 473.3,
+     "texte": "Si tu l'as perdu, reprends simplement à un."
+    },
+    {
+     "bloc": 11,
+     "debut": 515.1,
+     "fin": 518.7,
+     "texte": "Pour ces derniers instants, laisse tomber le compte."
+    },
+    {
+     "bloc": 11,
+     "debut": 521.0,
+     "fin": 525.5,
+     "texte": "Reste simplement avec ta respiration, telle qu'elle est."
+    },
+    {
+     "bloc": 12,
+     "debut": 548.2,
+     "fin": 554.5,
+     "texte": "Maintenant, retrouve les sons autour de toi, et la présence de la pièce."
+    },
+    {
+     "bloc": 13,
+     "debut": 561.5,
+     "fin": 565.1,
+     "texte": "Si tes yeux étaient fermés, tu peux les ouvrir."
+    },
+    {
+     "bloc": 13,
+     "debut": 569.1,
+     "fin": 571.8,
+     "texte": "Pense à ce que tu vas faire ensuite."
+    },
+    {
+     "bloc": 13,
+     "debut": 573.8,
+     "fin": 577.4,
+     "texte": "Quel est le premier geste concret pour commencer ?"
+    },
+    {
+     "bloc": 13,
+     "debut": 581.5,
+     "fin": 585.0,
+     "texte": "Quand tu te sens prêt, commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-10-equilibre-l2",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 2,
+   "niveau": "equilibre",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-10-equilibre-l2-r1.mp3",
+   "taille": 7200659,
+   "versionFichier": "r1",
+   "duree": 600,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 8.4,
+     "texte": "Je suis contente de t'accompagner pour ces prochaines minutes."
+    },
+    {
+     "bloc": 1,
+     "debut": 12.8,
+     "fin": 18.9,
+     "texte": "Aujourd'hui, on va entraîner ton attention en comptant tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 23.8,
+     "fin": 27.6,
+     "texte": "Installe-toi dans une position qui te permet de rester éveillé."
+    },
+    {
+     "bloc": 1,
+     "debut": 31.3,
+     "fin": 36.8,
+     "texte": "Tu peux fermer les yeux, ou poser ton regard sur un point devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 75.6,
+     "fin": 80.2,
+     "texte": "À la fin de chaque expiration, compte mentalement."
+    },
+    {
+     "bloc": 2,
+     "debut": 82.3,
+     "fin": 85.6,
+     "texte": "Un, deux, jusqu'à cinq."
+    },
+    {
+     "bloc": 2,
+     "debut": 87.5,
+     "fin": 89.4,
+     "texte": "Puis recommence à un."
+    },
+    {
+     "bloc": 2,
+     "debut": 91.4,
+     "fin": 94.2,
+     "texte": "Laisse le souffle aller à son rythme."
+    },
+    {
+     "bloc": 2,
+     "debut": 98.7,
+     "fin": 100.4,
+     "texte": "C'est le compte qui le suit."
+    },
+    {
+     "bloc": 3,
+     "debut": 175.8,
+     "fin": 181.7,
+     "texte": "Si tu perds le fil, ou si tu dépasses cinq, c'est normal."
+    },
+    {
+     "bloc": 3,
+     "debut": 183.8,
+     "fin": 185.9,
+     "texte": "Reviens simplement à un."
+    },
+    {
+     "bloc": 3,
+     "debut": 187.9,
+     "fin": 193.4,
+     "texte": "Chaque retour, c'est une répétition de plus pour ton attention."
+    },
+    {
+     "bloc": 4,
+     "debut": 269.3,
+     "fin": 275.7,
+     "texte": "Si une pensée arrive, laisse-la passer, et retrouve le chiffre suivant."
+    },
+    {
+     "bloc": 5,
+     "debut": 352.2,
+     "fin": 356.5,
+     "texte": "Si ça devient facile, tu peux compter jusqu'à dix."
+    },
+    {
+     "bloc": 6,
+     "debut": 430.7,
+     "fin": 433.1,
+     "texte": "Je te laisse compter à ton rythme."
+    },
+    {
+     "bloc": 7,
+     "debut": 511.2,
+     "fin": 514.7,
+     "texte": "Pour ces derniers instants, laisse tomber le compte."
+    },
+    {
+     "bloc": 7,
+     "debut": 516.8,
+     "fin": 520.3,
+     "texte": "Reste avec ta respiration, telle qu'elle est."
+    },
+    {
+     "bloc": 8,
+     "debut": 556.6,
+     "fin": 559.0,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 9,
+     "debut": 565.6,
+     "fin": 569.4,
+     "texte": "Si tes yeux étaient fermés, tu peux les ouvrir."
+    },
+    {
+     "bloc": 9,
+     "debut": 573.0,
+     "fin": 579.4,
+     "texte": "Quel est le premier geste concret pour commencer ce que tu vas faire ensuite ?"
+    },
+    {
+     "bloc": 9,
+     "debut": 581.6,
+     "fin": 585.0,
+     "texte": "Quand tu te sens prêt, commence par ce geste."
+    }
+   ]
+  },
+  {
+   "id": "focus-10-leger-l2",
+   "intention": "focus",
+   "minutes": 10,
+   "lot": 2,
+   "niveau": "leger",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "focus-10-leger-l2-r1.mp3",
+   "taille": 7200659,
+   "versionFichier": "r1",
+   "duree": 600,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 11.9,
+     "texte": "Pour ces prochaines minutes, on va entraîner ton attention en comptant tes respirations."
+    },
+    {
+     "bloc": 1,
+     "debut": 16.8,
+     "fin": 22.6,
+     "texte": "Installe-toi, et ferme les yeux ou pose ton regard devant toi."
+    },
+    {
+     "bloc": 2,
+     "debut": 86.5,
+     "fin": 96.8,
+     "texte": "À la fin de chaque expiration, compte mentalement, de un à cinq. Puis recommence."
+    },
+    {
+     "bloc": 3,
+     "debut": 228.4,
+     "fin": 232.5,
+     "texte": "Si tu perds le fil, reviens simplement à un."
+    },
+    {
+     "bloc": 4,
+     "debut": 361.6,
+     "fin": 364.1,
+     "texte": "Je te laisse compter à ton rythme."
+    },
+    {
+     "bloc": 5,
+     "debut": 567.2,
+     "fin": 572.6,
+     "texte": "Laisse maintenant tomber le compte, et retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 6,
+     "debut": 578.9,
+     "fin": 585.0,
+     "texte": "Quand tu te sens prêt, commence par le premier geste de ce que tu vas faire ensuite."
+    }
+   ]
+  },
+  {
    "id": "avant-3-soutenu",
    "intention": "avant",
    "minutes": 3,
@@ -7111,6 +7783,345 @@
      "debut": 582.1,
      "fin": 585.0,
      "texte": "Prends ton temps avant de changer de position."
+    }
+   ]
+  },
+  {
+   "id": "redescendre-5-soutenu-l2",
+   "intention": "redescendre",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "soutenu",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "redescendre-5-soutenu-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.0,
+     "texte": "Pour ces prochaines minutes, tu peux simplement te laisser soutenir."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.6,
+     "fin": 18.7,
+     "texte": "Choisis une position dans laquelle ton corps peut se reposer."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.0,
+     "fin": 25.8,
+     "texte": "Assis avec le dos appuyé, ou allongé, selon ce qui te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 29.9,
+     "fin": 32.9,
+     "texte": "Place tes bras et tes jambes confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 37.5,
+     "fin": 39.4,
+     "texte": "Si tu en as envie, ferme les yeux."
+    },
+    {
+     "bloc": 1,
+     "debut": 42.9,
+     "fin": 46.7,
+     "texte": "Sinon, garde un regard tranquille devant toi."
+    },
+    {
+     "bloc": 1,
+     "debut": 50.8,
+     "fin": 53.9,
+     "texte": "Ta respiration peut continuer comme elle vient."
+    },
+    {
+     "bloc": 2,
+     "debut": 68.8,
+     "fin": 74.6,
+     "texte": "Sens maintenant le contact de ton corps avec ce qui le soutient."
+    },
+    {
+     "bloc": 3,
+     "debut": 81.3,
+     "fin": 85.9,
+     "texte": "Le siège, le dossier, ou la surface sous toi."
+    },
+    {
+     "bloc": 3,
+     "debut": 90.3,
+     "fin": 97.1,
+     "texte": "Choisis un seul de ces contacts, celui qui est le plus facile à sentir."
+    },
+    {
+     "bloc": 4,
+     "debut": 103.3,
+     "fin": 105.4,
+     "texte": "Un contact ordinaire suffit."
+    },
+    {
+     "bloc": 5,
+     "debut": 120.4,
+     "fin": 126.6,
+     "texte": "À cet endroit, vois si tu peux laisser ton poids se déposer un peu."
+    },
+    {
+     "bloc": 5,
+     "debut": 130.6,
+     "fin": 133.2,
+     "texte": "Sans pousser contre le support."
+    },
+    {
+     "bloc": 5,
+     "debut": 135.0,
+     "fin": 137.8,
+     "texte": "Sans chercher à devenir plus lourd."
+    },
+    {
+     "bloc": 5,
+     "debut": 139.8,
+     "fin": 143.7,
+     "texte": "Simplement laisser la surface te porter."
+    },
+    {
+     "bloc": 6,
+     "debut": 158.9,
+     "fin": 165.3,
+     "texte": "Si tes mains sont serrées, ou tes bras légèrement soulevés, tu peux les laisser reposer."
+    },
+    {
+     "bloc": 6,
+     "debut": 169.6,
+     "fin": 173.4,
+     "texte": "Sens ce contact une fois tes mains déposées."
+    },
+    {
+     "bloc": 7,
+     "debut": 188.3,
+     "fin": 194.8,
+     "texte": "Si ton attention s'est éloignée, retrouve la sensation de la surface sous toi."
+    },
+    {
+     "bloc": 8,
+     "debut": 201.2,
+     "fin": 204.4,
+     "texte": "Le contact est toujours disponible."
+    },
+    {
+     "bloc": 9,
+     "debut": 230.0,
+     "fin": 233.7,
+     "texte": "Laisse de côté l'idée de te relâcher davantage."
+    },
+    {
+     "bloc": 9,
+     "debut": 237.3,
+     "fin": 239.4,
+     "texte": "Il n'y a rien d'autre à obtenir."
+    },
+    {
+     "bloc": 10,
+     "debut": 254.4,
+     "fin": 255.9,
+     "texte": "Nous allons bientôt terminer."
+    },
+    {
+     "bloc": 10,
+     "debut": 257.9,
+     "fin": 263.0,
+     "texte": "Remarque comment tu te sens maintenant, sans chercher un état précis."
+    },
+    {
+     "bloc": 11,
+     "debut": 269.9,
+     "fin": 273.8,
+     "texte": "À ton rythme, bouge doucement les doigts."
+    },
+    {
+     "bloc": 11,
+     "debut": 277.9,
+     "fin": 281.4,
+     "texte": "Si tes yeux étaient fermés, laisse-les s'ouvrir."
+    },
+    {
+     "bloc": 11,
+     "debut": 285.4,
+     "fin": 290.0,
+     "texte": "Prends le temps de regarder autour de toi avant de changer de position."
+    }
+   ]
+  },
+  {
+   "id": "redescendre-5-equilibre-l2",
+   "intention": "redescendre",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "equilibre",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "redescendre-5-equilibre-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 9.8,
+     "texte": "Pour ces prochaines minutes, tu peux simplement te laisser soutenir."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.6,
+     "fin": 19.3,
+     "texte": "Installe-toi assis avec le dos appuyé, ou allongé."
+    },
+    {
+     "bloc": 1,
+     "debut": 23.7,
+     "fin": 26.6,
+     "texte": "Place tes bras et tes jambes confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.7,
+     "fin": 32.7,
+     "texte": "Si tu en as envie, ferme les yeux."
+    },
+    {
+     "bloc": 1,
+     "debut": 36.2,
+     "fin": 39.1,
+     "texte": "Sinon, garde un regard tranquille."
+    },
+    {
+     "bloc": 2,
+     "debut": 68.0,
+     "fin": 71.8,
+     "texte": "Sens le contact de ton corps avec ce qui le soutient."
+    },
+    {
+     "bloc": 3,
+     "debut": 79.3,
+     "fin": 85.1,
+     "texte": "Choisis un seul de ces contacts, celui qui est le plus facile à sentir."
+    },
+    {
+     "bloc": 4,
+     "debut": 138.1,
+     "fin": 143.5,
+     "texte": "À cet endroit, vois si tu peux laisser ton poids se déposer un peu."
+    },
+    {
+     "bloc": 4,
+     "debut": 147.3,
+     "fin": 149.5,
+     "texte": "Sans pousser contre le support."
+    },
+    {
+     "bloc": 4,
+     "debut": 151.5,
+     "fin": 154.0,
+     "texte": "Laisse la surface te porter."
+    },
+    {
+     "bloc": 5,
+     "debut": 205.6,
+     "fin": 211.1,
+     "texte": "Si une tension reste présente, tu n'as pas besoin de la faire disparaître."
+    },
+    {
+     "bloc": 5,
+     "debut": 213.3,
+     "fin": 216.2,
+     "texte": "Retrouve simplement ce contact."
+    },
+    {
+     "bloc": 6,
+     "debut": 269.1,
+     "fin": 270.7,
+     "texte": "Nous allons bientôt terminer."
+    },
+    {
+     "bloc": 6,
+     "debut": 272.7,
+     "fin": 275.0,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 7,
+     "debut": 281.6,
+     "fin": 290.0,
+     "texte": "À ton rythme, bouge doucement les doigts et, si tes yeux étaient fermés, laisse-les s'ouvrir."
+    }
+   ]
+  },
+  {
+   "id": "redescendre-5-leger-l2",
+   "intention": "redescendre",
+   "minutes": 5,
+   "lot": 2,
+   "niveau": "leger",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "redescendre-5-leger-l2-r1.mp3",
+   "taille": 3600659,
+   "versionFichier": "r1",
+   "duree": 300,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.2,
+     "texte": "Pour ces prochaines minutes, tu peux simplement te laisser soutenir."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.7,
+     "fin": 19.6,
+     "texte": "Installe-toi assis avec le dos appuyé, ou allongé."
+    },
+    {
+     "bloc": 1,
+     "debut": 23.6,
+     "fin": 27.8,
+     "texte": "Tu peux fermer les yeux, ou garder un regard tranquille."
+    },
+    {
+     "bloc": 2,
+     "debut": 60.9,
+     "fin": 66.9,
+     "texte": "Choisis un contact facile à sentir entre ton corps et ce qui le soutient."
+    },
+    {
+     "bloc": 3,
+     "debut": 134.7,
+     "fin": 138.9,
+     "texte": "Laisse ton poids s'y déposer, si c'est confortable."
+    },
+    {
+     "bloc": 4,
+     "debut": 205.7,
+     "fin": 211.2,
+     "texte": "Si ton attention s'éloigne, retrouve simplement le contact."
+    },
+    {
+     "bloc": 5,
+     "debut": 280.2,
+     "fin": 281.7,
+     "texte": "Nous allons bientôt terminer."
+    },
+    {
+     "bloc": 5,
+     "debut": 283.7,
+     "fin": 290.0,
+     "texte": "Bouge doucement les doigts et, si tes yeux étaient fermés, laisse-les s'ouvrir."
     }
    ]
   },
