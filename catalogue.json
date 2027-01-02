@@ -6410,6 +6410,564 @@
    ]
   },
   {
+   "id": "redescendre-10-soutenu-l2",
+   "intention": "redescendre",
+   "minutes": 10,
+   "lot": 2,
+   "niveau": "soutenu",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "redescendre-10-soutenu-l2-r1.mp3",
+   "taille": 7200659,
+   "versionFichier": "r1",
+   "duree": 600,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 9.9,
+     "texte": "Pour ces prochaines minutes, tu peux simplement te laisser soutenir."
+    },
+    {
+     "bloc": 1,
+     "debut": 14.7,
+     "fin": 18.7,
+     "texte": "Choisis une position dans laquelle ton corps peut se reposer."
+    },
+    {
+     "bloc": 1,
+     "debut": 20.8,
+     "fin": 26.0,
+     "texte": "Assis avec le dos appuyé, ou allongé, selon ce qui te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 30.8,
+     "fin": 35.5,
+     "texte": "Prends le temps de placer tes bras et tes jambes confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 37.6,
+     "fin": 42.4,
+     "texte": "Tu peux rapprocher un coussin ou changer légèrement de position."
+    },
+    {
+     "bloc": 1,
+     "debut": 47.2,
+     "fin": 51.2,
+     "texte": "Si tu en as envie, ferme les yeux."
+    },
+    {
+     "bloc": 1,
+     "debut": 54.7,
+     "fin": 58.1,
+     "texte": "Sinon, garde un regard tranquille devant toi."
+    },
+    {
+     "bloc": 1,
+     "debut": 62.6,
+     "fin": 65.5,
+     "texte": "Ta respiration peut continuer comme elle vient."
+    },
+    {
+     "bloc": 2,
+     "debut": 76.3,
+     "fin": 79.7,
+     "texte": "Sens maintenant le contact de ton corps avec ce qui le soutient."
+    },
+    {
+     "bloc": 3,
+     "debut": 87.2,
+     "fin": 92.0,
+     "texte": "Le siège, le dossier, ou la surface sous toi."
+    },
+    {
+     "bloc": 3,
+     "debut": 94.2,
+     "fin": 98.98,
+     "texte": "Tu peux remarquer une pression, la texture d’un tissu,"
+    },
+    {
+     "bloc": 3,
+     "debut": 98.98,
+     "fin": 104.3,
+     "texte": "ou simplement un endroit où ton corps touche quelque chose."
+    },
+    {
+     "bloc": 4,
+     "debut": 115.0,
+     "fin": 122.4,
+     "texte": "Choisis un seul de ces contacts, celui qui est le plus facile à sentir."
+    },
+    {
+     "bloc": 5,
+     "debut": 129.5,
+     "fin": 133.3,
+     "texte": "Tu n’as pas besoin de chercher une sensation particulière."
+    },
+    {
+     "bloc": 5,
+     "debut": 135.4,
+     "fin": 138.0,
+     "texte": "Un contact ordinaire suffit."
+    },
+    {
+     "bloc": 5,
+     "debut": 142.6,
+     "fin": 144.9,
+     "texte": "Reste un moment avec cet appui."
+    },
+    {
+     "bloc": 6,
+     "debut": 161.0,
+     "fin": 166.8,
+     "texte": "À cet endroit, vois si tu peux laisser ton poids se déposer un peu."
+    },
+    {
+     "bloc": 6,
+     "debut": 170.9,
+     "fin": 172.8,
+     "texte": "Sans pousser contre le support."
+    },
+    {
+     "bloc": 6,
+     "debut": 175.2,
+     "fin": 178.1,
+     "texte": "Sans chercher à devenir plus lourd."
+    },
+    {
+     "bloc": 6,
+     "debut": 182.5,
+     "fin": 188.7,
+     "texte": "Simplement laisser la surface te porter, autant que ta position le permet."
+    },
+    {
+     "bloc": 7,
+     "debut": 204.9,
+     "fin": 211.0,
+     "texte": "Remarque si tu fais un effort dont tu n’as pas besoin pour rester dans cette position."
+    },
+    {
+     "bloc": 8,
+     "debut": 218.1,
+     "fin": 224.1,
+     "texte": "Peut-être que tes mains sont serrées, ou que tes bras restent légèrement soulevés."
+    },
+    {
+     "bloc": 8,
+     "debut": 228.6,
+     "fin": 236.5,
+     "texte": "Si c’est le cas, tu peux les laisser reposer sur tes cuisses, sur un coussin, ou à côté de toi."
+    },
+    {
+     "bloc": 8,
+     "debut": 240.5,
+     "fin": 244.0,
+     "texte": "Sinon, garde simplement ta position."
+    },
+    {
+     "bloc": 9,
+     "debut": 254.7,
+     "fin": 257.8,
+     "texte": "Sens ce contact une fois tes mains déposées."
+    },
+    {
+     "bloc": 10,
+     "debut": 263.9,
+     "fin": 266.4,
+     "texte": "Tu n’as rien à tenir avec elles pour le moment."
+    },
+    {
+     "bloc": 10,
+     "debut": 268.4,
+     "fin": 269.8,
+     "texte": "Laisse-les reposer."
+    },
+    {
+     "bloc": 11,
+     "debut": 286.0,
+     "fin": 288.4,
+     "texte": "Reviens à l’appui que tu avais choisi."
+    },
+    {
+     "bloc": 11,
+     "debut": 293.0,
+     "fin": 299.0,
+     "texte": "Remarque la surface sous ton corps, et le poids qu’elle reçoit déjà."
+    },
+    {
+     "bloc": 12,
+     "debut": 306.1,
+     "fin": 310.1,
+     "texte": "Tu n’as pas besoin de vérifier chaque partie de ton corps."
+    },
+    {
+     "bloc": 12,
+     "debut": 312.1,
+     "fin": 315.7,
+     "texte": "Reste avec ce contact facile à retrouver."
+    },
+    {
+     "bloc": 13,
+     "debut": 331.7,
+     "fin": 336.7,
+     "texte": "Si une tension se fait sentir, tu peux ajuster ta position."
+    },
+    {
+     "bloc": 14,
+     "debut": 344.4,
+     "fin": 351.4,
+     "texte": "Et si elle reste présente, laisse-la être là, sans essayer de la faire disparaître."
+    },
+    {
+     "bloc": 14,
+     "debut": 355.9,
+     "fin": 359.6,
+     "texte": "Tu peux continuer à sentir ton appui en même temps."
+    },
+    {
+     "bloc": 15,
+     "debut": 375.2,
+     "fin": 380.1,
+     "texte": "Pendant les prochains instants, je te laisse pratiquer avec moins de paroles."
+    },
+    {
+     "bloc": 15,
+     "debut": 382.4,
+     "fin": 384.1,
+     "texte": "Retrouve le contact."
+    },
+    {
+     "bloc": 16,
+     "debut": 390.9,
+     "fin": 395.1,
+     "texte": "Laisse ton poids s’y déposer, si c’est confortable."
+    },
+    {
+     "bloc": 16,
+     "debut": 398.8,
+     "fin": 401.1,
+     "texte": "Puis reste simplement là."
+    },
+    {
+     "bloc": 17,
+     "debut": 417.0,
+     "fin": 423.2,
+     "texte": "Si ton attention s’est éloignée, retrouve la sensation de la surface sous toi."
+    },
+    {
+     "bloc": 18,
+     "debut": 429.7,
+     "fin": 432.6,
+     "texte": "Pas besoin de recommencer depuis le début."
+    },
+    {
+     "bloc": 18,
+     "debut": 434.7,
+     "fin": 438.0,
+     "texte": "Le contact est toujours disponible."
+    },
+    {
+     "bloc": 19,
+     "debut": 454.4,
+     "fin": 460.6,
+     "texte": "Tu peux maintenant sentir, plus largement, la façon dont ton corps est installé."
+    },
+    {
+     "bloc": 20,
+     "debut": 467.3,
+     "fin": 470.6,
+     "texte": "Plusieurs appuis à la fois, si c’est facile."
+    },
+    {
+     "bloc": 20,
+     "debut": 472.6,
+     "fin": 476.7,
+     "texte": "Ou le même contact qu’au début, si tu préfères."
+    },
+    {
+     "bloc": 21,
+     "debut": 492.7,
+     "fin": 495.9,
+     "texte": "Laisse de côté l’idée de te relâcher davantage."
+    },
+    {
+     "bloc": 21,
+     "debut": 500.1,
+     "fin": 502.6,
+     "texte": "Il n’y a rien d’autre à obtenir."
+    },
+    {
+     "bloc": 21,
+     "debut": 504.5,
+     "fin": 510.7,
+     "texte": "Tu peux simplement rester dans cette position, avec les sensations présentes."
+    },
+    {
+     "bloc": 22,
+     "debut": 526.7,
+     "fin": 528.3,
+     "texte": "Nous allons bientôt terminer."
+    },
+    {
+     "bloc": 22,
+     "debut": 530.2,
+     "fin": 535.4,
+     "texte": "Remarque comment tu te sens maintenant, sans chercher un état précis."
+    },
+    {
+     "bloc": 23,
+     "debut": 542.3,
+     "fin": 546.6,
+     "texte": "Puis laisse les sons autour de toi reprendre un peu de place."
+    },
+    {
+     "bloc": 24,
+     "debut": 557.0,
+     "fin": 563.3,
+     "texte": "À ton rythme, bouge doucement les doigts, puis les pieds si tu en as envie."
+    },
+    {
+     "bloc": 24,
+     "debut": 567.2,
+     "fin": 570.9,
+     "texte": "Si tes yeux étaient fermés, laisse-les s’ouvrir."
+    },
+    {
+     "bloc": 24,
+     "debut": 574.5,
+     "fin": 579.5,
+     "texte": "Prends le temps de regarder autour de toi avant de changer de position."
+    },
+    {
+     "bloc": 24,
+     "debut": 581.8,
+     "fin": 585.0,
+     "texte": "Tu peux reprendre la suite quand ça te convient."
+    }
+   ]
+  },
+  {
+   "id": "redescendre-10-equilibre-l2",
+   "intention": "redescendre",
+   "minutes": 10,
+   "lot": 2,
+   "niveau": "equilibre",
+   "voix": "phase",
+   "respiration": "libre",
+   "fichier": "redescendre-10-equilibre-l2-r1.mp3",
+   "taille": 7200659,
+   "versionFichier": "r1",
+   "duree": 600,
+   "phrases": [
+    {
+     "bloc": 1,
+     "debut": 5.0,
+     "fin": 10.2,
+     "texte": "Pour ces prochaines minutes, tu peux simplement te laisser soutenir."
+    },
+    {
+     "bloc": 1,
+     "debut": 15.0,
+     "fin": 19.2,
+     "texte": "Choisis une position dans laquelle ton corps peut se reposer."
+    },
+    {
+     "bloc": 1,
+     "debut": 21.3,
+     "fin": 26.6,
+     "texte": "Assis avec le dos appuyé, ou allongé, selon ce qui te convient."
+    },
+    {
+     "bloc": 1,
+     "debut": 31.0,
+     "fin": 34.4,
+     "texte": "Place tes bras et tes jambes confortablement."
+    },
+    {
+     "bloc": 1,
+     "debut": 39.0,
+     "fin": 41.8,
+     "texte": "Si tu en as envie, ferme les yeux."
+    },
+    {
+     "bloc": 1,
+     "debut": 45.4,
+     "fin": 48.8,
+     "texte": "Sinon, garde un regard tranquille devant toi."
+    },
+    {
+     "bloc": 1,
+     "debut": 53.6,
+     "fin": 56.7,
+     "texte": "Ta respiration peut continuer comme elle vient."
+    },
+    {
+     "bloc": 2,
+     "debut": 81.2,
+     "fin": 85.3,
+     "texte": "Sens le contact de ton corps avec ce qui le soutient."
+    },
+    {
+     "bloc": 3,
+     "debut": 92.8,
+     "fin": 99.0,
+     "texte": "Choisis un seul de ces contacts, celui qui est le plus facile à sentir."
+    },
+    {
+     "bloc": 4,
+     "debut": 106.6,
+     "fin": 111.9,
+     "texte": "Une pression, un tissu, ou simplement la surface sous toi."
+    },
+    {
+     "bloc": 5,
+     "debut": 154.0,
+     "fin": 159.1,
+     "texte": "À cet endroit, vois si tu peux laisser ton poids se déposer un peu."
+    },
+    {
+     "bloc": 5,
+     "debut": 163.3,
+     "fin": 165.8,
+     "texte": "Sans pousser contre le support."
+    },
+    {
+     "bloc": 5,
+     "debut": 167.7,
+     "fin": 170.6,
+     "texte": "Sans chercher à devenir plus lourd."
+    },
+    {
+     "bloc": 5,
+     "debut": 174.9,
+     "fin": 180.1,
+     "texte": "Laisse la surface te porter, autant que ta position le permet."
+    },
+    {
+     "bloc": 6,
+     "debut": 222.3,
+     "fin": 227.25,
+     "texte": "Si tes mains sont serrées ou tes bras légèrement soulevés,"
+    },
+    {
+     "bloc": 6,
+     "debut": 227.25,
+     "fin": 234.0,
+     "texte": "tu peux les laisser reposer sur tes cuisses, sur un coussin, ou à côté de toi."
+    },
+    {
+     "bloc": 6,
+     "debut": 238.6,
+     "fin": 242.3,
+     "texte": "Sinon, garde simplement ta position."
+    },
+    {
+     "bloc": 6,
+     "debut": 247.5,
+     "fin": 250.5,
+     "texte": "Sens le contact de tes mains une fois déposées."
+    },
+    {
+     "bloc": 7,
+     "debut": 292.0,
+     "fin": 294.4,
+     "texte": "Reviens à l’appui que tu avais choisi."
+    },
+    {
+     "bloc": 7,
+     "debut": 300.3,
+     "fin": 304.5,
+     "texte": "Si une tension reste présente, tu n’as pas besoin de la faire disparaître."
+    },
+    {
+     "bloc": 7,
+     "debut": 306.9,
+     "fin": 312.3,
+     "texte": "Ajuste ta position si nécessaire, puis retrouve ce contact."
+    },
+    {
+     "bloc": 8,
+     "debut": 353.5,
+     "fin": 355.8,
+     "texte": "Je te laisse un moment avec cet appui."
+    },
+    {
+     "bloc": 8,
+     "debut": 361.6,
+     "fin": 362.4,
+     "texte": "Sens le contact."
+    },
+    {
+     "bloc": 9,
+     "debut": 369.0,
+     "fin": 373.0,
+     "texte": "Laisse ton poids s’y déposer, si c’est confortable."
+    },
+    {
+     "bloc": 10,
+     "debut": 413.6,
+     "fin": 420.7,
+     "texte": "Si ton attention s’est éloignée, retrouve simplement la sensation de la surface sous toi."
+    },
+    {
+     "bloc": 11,
+     "debut": 461.1,
+     "fin": 467.3,
+     "texte": "Tu peux maintenant sentir plusieurs appuis à la fois, ou garder le même contact."
+    },
+    {
+     "bloc": 12,
+     "debut": 474.5,
+     "fin": 478.0,
+     "texte": "Laisse de côté l’idée de te relâcher davantage."
+    },
+    {
+     "bloc": 12,
+     "debut": 481.6,
+     "fin": 484.1,
+     "texte": "Il n’y a rien d’autre à obtenir."
+    },
+    {
+     "bloc": 13,
+     "debut": 524.1,
+     "fin": 525.6,
+     "texte": "Nous allons bientôt terminer."
+    },
+    {
+     "bloc": 13,
+     "debut": 527.6,
+     "fin": 532.6,
+     "texte": "Remarque comment tu te sens, sans chercher un état précis."
+    },
+    {
+     "bloc": 14,
+     "debut": 539.8,
+     "fin": 542.2,
+     "texte": "Retrouve les sons autour de toi."
+    },
+    {
+     "bloc": 15,
+     "debut": 564.8,
+     "fin": 568.5,
+     "texte": "À ton rythme, bouge doucement les doigts."
+    },
+    {
+     "bloc": 15,
+     "debut": 572.6,
+     "fin": 576.2,
+     "texte": "Si tes yeux étaient fermés, laisse-les s’ouvrir."
+    },
+    {
+     "bloc": 15,
+     "debut": 580.3,
+     "fin": 585.0,
+     "texte": "Prends le temps de regarder autour de toi avant de changer de position."
+    }
+   ]
+  },
+  {
    "id": "tete-10-soutenu",
    "intention": "tete",
    "minutes": 10,
